@@ -1,0 +1,20 @@
+[
+  {
+    "id": "uab-duyurular",
+    "name": "Ulaştırma ve Altyapı Bakanlığı",
+    "url": "https://www.uab.gov.tr/duyurular/",
+    "city": "Türkiye Geneli"
+  },
+  {
+    "id": "ssb-duyurular",
+    "name": "Savunma Sanayii Başkanlığı",
+    "url": "https://www.ssb.gov.tr/duyurular",
+    "city": "Türkiye Geneli"
+  },
+  {
+    "id": "gsb-personel-duyurular",
+    "name": "Gençlik ve Spor Bakanlığı",
+    "url": "https://pgm.gsb.gov.tr/Duyuru/",
+    "city": "Türkiye Geneli"
+  }
+]

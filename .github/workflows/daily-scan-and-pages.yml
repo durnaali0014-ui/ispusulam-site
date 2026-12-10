@@ -1,0 +1,51 @@
+name: İşPusulam günlük resmî duyuru taraması
+
+on:
+  schedule:
+    - cron: '17 4 * * 1-6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ispusulam-pages
+  cancel-in-progress: true
+
+jobs:
+  scan-build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Kaynak kodunu al
+        uses: actions/checkout@v4
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Bağımlılıkları kur
+        run: npm ci
+      - name: Resmî duyuruları kontrol et
+        run: node scripts/fetch-jobs.mjs
+      - name: Güncel ilan akışını kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/jobs-feed.json
+          git diff --cached --quiet || (git commit -m "Günlük resmî duyuru taraması" && git push)
+      - name: GitHub Pages ayarını hazırla
+        uses: actions/configure-pages@v5
+      - name: Siteyi derle
+        run: npm run build
+      - name: Site paketini hazırla
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Siteyi yayınla
+        id: deployment
+        uses: actions/deploy-pages@v4
