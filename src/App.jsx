@@ -245,7 +245,7 @@ const CORE_OFFICIAL_SOURCES = [
     id: 'resmi-gazete-ilanlar',
     name: 'T.C. Resmî Gazete Çeşitli İlanlar (Kamu Akademik & Memur)',
     category: 'Resmî Duyuru',
-    officialUrl: 'https://www.resmigazete.gov.tr/',
+    officialUrl: 'https://www.resmigazete.gov.tr/e',
     connectionMethod: 'GitHub Actions üzerinden resmî ilan sayfası taraması',
     accessStatus: 'Otomatik tarama listesine eklendi; PDF ekleri her zaman ayrıştırılamayabilir',
     statusType: 'active',

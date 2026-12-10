@@ -45,8 +45,8 @@
   {
     "id": "resmi-gazete-ilanlar",
     "name": "T.C. Resmî Gazete İlanları",
-    "url": "https://www.resmigazete.gov.tr/",
-    "fallbackUrls": ["https://www.resmigazete.gov.tr/ilanlar"],
+    "url": "https://www.resmigazete.gov.tr/e",
+    "fallbackUrls": ["https://resmigazete.gov.tr/e", "https://www.resmigazete.gov.tr/"],
     "city": "Türkiye Geneli",
     "kind": "html"
   },
