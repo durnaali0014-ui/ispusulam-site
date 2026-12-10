@@ -242,10 +242,42 @@ const CORE_OFFICIAL_SOURCES = [
     legalNote: 'İŞKUR arama ve başvuru adımlarındaki oturum/CAPTCHA aşılmaz; bulunabilen açık bağlantılar gösterilir.'
   },
   {
+    id: 'memurjet-is-ilanlari',
+    name: 'MemurJet Kamu İş İlanları',
+    category: 'İkincil İlan ve Şart Kaynağı',
+    officialUrl: 'https://www.memurjet.com/is-ilanlari',
+    connectionMethod: 'İlan özeti ve koşul metni taraması; resmî ilanla eşleştirildiğinde eksik koşulları tamamlar',
+    accessStatus: 'İkincil bilgi kaynağı; başvuru öncesi resmî kurum ilanını doğrulayın',
+    statusType: 'restricted',
+    sourceType: 'secondary',
+    legalNote: 'MemurJet ilan ayrıntılarındaki eğitim, KPSS, ehliyet ve belge koşulları profil karşılaştırmasını destekler. Başvurular kurumun resmî adresinden yapılır.'
+  },
+  {
+    id: 'kadroatlasi-belediye-ilanlari',
+    name: 'Kadro Atlası Belediye İlanları',
+    category: 'İkincil Belediye İlan Kaynağı',
+    officialUrl: 'https://kadroatlasi.com.tr/ilan/kategori/belediye',
+    connectionMethod: 'Belediye personel alım ilanlarını ikincil listeden tarama',
+    accessStatus: 'İkincil ilan kaynağı; resmî kurum bağlantıları ayrıca doğrulanır',
+    statusType: 'restricted',
+    sourceType: 'secondary',
+    legalNote: 'Kadro Atlası ilanları keşif amaçlıdır; şart ve başvuru bilgileri resmî duyurudan doğrulanır.'
+  },
+  {
+    id: 'sbb-kamu-ilanlari',
+    name: 'Strateji ve Bütçe Başkanlığı Kamu İlanları',
+    category: 'Kamu Personel Alımı',
+    officialUrl: 'https://kamuilan.sbb.gov.tr/',
+    connectionMethod: 'Resmî kamu ilan portalı taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi',
+    statusType: 'active',
+    legalNote: 'Açık ilan bağlantıları bulunur; başvuru şartları kaynak ilanın kendisinden kontrol edilir.'
+  },
+  {
     id: 'resmi-gazete-ilanlar',
     name: 'T.C. Resmî Gazete Çeşitli İlanlar (Kamu Akademik & Memur)',
     category: 'Resmî Duyuru',
-    officialUrl: 'https://www.resmigazete.gov.tr/e',
+    officialUrl: 'https://resmigazete.gov.tr/',
     connectionMethod: 'GitHub Actions üzerinden resmî ilan sayfası taraması',
     accessStatus: 'Otomatik tarama listesine eklendi; PDF ekleri her zaman ayrıştırılamayabilir',
     statusType: 'active',
@@ -1896,7 +1928,7 @@ export default function App() {
                             <h3 className="text-lg font-bold text-slate-900">{job.title}</h3>
                             <p className="text-sm font-medium text-slate-600 flex items-center gap-1.5 mt-0.5">
                               <Building2 className="w-4 h-4 text-slate-400" />
-                              <span>{job.institution}</span>
+                              <span>{job.recordType === 'third-party-listing' ? 'Kurum bilgisi ilan ayrıntısında' : job.institution}</span>
                             </p>
                           </div>
 
@@ -1924,6 +1956,17 @@ export default function App() {
                             </div>
                           </div>
 
+                          {(requirementAnalysis?.secondarySourceName || job.recordType === 'third-party-listing') && (
+                            <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+                              {job.recordType === 'third-party-listing'
+                                ? `Şart analizi ${job.sourceName} ilan ayrıntısından çıkarıldı. Başvuru öncesi kurumun resmî duyurusuyla karşılaştırın.`
+                                : `Resmî duyuruda bulunmayan koşullar ${requirementAnalysis.secondarySourceName} kaynağından tamamlandı.`}
+                              {requirementAnalysis?.secondarySourceUrl && (
+                                <> <a className="underline font-semibold" href={requirementAnalysis.secondarySourceUrl} target="_blank" rel="noopener noreferrer">Kaynak ayrıntısı</a></>
+                              )}
+                            </p>
+                          )}
+
                           {/* Profil Uygunluk Açıklaması (Garanti Vermez) */}
                           {(job.matchInfo.reasons.length > 0 || job.matchInfo.warnings.length > 0) && (
                             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
@@ -1931,7 +1974,7 @@ export default function App() {
                                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                                 <span>
                                   {job.matchInfo.matched ? 'Profilinizle uyumlu görünüyor' : job.matchInfo.partial ? 'Bazı koşullar uyuyor; uyarılar var' : 'Profil karşılaştırması'}
-                                  {' · '}Duyuru metnine dayalı bilgilendirme, resmî başvuru değerlendirmesi değildir.
+                                  {' · '}{job.recordType === 'third-party-listing' ? 'İkincil ilan kaynağına dayalı bilgilendirme; resmî başvuru değerlendirmesi değildir.' : 'Duyuru metnine dayalı bilgilendirme, resmî başvuru değerlendirmesi değildir.'}
                                 </span>
                               </p>
                               <ul className="space-y-1 text-xs text-slate-700 pl-5 list-disc">
@@ -1958,7 +2001,7 @@ export default function App() {
                             rel="noopener noreferrer"
                             className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition-colors shadow-sm"
                           >
-                            <span>Resmî Sitede Başvur</span>
+                            <span>{job.recordType === 'third-party-listing' && job.officialUrl === job.sourceUrl ? `${job.sourceName} İlan Ayrıntısı` : 'Resmî Sitede Başvur'}</span>
                             <ExternalLink className="w-4 h-4" />
                           </a>
                           {job.createdBy === user?.uid && (
@@ -2020,7 +2063,7 @@ export default function App() {
             {/* Merkezi Kamu Kaynakları Tablosu */}
             <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
               <div className="px-5 py-4 border-b border-slate-200 bg-slate-50/70">
-                <h3 className="font-bold text-slate-900 text-base">Merkezi Kamu Personel & İstihdam Kaynakları</h3>
+                <h3 className="font-bold text-slate-900 text-base">Kamu İlan Kaynakları</h3>
               </div>
               <div className="divide-y divide-slate-200">
                 {CORE_OFFICIAL_SOURCES.map((src) => {
@@ -2044,7 +2087,7 @@ export default function App() {
                           </span>
                         </div>
                         <p className="text-xs text-slate-600">
-                          <strong>Resmî URL:</strong>{' '}
+                          <strong>{src.sourceType === 'secondary' ? 'İkincil kaynak URL' : 'Kaynak URL'}:</strong>{' '}
                           <a
                             href={src.officialUrl}
                             target="_blank"
@@ -2090,7 +2133,7 @@ export default function App() {
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800"
                         >
-                          <span>Resmî Sayfayı Aç</span>
+                          <span>{src.sourceType === 'secondary' ? 'İlan Kaynağını Aç' : 'Resmî Sayfayı Aç'}</span>
                           <ExternalLink className="w-3.5 h-3.5" />
                         </a>
                       </div>

@@ -36,6 +36,27 @@
     "kind": "html"
   },
   {
+    "id": "memurjet-is-ilanlari",
+    "name": "MemurJet Kamu İş İlanları (İkincil Şart Kaynağı)",
+    "url": "https://www.memurjet.com/is-ilanlari",
+    "city": "Türkiye Geneli",
+    "kind": "aggregator"
+  },
+  {
+    "id": "kadroatlasi-belediye-ilanlari",
+    "name": "Kadro Atlası Belediye İlanları (İkincil Kaynak)",
+    "url": "https://kadroatlasi.com.tr/ilan/kategori/belediye",
+    "city": "Türkiye Geneli",
+    "kind": "aggregator"
+  },
+  {
+    "id": "sbb-kamu-ilanlari",
+    "name": "Strateji ve Bütçe Başkanlığı Kamu İlanları",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
     "id": "osym-kpss-duyurulari",
     "name": "ÖSYM KPSS Duyuru ve Tercih İlanları",
     "url": "https://www.osym.gov.tr/SinavGrubu/Menu/338",
@@ -45,8 +66,8 @@
   {
     "id": "resmi-gazete-ilanlar",
     "name": "T.C. Resmî Gazete İlanları",
-    "url": "https://www.resmigazete.gov.tr/e",
-    "fallbackUrls": ["https://resmigazete.gov.tr/e", "https://www.resmigazete.gov.tr/"],
+    "url": "https://resmigazete.gov.tr/",
+    "fallbackUrls": ["https://www.resmigazete.gov.tr/e", "https://www.resmigazete.gov.tr/"],
     "city": "Türkiye Geneli",
     "kind": "html"
   },

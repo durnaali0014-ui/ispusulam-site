@@ -24,6 +24,10 @@ const excludeWords = /(?:sonuç|yerleştirme sonucu|mülakat sonucu|sınav sonuc
 const pageHints = /(?:duyuru|ilan|personel|insan.?kaynak|kariyer|istihdam|haber)/iu;
 const officialHost = (hostname) => /(?:^|\.)(?:gov\.tr|bel\.tr)$/iu.test(hostname)
   || /(?:^|\.)ibb\.istanbul$/iu.test(hostname);
+const trustedAggregatorHost = (hostname) => /(?:^|\.)memurjet\.com$/iu.test(hostname)
+  || /(?:^|\.)kadroatlasi\.com\.tr$/iu.test(hostname);
+const allowedSourceHost = (hostname, source) => officialHost(hostname)
+  || (source?.kind === 'aggregator' && trustedAggregatorHost(hostname));
 const decode = (value) => value
   .replace(/&nbsp;|&#160;/giu, ' ')
   .replace(/&amp;/giu, '&')
@@ -39,10 +43,10 @@ const text = (value) => decode(value
   .replace(/<[^>]+>/gu, ' ')
   .replace(/\s+/gu, ' ')).trim();
 
-function canonical(href, base) {
+function canonical(href, base, source) {
   try {
     const url = new URL(decode(href.trim()), base);
-    if (url.protocol !== 'https:' || !officialHost(url.hostname)) return null;
+    if (url.protocol !== 'https:' || !allowedSourceHost(url.hostname, source)) return null;
     url.hash = '';
     return url.toString();
   } catch {
@@ -50,12 +54,12 @@ function canonical(href, base) {
   }
 }
 
-function sourceLinks(document, baseUrl) {
+function sourceLinks(document, baseUrl, source) {
   const results = [];
   const anchors = [...document.matchAll(/<a\b([^>]*?)href\s*=\s*(["'])(.*?)\2([^>]*)>([\s\S]*?)<\/a>/giu)];
   for (const match of anchors) {
     const title = text(match[5]);
-    const url = canonical(match[3], baseUrl);
+    const url = canonical(match[3], baseUrl, source);
     if (!url || title.length < 10 || title.length > 320) continue;
     const combined = `${title} ${new URL(url).pathname}`;
     if (!matchWords.test(combined) || excludeWords.test(combined)) continue;
@@ -71,7 +75,7 @@ function sourceLinks(document, baseUrl) {
     if (!titleMatch || !linkMatch) continue;
     const title = text(titleMatch[1]);
     const href = linkMatch[2] ?? text(linkMatch[1]);
-    const url = canonical(href, baseUrl);
+    const url = canonical(href, baseUrl, source);
     const combined = `${title} ${url ? new URL(url).pathname : ''}`;
     if (url && matchWords.test(combined) && !excludeWords.test(combined)) results.push({ title, url });
   }
@@ -85,7 +89,7 @@ function discoveredPages(document, baseUrl, source) {
   for (const tag of linkTags) {
     if (!/(?:rss|atom|xml)/iu.test(tag)) continue;
     const href = tag.match(/\bhref\s*=\s*(["'])(.*?)\1/iu)?.[2];
-    const url = href && canonical(href, baseUrl);
+    const url = href && canonical(href, baseUrl, source);
     if (url && new URL(url).hostname === base.hostname) candidates.add(url);
   }
 
@@ -93,7 +97,7 @@ function discoveredPages(document, baseUrl, source) {
   for (const match of anchors) {
     const href = match[3];
     const label = text(match[5]);
-    const url = canonical(href, baseUrl);
+    const url = canonical(href, baseUrl, source);
     if (!url || new URL(url).hostname !== base.hostname) continue;
     if (/\.(?:pdf|jpe?g|png|gif|webp|svg|docx?|xlsx?|xls|zip)(?:$|[?#])/iu.test(new URL(url).pathname)) continue;
     if (pageHints.test(`${label} ${new URL(url).pathname}`)) candidates.add(url);
@@ -103,7 +107,7 @@ function discoveredPages(document, baseUrl, source) {
   return [...candidates].filter((url) => url !== baseUrl).slice(0, source.kind === 'municipality' ? 5 : 4);
 }
 
-async function fetchDocument(url) {
+async function fetchDocument(url, source) {
   let lastError;
   for (let attempt = 0; attempt < 2; attempt += 1) {
     try {
@@ -120,7 +124,7 @@ async function fetchDocument(url) {
         error.status = response.status;
         throw error;
       }
-      if (!officialHost(new URL(response.url || url).hostname)) throw new Error('İlan sayfası resmî alan dışına yönlendi; analiz atlandı.');
+      if (!allowedSourceHost(new URL(response.url || url).hostname, source)) throw new Error('İlan sayfası izin verilen kaynak alanı dışına yönlendi; analiz atlandı.');
       const contentType = response.headers.get('content-type') || '';
       if (!/(?:html|xml|rss|atom)/iu.test(contentType)) throw new Error(`Atlanan içerik türü: ${contentType || 'bilinmiyor'}`);
       return { url: response.url || url, body: (await response.text()).slice(0, 3_000_000) };
@@ -137,7 +141,7 @@ async function fetchDocument(url) {
 
 const generalEducation = 'Genel Lise / Tüm Ortaöğretim Alanları';
 const educationAliases = [
-  [generalEducation, ['herhangi bir lise', 'lise ve dengi', 'ortaöğretim mezunu', 'tüm ortaöğretim alanları', 'herhangi bir ortaöğretim']],
+  [generalEducation, ['herhangi bir lise', 'lise ve dengi', 'ortaöğretim mezunu', 'tüm ortaöğretim alanları', 'herhangi bir ortaöğretim', 'herhangi bir ortaöğretim programı']],
   ['Bilişim Teknolojileri', ['bilişim teknolojileri', 'bilgisayar alanı', 'bilgisayar programcılığı']],
   ['Elektrik-Elektronik Teknolojisi', ['elektrik-elektronik', 'elektrik elektronik', 'elektrik teknolojisi']],
   ['Metal Teknolojisi', ['metal teknolojisi', 'metal işleri']],
@@ -226,7 +230,7 @@ function parseNoticeRequirements(html, analyzedAt) {
   const kpssText = kpssLines.join(' ');
   const noKpss = /kpss.{0,60}(?:aranmaz|aranmayacak|istenmez|şartı yok|şartı bulunmamakta|talep edilmez)|(?:aranmaz|aranmayacak|istenmez|şartı yok).{0,60}kpss/iu.test(kpssText);
   const scoreContext = kpssText.match(/.{0,100}kpss.{0,180}/iu)?.[0] || kpssText;
-  const scoreMatch = scoreContext.match(/(?:en\s+az|taban\s+puan(?:ı)?\s*[:\-]?)\s*(\d{2,3}(?:[.,]\d+)?)/iu)
+  const scoreMatch = scoreContext.match(/(?:P\s*\d{2,3}\s*[≥>=]\s*|(?:en\s+az|taban\s+puan(?:ı)?\s*[:\-]?)\s*)(\d{2,3}(?:[.,]\d+)?)/iu)
     || scoreContext.match(/(\d{2,3}(?:[.,]\d+)?)\s*(?:puan\s*)?(?:ve\s+(?:üzeri|üstü)|şartı|puanı\s+istenir)/iu);
   const scoreType = kpssText.match(/\bP\s*\d{2,3}\b/iu)?.[0]?.replace(/\s+/gu, '') || '';
   const kpss = noKpss
@@ -237,7 +241,7 @@ function parseNoticeRequirements(html, analyzedAt) {
 
   const certificatePattern = /sertifika|belge|mesleki yeterlilik|operatörlük|ustalık|src\s*\d|özel güvenlik kimlik/iu;
   const certificateLines = contextEvidence(lines, certificatePattern, 10);
-  const certificateRequiredLines = certificateLines.filter((line) => /zorunlu|gerekli|sahip ol|aranır|aranmaktadır|belgelendiril|ibraz/iu.test(line));
+  const certificateRequiredLines = certificateLines.filter((line) => /zorunlu|gerekli|sahip ol|aranır|aranmaktadır|belgelendiril|ibraz|geçerlili|en az \d+ ay/iu.test(line));
   const certificates = certificateRequiredLines.length
     ? { status: 'required', items: certificateRequiredLines.slice(0, 4), evidence: certificateRequiredLines.slice(0, 2) }
     : certificateLines.length
@@ -286,7 +290,7 @@ async function scanSource(source) {
     const accessFailures = [];
     for (const candidateUrl of sourceUrls) {
       try {
-        firstPage = await fetchDocument(candidateUrl);
+        firstPage = await fetchDocument(candidateUrl, source);
         checkedUrl = candidateUrl;
         break;
       } catch (error) {
@@ -295,14 +299,14 @@ async function scanSource(source) {
     }
     if (!firstPage) throw new Error(`Resmî adresler açılamadı: ${accessFailures.join(' | ')}`);
     pagesFetched++;
-    for (const item of sourceLinks(firstPage.body, firstPage.url)) discovered.set(item.url, item);
+    for (const item of sourceLinks(firstPage.body, firstPage.url, source)) discovered.set(item.url, item);
 
     const pages = discoveredPages(firstPage.body, firstPage.url, source);
     for (const pageUrl of pages) {
       try {
-        const page = await fetchDocument(pageUrl);
+        const page = await fetchDocument(pageUrl, source);
         pagesFetched++;
-        for (const item of sourceLinks(page.body, page.url)) discovered.set(item.url, item);
+        for (const item of sourceLinks(page.body, page.url, source)) discovered.set(item.url, item);
       } catch (error) {
         pageErrors.push({ url: pageUrl, message: String(error?.message || error).slice(0, 120) });
       }
@@ -347,12 +351,44 @@ async function mapLimit(items, limit, worker) {
 }
 
 const now = new Date();
-const retained = new Map((previous.jobs || []).map((job) => [job.officialUrl, job]));
+const retained = new Map((previous.jobs || []).map((job) => [job.sourceUrl || job.officialUrl, job]));
 const results = await mapLimit(sources, 6, scanSource);
+function sourcePageTitle(document, fallback) {
+  const heading = document.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/iu)?.[1];
+  return heading ? text(heading).slice(0, 240) : fallback;
+}
+function officialApplicationUrl(document, baseUrl) {
+  const anchors = [...document.matchAll(/<a\b([^>]*?)href\s*=\s*(["'])(.*?)\2([^>]*)>([\s\S]*?)<\/a>/giu)];
+  for (const match of anchors) {
+    const url = canonical(match[3], baseUrl);
+    const label = text(match[5]);
+    if (url && officialHost(new URL(url).hostname) && /başvur|başvuru|kurum|ilan|kariyer/iu.test(`${label} ${new URL(url).pathname}`)) return url;
+  }
+  return '';
+}
+const secondaryLinks = [...new Map(results
+  .filter((result) => result.source.kind === 'aggregator' && result.ok)
+  .flatMap((result) => result.linksFound.slice(0, 36).map((link) => [link.url, { ...link, source: result.source }]))).values()];
+const secondaryDetails = await mapLimit(secondaryLinks, 4, async (link) => {
+  try {
+    const page = await fetchDocument(link.url, link.source);
+    const requirements = parseNoticeRequirements(page.body, now.toISOString());
+    return {
+      ...link,
+      url: page.url,
+      title: sourcePageTitle(page.body, link.title),
+      officialUrl: officialApplicationUrl(page.body, page.url),
+      requirements: requirements.textLength >= 160 ? requirements : null
+    };
+  } catch {
+    return { ...link, requirements: null, officialUrl: '' };
+  }
+});
 const sourceErrors = [];
 for (const result of results) {
   const source = result.source;
   if (!result.ok) sourceErrors.push({ source: source.name, url: source.url, message: result.error });
+  if (source.kind === 'aggregator') continue;
   for (const link of result.linksFound) {
     const existing = retained.get(link.url);
     const id = createHash('sha256').update(link.url).digest('hex').slice(0, 24);
@@ -375,6 +411,63 @@ for (const result of results) {
       lastSeenAt: now.toISOString()
     });
   }
+}
+function normalizedTitle(value) {
+  return foldTR(value).replace(/\b(?:personel|memur|is|ilan|alimi|duyurusu|duyuru|basvuru|sozlesmeli|kadro|kamu|202\d)\b/giu, ' ')
+    .replace(/[^a-z0-9]+/gu, ' ').trim().replace(/\s+/gu, ' ');
+}
+function matchingOfficialJob(title) {
+  const wanted = normalizedTitle(title);
+  if (!wanted) return null;
+  const wantedTokens = new Set(wanted.split(' ').filter((token) => token.length > 2));
+  let best = null;
+  let bestScore = 0;
+  let tied = false;
+  for (const job of retained.values()) {
+    if (job.recordType === 'third-party-listing') continue;
+    try { if (!officialHost(new URL(job.officialUrl).hostname)) continue; } catch { continue; }
+    const candidate = normalizedTitle(job.title);
+    if (!candidate) continue;
+    if (candidate === wanted || candidate.includes(wanted) || wanted.includes(candidate)) return job;
+    const candidateTokens = new Set(candidate.split(' ').filter((token) => token.length > 2));
+    const shared = [...wantedTokens].filter((token) => candidateTokens.has(token)).length;
+    const score = shared / Math.max(1, Math.min(wantedTokens.size, candidateTokens.size));
+    if (shared >= 2 && score > bestScore) { best = job; bestScore = score; tied = false; }
+    else if (shared >= 2 && score === bestScore) tied = true;
+  }
+  return bestScore >= 0.82 && !tied ? best : null;
+}
+for (const detail of secondaryDetails) {
+  if (!detail.requirements) continue;
+  const match = matchingOfficialJob(detail.title);
+  if (match) {
+    match.secondaryRequirements = detail.requirements;
+    match.secondaryAnalysisUrl = detail.url;
+    match.secondarySourceName = detail.source.name;
+    continue;
+  }
+  const key = detail.url;
+  const existing = retained.get(key);
+  retained.set(key, {
+    id: createHash('sha256').update(key).digest('hex').slice(0, 24),
+    title: detail.title,
+    institution: detail.source.name,
+    city: 'Türkiye Geneli',
+    educationField: null,
+    kpssRequirement: null,
+    kpssMinScore: null,
+    certificatesRequired: null,
+    driverLicense: null,
+    requirements: detail.requirements,
+    deadline: existing?.deadline || null,
+    sourceName: detail.source.name,
+    sourceUrl: detail.url,
+    analysisUrl: detail.url,
+    officialUrl: detail.officialUrl || detail.url,
+    recordType: 'third-party-listing',
+    createdAt: existing?.createdAt || now.toISOString(),
+    lastSeenAt: now.toISOString()
+  });
 }
 
 // Keep recently observed links as a short-lived archive; do not list ancient
@@ -399,7 +492,8 @@ const maxNoticeAnalyses = 100;
 const analysisCandidates = jobs
   .filter((job) => {
     try {
-      if (!officialHost(new URL(job.officialUrl).hostname)) return false;
+      if (!officialHost(new URL(job.analysisUrl || job.officialUrl).hostname)
+        && !(job.recordType === 'third-party-listing' && trustedAggregatorHost(new URL(job.analysisUrl || job.officialUrl).hostname))) return false;
     } catch {
       return false;
     }
@@ -412,7 +506,7 @@ const analysisCandidates = jobs
 const selectedAnalyses = [];
 const analyzedHosts = new Set();
 for (const job of analysisCandidates) {
-  const hostname = new URL(job.officialUrl).hostname;
+    const hostname = new URL(job.analysisUrl || job.officialUrl).hostname;
   if (analyzedHosts.has(hostname)) continue;
   analyzedHosts.add(hostname);
   selectedAnalyses.push(job);
@@ -421,7 +515,8 @@ for (const job of analysisCandidates) {
 
 const noticeAnalyses = await mapLimit(selectedAnalyses, 6, async (job) => {
   try {
-    const page = await fetchDocument(job.officialUrl);
+    const analysisSource = job.recordType === 'third-party-listing' ? { kind: 'aggregator' } : undefined;
+    const page = await fetchDocument(job.analysisUrl || job.officialUrl, analysisSource);
     const requirements = parseNoticeRequirements(page.body, now.toISOString());
     if (requirements.textLength < 160) {
       return {
@@ -450,10 +545,34 @@ const noticeAnalyses = await mapLimit(selectedAnalyses, 6, async (job) => {
 for (const { job, requirements } of noticeAnalyses) {
   job.requirements = requirements;
 }
+for (const job of retained.values()) {
+  const secondary = job.secondaryRequirements;
+  if (secondary?.status === 'read' && (!job.requirements || job.requirements.status === 'unavailable')) {
+    job.requirements = { ...secondary, secondarySourceName: job.secondarySourceName, secondarySourceUrl: job.secondaryAnalysisUrl };
+    continue;
+  }
+  if (!secondary?.status || !job.requirements || job.requirements.status !== 'read') continue;
+  const primary = job.requirements;
+  if (primary.education?.status === 'not_found' && secondary.education?.status === 'required') primary.education = secondary.education;
+  if (primary.kpss?.status === 'not_found' && secondary.kpss?.status !== 'not_found') primary.kpss = secondary.kpss;
+  else if (primary.kpss?.status === 'required' && secondary.kpss?.status === 'required') {
+    primary.kpss = {
+      ...primary.kpss,
+      requirement: primary.kpss.requirement.match(/P\s*\d{2,3}/iu) ? primary.kpss.requirement : secondary.kpss.requirement,
+      minScore: primary.kpss.minScore ?? secondary.kpss.minScore,
+      evidence: [...new Set([...(primary.kpss.evidence || []), ...(secondary.kpss.evidence || [])])].slice(0, 2)
+    };
+  }
+  if (primary.driverLicense?.status === 'not_found' && secondary.driverLicense?.status !== 'not_found') primary.driverLicense = secondary.driverLicense;
+  if ((primary.certificates?.status === 'not_found' || primary.certificates?.status === 'mentioned') && secondary.certificates?.status === 'required') primary.certificates = secondary.certificates;
+  primary.secondarySourceName = job.secondarySourceName;
+  primary.secondarySourceUrl = job.secondaryAnalysisUrl;
+}
 
 const sourceResults = results.map((result) => ({
   id: result.source.id,
   name: result.source.name,
+  kind: result.source.kind,
   url: result.checkedUrl || result.source.url,
   fallbackUsed: Boolean(result.fallbackUsed),
   city: result.source.city || 'Türkiye Geneli',
