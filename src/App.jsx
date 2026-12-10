@@ -6,6 +6,9 @@ import {
   signInWithCustomToken,
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
+  signInAnonymously,
+  EmailAuthProvider,
+  linkWithCredential,
   signOut
 } from 'firebase/auth';
 import {
@@ -644,22 +647,58 @@ export default function App() {
   // 1. ADIM: FIREBASE AUTH BAŞLATMA (ZORUNLU KURAL 3)
   // --------------------------------------------------------------------------
   useEffect(() => {
-    const initAuth = async () => {
-      try {
-        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-          await signInWithCustomToken(auth, __initial_auth_token);
-        }
-      } catch (err) {
-        console.error('Auth başlatma hatası:', err);
-      }
+    let alive = true;
+    let initialAuthAttempted = false;
+    let hasSeenUser = false;
+    let anonymousSignInPending = false;
+
+    const enterAnonymousSession = () => {
+      if (anonymousSignInPending) return;
+      anonymousSignInPending = true;
+      signInAnonymously(auth)
+        .catch((err) => {
+          console.error('Anonim oturum başlatılamadı:', err);
+          if (alive) {
+            setUser(null);
+            setAuthReady(true);
+            showToast('Girişsiz profil kaydı açılamadı. Firebase Console’da Anonim oturum açmayı etkinleştirin.', 'error');
+          }
+        })
+        .finally(() => {
+          anonymousSignInPending = false;
+        });
     };
-    initAuth();
 
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
-      setUser(currentUser);
-      setAuthReady(true);
+      if (!alive) return;
+      if (currentUser) {
+        hasSeenUser = true;
+        setUser(currentUser);
+        setAuthReady(true);
+        return;
+      }
+
+      setUser(null);
+      if (hasSeenUser) {
+        enterAnonymousSession();
+        return;
+      }
+      if (initialAuthAttempted) return;
+      initialAuthAttempted = true;
+
+      if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+        signInWithCustomToken(auth, __initial_auth_token).catch((err) => {
+          console.error('Özel oturum başlatılamadı:', err);
+          enterAnonymousSession();
+        });
+      } else {
+        enterAnonymousSession();
+      }
     });
-    return () => unsubscribe();
+    return () => {
+      alive = false;
+      unsubscribe();
+    };
   }, []);
 
   // --------------------------------------------------------------------------
@@ -865,7 +904,12 @@ export default function App() {
         await signInWithEmailAndPassword(auth, authEmail, authPassword);
         showToast('Hesabınıza başarıyla giriş yapıldı.', 'success');
       } else {
-        await createUserWithEmailAndPassword(auth, authEmail, authPassword);
+        if (auth.currentUser?.isAnonymous) {
+          const credential = EmailAuthProvider.credential(authEmail, authPassword);
+          await linkWithCredential(auth.currentUser, credential);
+        } else {
+          await createUserWithEmailAndPassword(auth, authEmail, authPassword);
+        }
         showToast('Yeni hesabınız oluşturuldu.', 'success');
       }
       setAuthModalOpen(false);
@@ -1198,7 +1242,7 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans">
       {/* BİLDİRİM TOAST */}
       {toastMessage && (
-        <div className="fixed bottom-4 right-4 z-50 max-w-md bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl border border-slate-700 flex items-start gap-3 animate-fade-in">
+      <div className="fixed bottom-4 left-3 right-3 sm:left-auto sm:right-4 z-50 mx-auto max-w-md bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl border border-slate-700 flex items-start gap-3 animate-fade-in">
           {toastMessage.type === 'error' ? (
             <AlertTriangle className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
           ) : toastMessage.type === 'success' ? (
@@ -1212,7 +1256,7 @@ export default function App() {
 
       {/* ÜST ŞEFFAF SİSTEM DURUMU ŞERİDİ */}
       <div className="bg-slate-900 text-slate-200 text-xs border-b border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 py-2 flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-3">
             <span className="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -1234,15 +1278,15 @@ export default function App() {
 
       {/* ANA ÜST MENÜ (NAVBAR) */}
       <header className="bg-white border-b border-slate-200 sticky top-0 z-30">
-        <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 h-16 flex items-center justify-between gap-2 sm:gap-4">
           {/* Logo */}
-          <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm">
               <Briefcase className="w-5 h-5" />
             </div>
-            <div>
+            <div className="min-w-0">
               <h1 className="text-lg font-bold tracking-tight text-slate-900 leading-none">İşPusulam</h1>
-              <p className="text-[11px] text-slate-500 mt-0.5">Resmî İlan Takip & Şehir Karşılaştırma</p>
+              <p className="hidden sm:block text-[11px] text-slate-500 mt-0.5 truncate">Resmî İlan Takip & Şehir Karşılaştırma</p>
             </div>
           </div>
 
@@ -1284,7 +1328,7 @@ export default function App() {
           </nav>
 
           {/* Sağ İşlemler: Bildirimler & Oturum */}
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-2">
             <button
               onClick={() => setNotifDrawerOpen(!notifDrawerOpen)}
               className="relative p-2.5 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors"
@@ -1317,10 +1361,11 @@ export default function App() {
             ) : (
               <button
                 onClick={() => setAuthModalOpen(true)}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-900 text-white text-xs sm:text-sm font-medium hover:bg-slate-800 transition-colors"
+                aria-label="Giriş yap veya hesap oluştur"
+                className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-lg bg-slate-900 text-white text-xs sm:text-sm font-medium hover:bg-slate-800 transition-colors"
               >
                 <LogIn className="w-4 h-4" />
-                <span>Giriş / Kayıt</span>
+                <span className="hidden sm:inline">Giriş / Kayıt</span>
               </button>
             )}
 
@@ -1424,7 +1469,7 @@ export default function App() {
       )}
 
       {/* ANA İÇERİK ALANI */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-4 py-4 sm:py-6">
         {/* ================================================================== */}
         {/* SEKME 1: İLAN TAKİBİ (SAHTE VERİ YOK, TEKİLLEŞTİRME, RESMÎ LİNK) */}
         {/* ================================================================== */}
@@ -1670,7 +1715,7 @@ export default function App() {
                         </div>
 
                         {/* Sağ Aksiyon Butonları */}
-                        <div className="flex sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end justify-end gap-2 shrink-0">
+                        <div className="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end justify-end gap-2 shrink-0">
                           <a
                             href={job.officialUrl}
                             target="_blank"
@@ -2070,7 +2115,7 @@ export default function App() {
         {activeTab === 'profile' && (
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {/* Sol 2 Kolon: Aday Profili */}
-            <div className="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div className="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
               <div className="flex items-center justify-between pb-4 border-b border-slate-200">
                 <div>
                   <h2 className="text-lg font-bold text-slate-900">Aday Profili ve Eşleştirme Kriterleri</h2>
@@ -2084,6 +2129,11 @@ export default function App() {
               </div>
 
               <form onSubmit={handleSaveProfile} className="mt-5 space-y-4">
+                {user?.isAnonymous && (
+                  <div className="p-3 rounded-xl bg-sky-50 border border-sky-200 text-xs text-sky-900">
+                    Profiliniz Gmail girişi olmadan bu tarayıcıdaki anonim hesabınıza kaydedilir. Tarayıcı verileri silinirse veya başka cihaza geçerseniz bu profile erişemezsiniz. İsterseniz daha sonra e-posta ve parola ile hesap oluşturarak profilinizi aynı hesaba bağlayabilirsiniz.
+                  </div>
+                )}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-semibold text-slate-700 mb-1">Ad Soyad / Rumuz</label>
@@ -2273,7 +2323,7 @@ export default function App() {
             </div>
 
             {/* Sağ Kolon: Özel Erişimli, Şifreli, Silinebilir Belge Kasası */}
-            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between space-y-5">
+            <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm flex flex-col justify-between space-y-5">
               <div className="space-y-4">
                 <div className="flex items-center gap-2.5 pb-3 border-b border-slate-200">
                   <div className="w-9 h-9 rounded-xl bg-slate-900 text-emerald-400 flex items-center justify-center">
@@ -2895,7 +2945,7 @@ export default function App() {
           onClick={() => setAuthModalOpen(false)}
         >
           <div
-            className="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4"
+            className="bg-white rounded-2xl max-w-md w-full p-4 sm:p-6 shadow-2xl space-y-4"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
@@ -2908,7 +2958,7 @@ export default function App() {
             </div>
 
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600">
-              Güvenlik ilkesi gereği <strong>e-Devlet veya İŞKUR parolanız kesinlikle istenmez</strong>. Yalnızca İşPusulam hesabınız için e-posta veya Google girişi kullanılır.
+              Profilinizi kaydetmek için Gmail girişi gerekmez; site otomatik anonim oturum açar. Bu bölüm, mevcut bir hesaba giriş yapmak veya profilinizi e-posta ve parola ile kalıcı hesaba bağlamak içindir. <strong>e-Devlet ya da İŞKUR parolanızı istemeyiz.</strong>
             </div>
 
             {authError && (
