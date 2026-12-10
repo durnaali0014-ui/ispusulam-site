@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T13:12:10.375Z",
+  "updatedAt": "2026-12-10T13:18:21.446Z",
   "scannedSources": 79,
   "sourceCount": 91,
   "sourceErrors": [
     {
       "source": "T.C. Resmî Gazete İlanları",
       "url": "https://www.resmigazete.gov.tr/e",
-      "message": "Resmî adresler açılamadı: https://www.resmigazete.gov.tr/e: HTTP 400 | https://resmigazete.gov.tr/e: HTTP 400 | https://www.resmigazete.gov.tr/: HTTP 400"
+      "message": "Resmî adresler açılamadı: https://www.resmigazete.gov.tr/e: HTTP 400 | https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm: HTTP 400 | https://www.resmigazete"
     },
     {
       "source": "Aydın Belediyesi",
@@ -76,7 +76,7 @@
       "linksFound": 6,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ssb-duyurular",
@@ -89,7 +89,7 @@
       "linksFound": 35,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "gsb-personel-duyurular",
@@ -102,7 +102,7 @@
       "linksFound": 7,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "kariyer-kapisi-aktif-ilanlar",
@@ -115,7 +115,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "iskur-acik-isler",
@@ -128,7 +128,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "osym-kpss-duyurulari",
@@ -141,7 +141,7 @@
       "linksFound": 245,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "resmi-gazete-ilanlar",
@@ -153,8 +153,8 @@
       "pagesFetched": 0,
       "linksFound": 0,
       "pageErrors": [],
-      "error": "Resmî adresler açılamadı: https://www.resmigazete.gov.tr/e: HTTP 400 | https://resmigazete.gov.tr/e: HTTP 400 | https://www.resmigazete.gov.tr/: HTTP 400",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "error": "Resmî adresler açılamadı: https://www.resmigazete.gov.tr/e: HTTP 400 | https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4.htm: HTTP 400 | https://www.resmigazete",
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "tbb-duyurular",
@@ -167,7 +167,7 @@
       "linksFound": 3,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ilan-gov-tr",
@@ -180,7 +180,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "meb-personel-duyurulari",
@@ -193,7 +193,7 @@
       "linksFound": 8,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-01",
@@ -206,7 +206,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-02",
@@ -219,7 +219,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-03",
@@ -232,7 +232,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-04",
@@ -245,7 +245,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-05",
@@ -258,7 +258,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-06",
@@ -271,7 +271,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-07",
@@ -293,7 +293,7 @@
         }
       ],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-08",
@@ -306,7 +306,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-09",
@@ -319,7 +319,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://aydin.bel.tr/: fetch failed | https://www.aydin.bel.tr: fetch failed | http://aydin.bel.tr/: fetch failed",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-10",
@@ -332,7 +332,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-11",
@@ -345,7 +345,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-12",
@@ -358,7 +358,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-13",
@@ -371,7 +371,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://bitlis.bel.tr/: HTTP 403 | https://www.bitlis.bel.tr: HTTP 403",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-14",
@@ -384,7 +384,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-15",
@@ -397,7 +397,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-16",
@@ -410,7 +410,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-17",
@@ -428,7 +428,7 @@
         }
       ],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-18",
@@ -441,7 +441,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-19",
@@ -454,7 +454,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://www.corum.bel.tr/: HTTP 468 | https://corum.bel.tr/: HTTP 468",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-20",
@@ -467,7 +467,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-21",
@@ -480,7 +480,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-22",
@@ -493,7 +493,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-23",
@@ -506,7 +506,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://www.elazig.bel.tr/duyurular/: HTTP 403 | https://elazig.bel.tr/duyurular/: HTTP 403 | https://www.elazig.bel.tr: HTTP 403",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-24",
@@ -519,7 +519,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-25",
@@ -532,7 +532,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-26",
@@ -545,7 +545,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://www.eskisehir.bel.tr/tum-duyurular: fetch failed | https://eskisehir.bel.tr/2026/duyurular.html: fetch failed | https://www.eskisehir.bel.tr: fetc",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-27",
@@ -558,7 +558,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-28",
@@ -571,7 +571,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-29",
@@ -584,7 +584,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-30",
@@ -597,7 +597,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-31",
@@ -610,7 +610,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-32",
@@ -623,7 +623,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-33",
@@ -636,7 +636,7 @@
       "linksFound": 12,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-34",
@@ -649,7 +649,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-35",
@@ -662,7 +662,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-36",
@@ -675,7 +675,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-37",
@@ -693,7 +693,7 @@
         }
       ],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-38",
@@ -706,7 +706,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-39",
@@ -719,7 +719,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-40",
@@ -732,7 +732,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-41",
@@ -745,7 +745,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://www.kocaeli.bel.tr/index.html: fetch failed | https://kocaeli.bel.tr/index.html: fetch failed | https://www.kocaeli.bel.tr: fetch failed",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-42",
@@ -758,7 +758,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-43",
@@ -771,7 +771,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-44",
@@ -784,7 +784,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://malatya.bel.tr/: fetch failed | https://www.malatya.bel.tr: fetch failed",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-45",
@@ -797,7 +797,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-46",
@@ -810,7 +810,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-47",
@@ -823,7 +823,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-48",
@@ -836,7 +836,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://mugla.bel.tr/: fetch failed | https://www.mugla.bel.tr: fetch failed | https://ebelediye.mugla.bel.tr/: fetch failed",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-49",
@@ -849,7 +849,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://mus.bel.tr/: fetch failed | https://www.mus.bel.tr: fetch failed",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-50",
@@ -862,7 +862,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-51",
@@ -875,7 +875,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-52",
@@ -888,7 +888,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-53",
@@ -901,7 +901,7 @@
       "linksFound": 7,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-54",
@@ -914,7 +914,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-55",
@@ -927,7 +927,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-56",
@@ -940,7 +940,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-57",
@@ -953,7 +953,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-58",
@@ -966,7 +966,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://sivas.bel.tr/duyurular: fetch failed | https://www.sivas.bel.tr: fetch failed",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-59",
@@ -984,7 +984,7 @@
         }
       ],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-60",
@@ -997,7 +997,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-61",
@@ -1010,7 +1010,7 @@
       "linksFound": 5,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-62",
@@ -1023,7 +1023,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-63",
@@ -1036,7 +1036,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-64",
@@ -1049,7 +1049,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-65",
@@ -1062,7 +1062,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": "Resmî adresler açılamadı: https://van.bel.tr/: fetch failed | https://www.van.bel.tr: fetch failed",
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-66",
@@ -1075,7 +1075,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-67",
@@ -1088,7 +1088,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-68",
@@ -1101,7 +1101,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-69",
@@ -1114,7 +1114,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-70",
@@ -1127,7 +1127,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-71",
@@ -1140,7 +1140,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-72",
@@ -1153,7 +1153,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-73",
@@ -1171,7 +1171,7 @@
         }
       ],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-74",
@@ -1184,7 +1184,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-75",
@@ -1197,7 +1197,7 @@
       "linksFound": 2,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-76",
@@ -1210,7 +1210,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-77",
@@ -1223,7 +1223,7 @@
       "linksFound": 1,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-78",
@@ -1236,7 +1236,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-79",
@@ -1258,7 +1258,7 @@
         }
       ],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-80",
@@ -1276,7 +1276,7 @@
         }
       ],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "belediye-81",
@@ -1289,7 +1289,7 @@
       "linksFound": 0,
       "pageErrors": [],
       "error": null,
-      "checkedAt": "2026-12-10T13:12:10.375Z"
+      "checkedAt": "2026-12-10T13:18:21.446Z"
     }
   ],
   "jobs": [
@@ -1336,7 +1336,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi--IlsylX",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "121bfa6f04fefffae7f991cf",
@@ -1398,7 +1398,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/4b-sozlesmeli-personel-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-kazanan-adaylara-duyuru-lrVkYL",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7b58425587a376a1486bb261",
@@ -1447,7 +1447,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/4b-sozlesmeli-personel-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-KLhEof",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ad035d53e0251055f2ea4806",
@@ -1492,7 +1492,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-4b-sozlesmeli-personel-alimi-giris-sinavi-Yp1DMr",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "39acebecf49fc4821c0e42ec",
@@ -1504,13 +1504,42 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "read",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "textLength": 1496,
+        "education": {
+          "status": "not_found",
+          "fields": [],
+          "evidence": [
+            "Gerekmesi durumunda, T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı Personel ve Eğitim Dairesi Başkanlığı&rsquo;nın (312) 411 97 00 ve (312) 411 96 85 numaralı telefon numaraları ile iletişime ge&ccedil;ilebilir. Sonraki Duyuru"
+          ]
+        },
+        "kpss": {
+          "status": "not_found",
+          "requirement": "",
+          "minScore": null,
+          "evidence": []
+        },
+        "driverLicense": {
+          "status": "not_found",
+          "classes": [],
+          "evidence": []
+        },
+        "certificates": {
+          "status": "not_found",
+          "items": [],
+          "evidence": []
+        },
+        "additionalRequirements": []
+      },
       "deadline": null,
       "sourceName": "Savunma Sanayii Başkanlığı",
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-giris-sinavi-vpARGJ",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "69969f01176515043fd96d18",
@@ -1528,7 +1557,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-giris-sinavi-fRbueG",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8d37f1acf2c52607f53e464a",
@@ -1546,7 +1575,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-oJDTva",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9cd46eeb097f4ced0f79d507",
@@ -1564,7 +1593,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-son-basvuru-tarihinin-uzatilmasi-3Z41vI",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "15c31e5066d3d7ee9b4bd0c7",
@@ -1582,7 +1611,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-VDblOj",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c7372d68e0b36a90501b8752",
@@ -1600,7 +1629,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-istihdami-icin-yayimlanan-ilan-sonucu-ise-alim-komisyonu-tarafindan-NBldqP",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4cc21de011fa37aaf6184cb8",
@@ -1618,7 +1647,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-istihdami-icin-yayimlanan-ilan-sonucu-teknik-komisyon-tarafindan-ger-Zmy4a4",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "00f17799b721e57a3558c650",
@@ -1636,7 +1665,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-d6sILE",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:41.224Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "378167d7001806c7107cfe5f",
@@ -1654,7 +1683,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-h5lDPw",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9177fcc5fd513196b3c3b139",
@@ -1672,7 +1701,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duyuru-2-FZITFI",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "41a1fb732d6825b4cafac9f3",
@@ -1690,7 +1719,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duyuru-xA8tuy",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "503d890a3721eaa36ad0a22b",
@@ -1708,7 +1737,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-wh1vdO",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "bf211190f7866e56f74dc72e",
@@ -1726,7 +1755,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-5EmdJv",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c41492151e5f14615cd46553",
@@ -1744,7 +1773,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-JiWZTO",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3f36de30566f3c133cb78316",
@@ -1762,7 +1791,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-oY68EI",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "23faf0f7c7d2fb178c0d91f3",
@@ -1780,7 +1809,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-Jx2gTt",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6dda821a4201208fc12f8d9f",
@@ -1798,7 +1827,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-ty0xMC",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b81f92dfa5d53ce8aa2f5caa",
@@ -1816,7 +1845,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-rS1qcA",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f64e3c46a4dfa2a852a41940",
@@ -1834,7 +1863,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-2uynfu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8ceab1119709b9059c187dc8",
@@ -1852,7 +1881,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/ekpss-20241-kapsaminda-yerlestirilmeye-hak-kazanan-adaylara-iliskin-duyuru-Mm9gSZ",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "cc55d91182931964a0b7d3c2",
@@ -1870,7 +1899,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-L30ofX",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d3f9d15b7e0f51cc4ad68362",
@@ -1888,7 +1917,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-x79nyQ",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1af97359f6dccf8009e59ec5",
@@ -1906,7 +1935,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-PH5Ool",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "62a7bfd37a602b3819c44d3c",
@@ -1924,7 +1953,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-5j3vn6",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ecd3ecdb9286cd85ca9d3313",
@@ -1942,7 +1971,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-H9Wrxf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "983442f73060b57f9d1d2eb5",
@@ -1960,7 +1989,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-icin-sozlu-sinav-tarihi-duyurusu-nz3H3q",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8cad6c5a4afa321b9481f89e",
@@ -1978,7 +2007,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-AMGuCo",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9699c5979ad2de6c9fe8ee12",
@@ -1996,7 +2025,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-ilan-sonucu-yazili-sinava-katilmaya-hak-kazanan-WzSIoQ",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "33570ef88be552db34fa53d8",
@@ -2014,7 +2043,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-fMWTAW",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d68cadaeec6de74567d116da",
@@ -2032,7 +2061,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/2020-ekpss-kapsaminda-yerlestirilmeye-hak-kazanan-adaylara-iliskin-duyuru-per6Yt",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "84c682052189828e9f9d7714",
@@ -2079,7 +2108,7 @@
       "officialUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4b8e2992f1dfdca4ee5caf34",
@@ -2102,7 +2131,7 @@
       "officialUrl": "https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "49b33bd18154d68f95b00f4c",
@@ -2161,7 +2190,7 @@
       "officialUrl": "https://www.osym.gov.tr/SinavGrubu/Menu/338",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2fa5c7ee396c564d4d1145eb",
@@ -2215,7 +2244,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuzlar-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2d7a51e8db73b52c8ca39f43",
@@ -2269,7 +2298,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "627d58cffd0efaf2619742fa",
@@ -2323,7 +2352,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ee7482746204f1ea0e18d91f",
@@ -2335,13 +2364,52 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "read",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "textLength": 1740,
+        "education": {
+          "status": "not_found",
+          "fields": [],
+          "evidence": [
+            "TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-2.",
+            "TABLO-2. Ön Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-3."
+          ]
+        },
+        "kpss": {
+          "status": "required",
+          "requirement": "KPSS",
+          "minScore": null,
+          "evidence": [
+            "KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı",
+            "https://sonuc.osym.gov.tr KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar KPSS-2026/1 TERCİH KILAVUZU"
+          ]
+        },
+        "driverLicense": {
+          "status": "not_found",
+          "classes": [],
+          "evidence": []
+        },
+        "certificates": {
+          "status": "mentioned",
+          "items": [
+            "Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler",
+            "Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler Aday İşlemleri Sistemi"
+          ],
+          "evidence": [
+            "Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler",
+            "Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler Aday İşlemleri Sistemi"
+          ]
+        },
+        "additionalRequirements": []
+      },
       "deadline": null,
       "sourceName": "ÖSYM KPSS Duyuru ve Tercih İlanları",
       "officialUrl": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "833340b5a06ce586177fd655",
@@ -2359,7 +2427,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026kpss-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "73d0b37d20474f14802aca92",
@@ -2377,7 +2445,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20252-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "04009d40b4f09ddff41ecb95",
@@ -2395,7 +2463,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2f8d3f99749e565339d07c48",
@@ -2413,7 +2481,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20251-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ce5ced0c2e38de1689983855",
@@ -2431,7 +2499,7 @@
       "officialUrl": "https://www.osym.gov.tr/2025kpss-a-grubu-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a2430d64ffb416826c059fcf",
@@ -2449,7 +2517,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20254-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3de16647e5dbb1fa4b7bed1b",
@@ -2467,7 +2535,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20253-cevre-sehircilik-ve-iklim-degisikligi-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fae4ec0d9ec40054ac6a452a",
@@ -2485,7 +2553,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20242-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b68846879bf8e8f6b9cc62f3",
@@ -2503,7 +2571,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20247-kentsel-donusum-baskanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a87e69e7fb0ebd15ae12f5a3",
@@ -2521,7 +2589,7 @@
       "officialUrl": "https://www.osym.gov.tr/2024kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuzlar-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "742aee63698323dbe98937c3",
@@ -2539,7 +2607,7 @@
       "officialUrl": "https://www.osym.gov.tr/2024kpss-ortaogretim-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "46226a087dc4f96dc58b3f8c",
@@ -2557,7 +2625,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20241-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5cf19704d0c75351611d883d",
@@ -2575,7 +2643,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20246-mill-egitim-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8632f70f19e0c99554f42305",
@@ -2593,7 +2661,7 @@
       "officialUrl": "https://www.osym.gov.tr/2024kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "edee4284f8da7991da63efc9",
@@ -2611,7 +2679,7 @@
       "officialUrl": "https://www.osym.gov.tr/2024kpss-lisansalanoabt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c1e55c193d8a6292e11114b6",
@@ -2629,7 +2697,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20245-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8e5e35b04f6c5e21d415b3db",
@@ -2647,7 +2715,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20244-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e7f226ca55958c45b1e8025f",
@@ -2665,7 +2733,7 @@
       "officialUrl": "https://www.osym.gov.tr/milli-egitim-bakanligi-kpss20243-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6f35e79e143e0154a5450e5c",
@@ -2683,7 +2751,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20232-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "12709f2fd44d7280c45c552b",
@@ -2701,7 +2769,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20237-cevre-sehircilik-ve-iklim-degisikligi-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "36dc9a485ea17bb21120e368",
@@ -2719,7 +2787,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20236-sosyal-guvenlik-kurumu-baskanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ab36ee8532627806714d8d1e",
@@ -2737,7 +2805,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20231-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9bb942b2f9cbcb602a1d5e11",
@@ -2755,7 +2823,7 @@
       "officialUrl": "https://www.osym.gov.tr/2023kpss-lisansalanoabt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1e285858560351babcfe43fb",
@@ -2773,7 +2841,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20235-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5084b50a453dca0e4d9332a5",
@@ -2791,7 +2859,7 @@
       "officialUrl": "https://www.osym.gov.tr/milli-egitim-bakanligi-kpss20234-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "dad59c2b2408c3bd90707cd0",
@@ -2809,7 +2877,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20233-sanayi-ve-teknoloji-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fa42c8527ea28879f8efc10a",
@@ -2827,7 +2895,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20222-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e8a5f90f0f93523b2383a2d3",
@@ -2845,7 +2913,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202213-tarim-ve-orman-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "87c6a9e23666abb4daffd7f0",
@@ -2863,7 +2931,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202212-cevre-sehircilik-ve-iklim-degisikligi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "789baff0952a726182cc240b",
@@ -2881,7 +2949,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202211-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9d6567233bcfd22e1d64976f",
@@ -2899,7 +2967,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202210-cevre-sehircilik-ve-iklim-degisikligi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2f006830758ae9ed9ddeb0ce",
@@ -2917,7 +2985,7 @@
       "officialUrl": "https://www.osym.gov.tr/2022kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuzlar-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "67482bbddee5cdf4dcee4dad",
@@ -2935,7 +3003,7 @@
       "officialUrl": "https://www.osym.gov.tr/2022kpss-ortaogretim-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fae0e7cb3b35110ec24b740b",
@@ -2953,7 +3021,7 @@
       "officialUrl": "https://www.osym.gov.tr/2022kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3d132fd48a81c735ceea5a60",
@@ -2971,7 +3039,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20221-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9619c69d58c6cd57403e2ead",
@@ -2989,7 +3057,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20229-cevre-sehircilik-ve-iklim-degisikligi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablo",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1a33044b33ce62b7e96268ce",
@@ -3007,7 +3075,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20228-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d9525a29e017fd85e37f43ca",
@@ -3025,7 +3093,7 @@
       "officialUrl": "https://www.osym.gov.tr/2022kpss-lisansalanoabt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b6b9772825a158adae9b5042",
@@ -3043,7 +3111,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20227-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f760f4e0cfcc0717d9034447",
@@ -3061,7 +3129,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20226-sosyal-guvenlik-kurumu-baskanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "43629a5881465553f8ababa3",
@@ -3079,7 +3147,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20225-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7f7a0ad05bdfe944cb8258cd",
@@ -3097,7 +3165,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20224-aile-ve-sosyal-hizmetler-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6d8462a0cf64420ea68c308a",
@@ -3115,7 +3183,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20223-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1386ce3e5fb9adf60a53abc0",
@@ -3133,7 +3201,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20212-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4e19b086adf8fab35ef8649f",
@@ -3151,7 +3219,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202110-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "110ddd2d4c326634bf9c99eb",
@@ -3169,7 +3237,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20219-ticaret-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "45f7af372c3ee07a6db4a3cb",
@@ -3187,7 +3255,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20218-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "dbbe293159d5887c7f8e99ba",
@@ -3205,7 +3273,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20217-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "51d534773f6051fe482e7146",
@@ -3223,7 +3291,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20211-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4317672aea34d86d5d991c57",
@@ -3241,7 +3309,7 @@
       "officialUrl": "https://www.osym.gov.tr/2021kpss-a-grubu-ve-ogretmenlik-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b2d1aafec042622206cf5504",
@@ -3259,7 +3327,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20214-ulastirma-ve-altyapi-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c932910914313888b9351a2c",
@@ -3277,7 +3345,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20215-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0533fd433aeb83116578d77b",
@@ -3295,7 +3363,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20216-ticaret-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c354b35cbd8d6f08fdf06921",
@@ -3313,7 +3381,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20213-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2f2cbd514b81d5f0510a4bbe",
@@ -3331,7 +3399,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yeniden-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "409dc01dd91f09ff23571b8a",
@@ -3349,7 +3417,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20202-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fd84f6bc5e0b748b749749a2",
@@ -3367,7 +3435,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202014-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "665ae9cda4fda0e0bb3a2257",
@@ -3385,7 +3453,7 @@
       "officialUrl": "https://www.osym.gov.tr/2020kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuzlar-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e0f71dffbfe23d0e9d7057fb",
@@ -3403,7 +3471,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202013-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a73479fc5e77758c389af97e",
@@ -3421,7 +3489,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3bdfc2302ebdac00504170aa",
@@ -3439,7 +3507,7 @@
       "officialUrl": "https://www.osym.gov.tr/2020kpss-ortaogretim-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fec472868448f1e86cb75708",
@@ -3457,7 +3525,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202011-saglik-bakanligi-kadrolarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "50a01e3d3ebcabda6dff2264",
@@ -3475,7 +3543,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e0ae05ea125768cb5d87f1d0",
@@ -3493,7 +3561,7 @@
       "officialUrl": "https://www.osym.gov.tr/2020kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ec0001cc0c1219b667083d57",
@@ -3511,7 +3579,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fcd44f54bd93cd84c7585078",
@@ -3529,7 +3597,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d8ddba2cb2de54a705f21e72",
@@ -3547,7 +3615,7 @@
       "officialUrl": "https://www.osym.gov.tr/2020kpss-lisansalanoabt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3322573bd674caa8d4280bbe",
@@ -3565,7 +3633,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "45ecbb5faf034131ae406951",
@@ -3583,7 +3651,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ce5f55345219528450f1cc5e",
@@ -3601,7 +3669,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a312b6647e99d58a8952b38c",
@@ -3619,7 +3687,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "292557fb110137aba9fced63",
@@ -3637,7 +3705,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablo",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5e81862d043892a1d1b27f52",
@@ -3655,7 +3723,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "203768c014837716eccdb20b",
@@ -3673,7 +3741,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "395fde0cf4752d39f0fc4ba2",
@@ -3691,7 +3759,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20192-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8afa3e561f936523fed17c4e",
@@ -3709,7 +3777,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20196-aile-calisma-ve-sosyal-hizmetler-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "763d62879b4aefe4ccedcd13",
@@ -3727,7 +3795,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20195-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "44eb859907623de46aab8b5e",
@@ -3745,7 +3813,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20194-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5c0e94fb4fc67bed38c22b82",
@@ -3763,7 +3831,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20191-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8ef06c263cfe643e1d7a58c5",
@@ -3781,7 +3849,7 @@
       "officialUrl": "https://www.osym.gov.tr/2019kpss-lisansalanoabt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0a2afc1560536ceb7aec1344",
@@ -3799,7 +3867,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20193-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "efda6c9d352a5703774c8386",
@@ -3817,7 +3885,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20182-bazi-kamu-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "14d69e6634c770bb71a07d95",
@@ -3835,7 +3903,7 @@
       "officialUrl": "https://www.osym.gov.tr/2018kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d463c7540ee75210e7d72371",
@@ -3853,7 +3921,7 @@
       "officialUrl": "https://www.osym.gov.tr/2018kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e250c1292ad1f0e54b6b186f",
@@ -3871,7 +3939,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20187-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "bc3706d33eab35bab7d2fedc",
@@ -3889,7 +3957,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20186-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9b079d1731b63b2af36ddb49",
@@ -3907,7 +3975,7 @@
       "officialUrl": "https://www.osym.gov.tr/2018kpss-ortaogretim-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6d395b0bcbba662ed482b0ab",
@@ -3925,7 +3993,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20181-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e64ec03fffecea10c94709ef",
@@ -3943,7 +4011,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20185-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2984a1230a0a2fb0b73642c8",
@@ -3961,7 +4029,7 @@
       "officialUrl": "https://www.osym.gov.tr/2018kpss-lisansoabtdhbt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e9d7c6df18a31d19e2c2f310",
@@ -3979,7 +4047,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20184-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "35d5860f79fcd8b1d69fbcce",
@@ -3997,7 +4065,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20183-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2d6917a4e0afeb386c262344",
@@ -4015,7 +4083,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20131-tercih-kilavuzu-ve-tablo",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9e36599965f2e200f1c5d3a6",
@@ -4033,7 +4101,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20179-spor-genel-mudurlugunun-muhendis-ve-tekniker-unvanli-kadrolarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f66e2bce28f38e514510d2a0",
@@ -4051,7 +4119,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20172-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a46b0eda47148d83ce7077a1",
@@ -4069,7 +4137,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20178-saglik-bakanligina-bagli-turkiye-halk-sagligi-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9865a3c2d1a7dfa846c8bdda",
@@ -4087,7 +4155,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20177-gida-tarim-ve-hayvancilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "08d5f3e8d428dc3ffaa1a11f",
@@ -4105,7 +4173,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20171-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6688b07b45e87704ead7d207",
@@ -4123,7 +4191,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20176-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7f8a41db63d15e030c23ffd8",
@@ -4141,7 +4209,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20175-saglik-bakanligiturkiye-kamu-hastaneleri-kurumu-ve-turkiye-halk-sagligi-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "544f4afe0f9be4f93dd42760",
@@ -4159,7 +4227,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20174-karayollari-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "161c3dc8535d87d1bb0f6d28",
@@ -4177,7 +4245,7 @@
       "officialUrl": "https://www.osym.gov.tr/2017kpss-a-grubu-ve-ogretmenlik-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b10e6674520f4cc5495d0b71",
@@ -4195,7 +4263,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20173-saglik-bakanligi-ve-turkiye-kamu-hastaneleri-kurumunun-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d9a358032fd6ce85c9db369c",
@@ -4213,7 +4281,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20162-bazi-kamu-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e7989b3cb5c0568f457e6b49",
@@ -4231,7 +4299,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20167-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9693f98e65136fe9bb43da46",
@@ -4249,7 +4317,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20166-saglik-bakanligi-ve-bagli-kuruluslari-icin-tercih-kilavuzu-ve-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "34e7937cb3f1f63c11f1afae",
@@ -4267,7 +4335,7 @@
       "officialUrl": "https://www.osym.gov.tr/2016kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "58828d1c72a8e9558f25a6dd",
@@ -4285,7 +4353,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20165-cevre-ve-sehircilik-bakanligi-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4782d86f1225d7ab88a26a2d",
@@ -4303,7 +4371,7 @@
       "officialUrl": "https://www.osym.gov.tr/2016kpss-ortaogretimon-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "63e293f458e44c4a267cd60a",
@@ -4321,7 +4389,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20161-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4368904820ff7e53c0aec1bc",
@@ -4339,7 +4407,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20164-gida-tarim-ve-hayvancilik-bakanligi-kpss-20164-tercih-kilavuzu-ve-bilgiler",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b6267f65d5d47eebdc07da64",
@@ -4357,7 +4425,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-20163-saglik-bakanligi-ve-bagli-kuruluslari-kpss-20163-tercih-kilavuzu-ve-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "191bcf97594c29cf02a992de",
@@ -4375,7 +4443,7 @@
       "officialUrl": "https://www.osym.gov.tr/2016kpss-lisansoabtdhbt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b82b113425e14e2ab25339a1",
@@ -4393,7 +4461,7 @@
       "officialUrl": "https://www.osym.gov.tr/2015kpss2-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "784e24001cbc27a64072413d",
@@ -4411,7 +4479,7 @@
       "officialUrl": "https://www.osym.gov.tr/saglik-bakanligi-ve-bagli-kuruluslari-kpss-20153-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d39cfba2231b80b6f765659f",
@@ -4429,7 +4497,7 @@
       "officialUrl": "https://www.osym.gov.tr/2015kpss1-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8f30c7543b889ec83a79f495",
@@ -4447,7 +4515,7 @@
       "officialUrl": "https://www.osym.gov.tr/2015kpss-a-grubu-ve-ogretmenlik-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "74ab8ffacee7dafb84916a5c",
@@ -4465,7 +4533,7 @@
       "officialUrl": "https://www.osym.gov.tr/2014kpss20142-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "95af37309e2475275f4b1b16",
@@ -4483,7 +4551,7 @@
       "officialUrl": "https://www.osym.gov.tr/2014kpss-ortaogretimon-lisans-ve-dhbt-ortaogretimon-lisans-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d9dd4ee8a13288127afa5df8",
@@ -4501,7 +4569,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20144-cevre-ve-sehircilik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "289eed7bbb710dcf35360179",
@@ -4519,7 +4587,7 @@
       "officialUrl": "https://www.osym.gov.tr/2014kpss1-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu-ve-bilgilerl",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b8a69d83b8105dea7b82df30",
@@ -4537,7 +4605,7 @@
       "officialUrl": "https://www.osym.gov.tr/2014kpss-lisansoabtdhbt-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "41b86f1bd92328b00bcd299f",
@@ -4555,7 +4623,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20143saglik-bakanligi-ve-bagli-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6d5e86b4a9219389f67faf19",
@@ -4573,7 +4641,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20135-cevre-ve-sehircilik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a370c1297f070a58d92cf7af",
@@ -4591,7 +4659,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20134-gida-tarim-ve-hayvancilik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3cb8c7c0deb85e148ad043ba",
@@ -4609,7 +4677,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20132-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d03c50d7884c8a726edad4bb",
@@ -4627,7 +4695,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20131-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fae24ceba5797703e3cc64a9",
@@ -4645,7 +4713,7 @@
       "officialUrl": "https://www.osym.gov.tr/2013kpss-a-grubu-ve-ogretmenlik-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d22d64de7e9d26d5f22fe9bb",
@@ -4663,7 +4731,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20126-gidatarim-ve-hayvancilik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4dbf357e582c61db1d413326",
@@ -4681,7 +4749,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20125-saglik-bakanligi-ve-bagli-kuruluslarinin-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0069c4c193b1c3d1ba71c9a2",
@@ -4699,7 +4767,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20122-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5e25bfd8187da66db33689e4",
@@ -4717,7 +4785,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20121-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8ba22d1cf724c1101fe06442",
@@ -4735,7 +4803,7 @@
       "officialUrl": "https://www.osym.gov.tr/2012kpss-ortaogretimonlisans-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8510f5667735e41c378f3417",
@@ -4753,7 +4821,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20124-saglik-bakanligi-ve-bagli-kuruluslarinin-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0fe2ce57a9b18357a7db4225",
@@ -4771,7 +4839,7 @@
       "officialUrl": "https://www.osym.gov.tr/gorme-engelli-adaylar-icin-hazirlanmis-2015-kpss-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f84a2b1732a4449ea2688420",
@@ -4789,7 +4857,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20123-gida-tarim-ve-hayvancilik-bakanliginin-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7fe2b7fdb3f754353fc8a344",
@@ -4807,7 +4875,7 @@
       "officialUrl": "https://www.osym.gov.tr/2012kpss-lisans-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c5820cd87df2205e53466ab8",
@@ -4825,7 +4893,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20119-saglik-bakanligi-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "24fffcee372719cbec80ad8d",
@@ -4843,7 +4911,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20112-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "560222f53be125d2e17d275b",
@@ -4861,7 +4929,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20118-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2c43946a11d373a42de2b690",
@@ -4879,7 +4947,7 @@
       "officialUrl": "https://www.osym.gov.tr/isitme-engelli-adaylar-icin-isaret-dilinde-hazirlanmis-2015-kpss-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c43a394b8389235d4decaddb",
@@ -4897,7 +4965,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20111-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a7ec6d275314de5f15e0f618",
@@ -4915,7 +4983,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20117-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fb30502da7bd78f365ab2250",
@@ -4933,7 +5001,7 @@
       "officialUrl": "https://www.osym.gov.tr/2011kpss-a-grubu-ve-ogretmenlik-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "be0532e133366b204e02693b",
@@ -4951,7 +5019,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20116-tarim-ve-koyisleri-bakanligi-tarim-reformu-genel-mudurlugunun-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2271240be5d3de71c1ac28bf",
@@ -4969,7 +5037,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20115-cevre-ve-orman-bakanliginin-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a1682917267196619d58817a",
@@ -4987,7 +5055,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f491ce4c32279715128a6486",
@@ -5005,7 +5073,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20102-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-2-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4f1d7c8d626785d13ed219ae",
@@ -5023,7 +5091,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20113-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d03a022df8a93eda376d679f",
@@ -5041,7 +5109,7 @@
       "officialUrl": "https://www.osym.gov.tr/2010kpss-ortaogretim-onlisans-sinav-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7b672939f5c465185d2b0e5b",
@@ -5059,7 +5127,7 @@
       "officialUrl": "https://www.osym.gov.tr/2010kpss-lisans-egitim-bilimleri-sinav-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "45b2138168de1d3da9ddcbea",
@@ -5077,7 +5145,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20105-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "16e217e4d5b7aa55ce846390",
@@ -5095,7 +5163,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20104-cevre-ve-orman-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "301bbf79069fac66d5a8380b",
@@ -5113,7 +5181,7 @@
       "officialUrl": "https://www.osym.gov.tr/2010kpss-ortaogretim-onlisans-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7a989e52e317f7f300dfdf6e",
@@ -5131,7 +5199,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20101bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-1-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "cf9984da7bcf02759d6318ca",
@@ -5149,7 +5217,7 @@
       "officialUrl": "https://www.osym.gov.tr/2010kpss-lisans-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "24124a29f9fb8c242b9c5517",
@@ -5167,7 +5235,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5fd2f0ef30af88d5f4274d04",
@@ -5185,7 +5253,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20098-saglik-bakanligi-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3481844409780b51a86d6fba",
@@ -5203,7 +5271,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20097-tarim-ve-koyisleri-bakanligi-tarim-reformu-genel-mudurlugu-sozlesmeli-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5bf3490b3e8404bedc283688",
@@ -5221,7 +5289,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20096-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d429ec9f55c40cfcd6d3264f",
@@ -5239,7 +5307,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20095-tarim-ve-koyisleri-bakanligi-ile-cevre-ve-orman-bakanligi-devlet-su-isleri-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e113293c323eb535ede0e82f",
@@ -5257,7 +5325,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20094-turkiye-is-kurumu-ile-sosyal-guvenlik-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "395f3dc711b748bfe73ac88a",
@@ -5275,7 +5343,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "baee7451d9e164b7c7fdf0a6",
@@ -5293,7 +5361,7 @@
       "officialUrl": "https://www.osym.gov.tr/2009kpss-a-grubu-ve-ogretmenlik-kilavuz-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "65b69e115c0807d519242c94",
@@ -5311,7 +5379,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20092-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f16385f04a2f7a029c5789c2",
@@ -5329,7 +5397,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20091-saglik-bakanligi-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "25b89eb66724983f7bc3aaee",
@@ -5347,7 +5415,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20084-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1825f3f1a8f1bf41ec112d9b",
@@ -5365,7 +5433,7 @@
       "officialUrl": "https://www.osym.gov.tr/2008-kamu-personel-secme-sinavi-kpss-ortaogretimonlisans-kilavuz-ve-aday-bilgi-formu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4256f1fd755cdaaf38486793",
@@ -5383,7 +5451,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20083-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "127a1bcc2cbed46e760a0c5c",
@@ -5401,7 +5469,7 @@
       "officialUrl": "https://www.osym.gov.tr/2008-kamu-personel-secme-sinavi-kpss-lisans-kilavuz-ve-aday-bilgi-formu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7badd35524cf18ed809f6cb3",
@@ -5419,7 +5487,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20081-saglik-bakanligi-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0abb43dc304fa064f345f059",
@@ -5437,7 +5505,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20082-saglik-bakanligi-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d2fbccffef69dd0b6627e2d1",
@@ -5455,7 +5523,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20077-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "951ca2c0e24f83378f4e29bd",
@@ -5473,7 +5541,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20076-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "94feb0dbb23dab1fe9307bf1",
@@ -5491,7 +5559,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20075-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "375bbb855dc11fd36c920e19",
@@ -5509,7 +5577,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20074-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "cea3d0b3f9b2e19dbce4c3f4",
@@ -5527,7 +5595,7 @@
       "officialUrl": "https://www.osym.gov.tr/2007-kpss-kilavuzu-a-grubu-ve-ogretmenlik",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7194fa791aff3e58b1ed182d",
@@ -5545,7 +5613,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20073-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "46b5a14b9099a2f58156acc0",
@@ -5563,7 +5631,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20072-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fc875f0926870854e48b37b3",
@@ -5581,7 +5649,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20071-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7952d1eb32fbdcbc7a40010a",
@@ -5599,7 +5667,7 @@
       "officialUrl": "https://www.osym.gov.tr/2006-kpss-tercih2-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "602d2bd219f3b098c523a6d7",
@@ -5617,7 +5685,7 @@
       "officialUrl": "https://www.osym.gov.tr/2006-kpss-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c28c6cdec800be21099975eb",
@@ -5635,7 +5703,7 @@
       "officialUrl": "https://www.osym.gov.tr/2006-kpss2-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ff8e6676f571266812d1d2eb",
@@ -5653,7 +5721,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-yuksek-secim-kurulu-2006-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "bfaa263799c129ff6ad568b3",
@@ -5671,7 +5739,7 @@
       "officialUrl": "https://www.osym.gov.tr/2006-kpss1-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0150aaef540276f7ca6aad7f",
@@ -5689,7 +5757,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss-tarim-ve-koyisleri-bakanligi-ile-ptt-genel-mudurlugunun-kadro-ve-sozlesmeli-pozisyonlari-icin-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "120ba686746595d8b5e45ca3",
@@ -5707,7 +5775,7 @@
       "officialUrl": "https://www.osym.gov.tr/2005-kpss2-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e4a198dbff6e35a47c06c8c7",
@@ -5725,7 +5793,7 @@
       "officialUrl": "https://www.osym.gov.tr/2005-kamu-personel-tercih-ve-yerlestirme-islemleri-genel-amacli-dilekce-ornegi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d054e2e863789663e554f136",
@@ -5743,7 +5811,7 @@
       "officialUrl": "https://www.osym.gov.tr/tablo6-2004-kpss-ogrenim-duzeylerine-gore-puan-dagilimi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fefe92c1c89ebb3acad777e9",
@@ -5761,7 +5829,7 @@
       "officialUrl": "https://www.osym.gov.tr/2005-kamu-personel-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "99df0ce1006e10f64e7da885",
@@ -5779,7 +5847,7 @@
       "officialUrl": "https://www.osym.gov.tr/2002kpss-ek-yerlestirme-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3e4ca92c7d23de7fdde39b9d",
@@ -5797,7 +5865,7 @@
       "officialUrl": "https://www.osym.gov.tr/2002kpsssb-tercih-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3ba0310e4f99de594188579d",
@@ -5815,7 +5883,7 @@
       "officialUrl": "https://www.osym.gov.tr/2004kpss-adres-degisikligi-genel-amacli-dilekce-ornegi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "107864ff76e37a97b0d258d3",
@@ -5833,7 +5901,7 @@
       "officialUrl": "https://www.osym.gov.tr/tablo1-kpssogretmenlikte-uygulanacak-testlerin-kapsamlari",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2b86d3186d71f119a9b034ab",
@@ -5851,7 +5919,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c5da2eed58ece4df8946b875",
@@ -5869,7 +5937,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0cae35cde7958d94b398fbe4",
@@ -5887,7 +5955,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4ff085f9cc4498c91e443ff6",
@@ -5905,7 +5973,7 @@
       "officialUrl": "https://www.osym.gov.tr/2024-ekpss-brans-bazinda-siralamalarin-guncellenmesi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "284fa0a5be53dd9461310d5d",
@@ -5923,7 +5991,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-ekpss-brans-bazinda-siralamalar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "920793309d3711cbe3e92d4c",
@@ -5941,7 +6009,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-brans-bazinda-siralamalar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d56414b9095b1393cef00bc7",
@@ -5959,7 +6027,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0bf14e4d6ca88c49092be417",
@@ -5977,7 +6045,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-10",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "058abc5d281c33ed1c0d926b",
@@ -5995,7 +6063,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0b7541d295d493ba5db4c612",
@@ -6013,7 +6081,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e262338e058480f61d39a30c",
@@ -6031,7 +6099,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinava-giris-belgeleri-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "44c02a1919ac90db9331a329",
@@ -6049,7 +6117,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-sinava-giris-belgeleri-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "648d4407d9064bf925cc4a1b",
@@ -6067,7 +6135,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e0dd46ec9db13a2cb8ed99c8",
@@ -6085,7 +6153,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-temel-soru-kitapcigi-ve-cevap-anahtari-10",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "db3cebd03065ce56831af55b",
@@ -6103,7 +6171,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6a4223790c375d70e4f03375",
@@ -6121,7 +6189,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-sinava-giris-belgeleri-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5a7b490babbaf0ec52ae0349",
@@ -6139,7 +6207,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-basvurularinin-alinmasi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7bf17856ea42d529ab69605a",
@@ -6157,7 +6225,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-lisans-sinavina-iliskin-aciklama",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a6d904f2d3f69444a17ef720",
@@ -6175,7 +6243,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-alan-bilgisi-oturumlari-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "cf5bf82adac7eaef7748e91b",
@@ -6193,7 +6261,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-alan-bilgisi-oturumlari-sinava-giris-belgeleri-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "04e1358630da117ea3489b75",
@@ -6211,7 +6279,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-ortaogretim-basvurularin-alinmasi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "291caf0bc263fbdb98f65488",
@@ -6229,7 +6297,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kpss-on-lisans-basvurularin-alinmasi-20260728141324252",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "df0c357eca0bc7a5a68ff02a",
@@ -6247,7 +6315,7 @@
       "officialUrl": "https://www.osym.gov.tr/2024kpss-lisans-on-lisans-ve-ortaogretim-brans-bazinda-siralamalarin-guncellenmesi-20260721110325703",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "63aacec8a657e5ca30a7456f",
@@ -6265,7 +6333,7 @@
       "officialUrl": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "57341f500ef712b74fe5d166",
@@ -6283,7 +6351,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026-kamu-personel-secme-sinavi-kpss-lisans-basvurularin-alinmasi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e0ff2a069e476b27498ef26f",
@@ -6301,7 +6369,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpss-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "db5e7108c2d8eb0deaed93dd",
@@ -6319,7 +6387,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026engelli-kamu-personeli-secme-sinavi-ekpss-kura-basvuru-kilavuzu-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "55b4b0c2ccc6e6ee1dc2acaa",
@@ -6337,7 +6405,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpss-kura-icin-basvurularin-alinmasi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "40e4260e7222f6b47df5dff3",
@@ -6355,7 +6423,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpss-temel-soru-kitapciklarinin-yayinlanmasi-10",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ca7d19e0dd0f2ce8bdc74ecc",
@@ -6373,7 +6441,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpss-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "be8abd55c1fc98e783a5848b",
@@ -6391,7 +6459,7 @@
       "officialUrl": "https://www.osym.gov.tr/isitme-engelli-adaylar-icin-hazirlanmis-2026-ekpss-ve-kura-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "81ff62f39e18cf8b4564d9df",
@@ -6409,7 +6477,7 @@
       "officialUrl": "https://www.osym.gov.tr/gorme-engelli-adaylar-icin-hazirlanmis-2026-ekpss-ve-kura-kilavuzu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "45939a52d1d7557bdec2b67d",
@@ -6427,7 +6495,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpss-sinava-giris-belgeleri-erisime-acildi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "78fda1f8eed0f12889f1bd92",
@@ -6445,7 +6513,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpss-basvurularin-alinmasi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "878b51b70b5d87f28261456f",
@@ -6463,7 +6531,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpss-kilavuz-tablolar-ve-basvuru-bilgileri",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "abdf9bbee7b94ab8581ad20c",
@@ -6481,7 +6549,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-tercih-kilavuzu-ve-tablolar",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2eda5e24d2e2e1ba2a65df7d",
@@ -6499,7 +6567,7 @@
       "officialUrl": "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-bazi-kamu-kurum-ve-kuruluslarinin-kadrolarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5c6ab88d3b69e7841a47b27e",
@@ -6522,7 +6590,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH3/kilavuz_cbd09012025.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3939f53a61a8389959aa59f0",
@@ -6545,7 +6613,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH7/tablo1_cd23112023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2d2a8612d2a27916f24c94d0",
@@ -6568,7 +6636,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH7/tablo2_cd23112023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "01fd7ba5fafd510f901ccf8c",
@@ -6591,7 +6659,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH7/tablo3_cd23112023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b37d3c391e4617e43fa0b1aa",
@@ -6603,13 +6671,18 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "unavailable",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "message": "İlan metni alınamadı: Atlanan içerik türü: application/pdf"
+      },
       "deadline": null,
       "sourceName": "ÖSYM KPSS Duyuru ve Tercih İlanları",
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH7/nitelik_cd23112023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2b374da58af03c43d6978082",
@@ -6627,7 +6700,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH3/tablo1_06012023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7472d3a32f3c833dd06bca92",
@@ -6645,7 +6718,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH3/tablo2_06012023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "24d84e583dea6e8c149ea9be",
@@ -6663,7 +6736,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH3/tablo3_06012023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "41ac5b40f6c01987fc7ec405",
@@ -6681,7 +6754,7 @@
       "officialUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2023/KPSS/TERCIH3/nitelik_06012023.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "32c60b9decd0b8923c32cbb8",
@@ -6730,7 +6803,7 @@
       "officialUrl": "https://www.tbb.gov.tr/tr/duyurular/personel-alimi-mulakat-duyurusu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3f27826756f695c30f9ed58b",
@@ -6779,7 +6852,7 @@
       "officialUrl": "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fedd68f4b65eff179048deb3",
@@ -6827,7 +6900,7 @@
       "officialUrl": "https://www.tbb.gov.tr/tr/duyurular/tbb-online-egitim-paketi-aday-memur-temel-egitimi-1",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1324a071a1313e0380f5030d",
@@ -6875,7 +6948,7 @@
       "officialUrl": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-baskanligi-egitim-ve-uygulama-merkezlerine-sozlesmeli-personel-yedek-yerlestirme-sonuclari/icerik/1793/tr",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c0ee1ee232217b2bcca3a3d3",
@@ -6923,7 +6996,7 @@
       "officialUrl": "https://www.meb.gov.tr/milli-egitim-akademisine-sozlesmeli-egitim-personeli-alimi-icin-kilavuz-yayimlandi//haber/42719/tr",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b0dcacbc87399243c6718a6c",
@@ -6971,7 +7044,7 @@
       "officialUrl": "https://personel.meb.gov.tr/www/sozlesmeli-bilisim-personeli-sozluuygulama-sinavina-cagrilacak-adaylar-hakkinda-duyuru/icerik/1773/tr",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3b1d70896505c8b0127a97ff",
@@ -7018,7 +7091,7 @@
       "officialUrl": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-sozlesmeli-egitim-personeli-istihdamina-iliskin-kilavuz-yayimlandi/icerik/1786",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b787d731c0c150edc59998f4",
@@ -7066,7 +7139,7 @@
       "officialUrl": "https://personel.meb.gov.tr/www/sozlesmeli-bilisim-personeli-sozluuygulama-sinavina-cagrilacak-adaylar-hakkinda-duyuru/icerik/1773",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8b7fb038e9ba047b33f521b8",
@@ -7078,13 +7151,43 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "read",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "textLength": 696,
+        "education": {
+          "status": "not_found",
+          "fields": [],
+          "evidence": [
+            "Millî Eğitim Bakanlığı Sözleşmeli Bilişim Personeli Alımı PERSONEL GENEL MÜDÜRLÜĞÜ",
+            "BAKANLIĞI Millî Eğitim Bakanlığı Sözleşmeli Bilişim Personeli Alımı Güncelleme :"
+          ]
+        },
+        "kpss": {
+          "status": "not_found",
+          "requirement": "",
+          "minScore": null,
+          "evidence": []
+        },
+        "driverLicense": {
+          "status": "not_found",
+          "classes": [],
+          "evidence": []
+        },
+        "certificates": {
+          "status": "not_found",
+          "items": [],
+          "evidence": []
+        },
+        "additionalRequirements": []
+      },
       "deadline": null,
       "sourceName": "Millî Eğitim Bakanlığı Personel Duyuruları",
       "officialUrl": "https://personel.meb.gov.tr/www/milli-egitim-bakanligi-sozlesmeli-bilisim-personeli-alimi/icerik/1760",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c28d96bf921f48739575eea3",
@@ -7102,7 +7205,7 @@
       "officialUrl": "https://personel.meb.gov.tr/www/her-ikisi-de-sozlesmeli-ogretmen-olarak-gorev-yapan-eslerin-aile-birlikteligine-bagli-iller-arasi-yer-degistirme-basvurusu/icerik/1757",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "87f7a30ecf23a8e10e790b11",
@@ -7120,7 +7223,7 @@
       "officialUrl": "https://personel.meb.gov.tr/www/2026-yili-tasra-teskilati-kadrolarinda-bazi-unvanlarda-gorev-yapan-personelin-iller-arasi-istege-bagli-yer-degistirme-duyurusu/icerik/1738",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "cbc791f0873c6f5b29d5a261",
@@ -7165,7 +7268,7 @@
       "officialUrl": "https://www.adana.bel.tr/tr/duyuru",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "79c42283b698c2ebb9cc613f",
@@ -7210,7 +7313,7 @@
       "officialUrl": "https://www.adana.bel.tr/tr/duyuru/memur-personellerine-banka-promosyonu-verilmesine-iliskin-ilan1795180328",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a7887f3fef59e2e333584942",
@@ -7257,7 +7360,7 @@
       "officialUrl": "https://adiyaman.bel.tr/baskanimiz-tutdere-itfaiye-personeliyle",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "be298acf4bf8625ecefaf3e5",
@@ -7305,7 +7408,7 @@
       "officialUrl": "https://adiyaman.bel.tr/Adyaman-Belediyemiz-itfaiye-personeline-",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7d18ecb310a045498a885c6e",
@@ -7354,7 +7457,7 @@
       "officialUrl": "https://www.agri.bel.tr/agri-belediyesinden-personel-maaslarina-yuzde-285-zam/740/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3986c6f26e2328fcf007c730",
@@ -7423,7 +7526,7 @@
       "officialUrl": "https://www.bursa.bel.tr/duyuru/bursa-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-90-adet-zabita-memuru-alim-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "be400770a19fdfa71e8e3e53",
@@ -7480,7 +7583,7 @@
       "officialUrl": "https://cankiri.bel.tr/sayfa/evlendirme-memurlugu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5df2e13297fdeff8578ed922",
@@ -7528,7 +7631,7 @@
       "officialUrl": "https://cankiri.bel.tr/haberler/baskan-esen-personel-bulusmalarina-basladi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "35a250b142fbb8cc4b74c956",
@@ -7578,7 +7681,7 @@
       "officialUrl": "https://erzincan.bel.tr/haberler/itfaiye-personelinin-mesleki-egitimleri-devam-ediyor",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8fcd12aea015cdebc2db5f12",
@@ -7628,7 +7731,7 @@
       "officialUrl": "https://www.hakkari.bel.tr/personel-alimi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "eb8fb083d93876e85eac50b3",
@@ -7651,7 +7754,7 @@
       "officialUrl": "https://www.mersin.bel.tr/duyuru/mersin-buyuksehir-belediyesi-itfaiye-eri-alimi-icin-online-basvurular-baslamistir-1788165924",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ca042e4ec65db1ca7e5f2154",
@@ -7674,7 +7777,7 @@
       "officialUrl": "https://www.mersin.bel.tr/duyuru/2026-yili-mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-1784880707",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "88206c5d03011ad4d6207f64",
@@ -7697,7 +7800,7 @@
       "officialUrl": "https://www.mersin.bel.tr/duyuru/belediyemizde-gorev-yapan-personele-yonelik-zabita-memuru-kadrosuna-gecis-sinavi-guncel-1708512986",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e7205bf2a3d364ea06a10fe6",
@@ -7720,7 +7823,7 @@
       "officialUrl": "https://www.mersin.bel.tr/duyuru/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-1675944967",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9cea5d060ba8a990dfe67842",
@@ -7732,13 +7835,43 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "read",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "textLength": 9251,
+        "education": {
+          "status": "not_found",
+          "fields": [],
+          "evidence": [
+            "Bugün 09:14 Mersin Büyükşehir’den ‘Kadın Akademisi’ Projesi Kapsamında Eğitim ve Atölye Çalışmaları Başladı Dün 09:21",
+            "İç Tetkikçi Değerlendirme Formu Belediye Akademisi Uzaktan Eğitim Portalı"
+          ]
+        },
+        "kpss": {
+          "status": "not_found",
+          "requirement": "",
+          "minScore": null,
+          "evidence": []
+        },
+        "driverLicense": {
+          "status": "not_found",
+          "classes": [],
+          "evidence": []
+        },
+        "certificates": {
+          "status": "not_found",
+          "items": [],
+          "evidence": []
+        },
+        "additionalRequirements": []
+      },
       "deadline": null,
       "sourceName": "Mersin Belediyesi",
       "officialUrl": "https://www.mersin.bel.tr/haber/baskan-secer-etik-haftasi-etkinliginde-buyuksehir-personeli-ile-bulustu-1779271919",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "09506a870c84484887208813",
@@ -7756,7 +7889,7 @@
       "officialUrl": "https://www.mersin.bel.tr/haber/mersin-buyuksehir-itfaiyesi-yeni-alimlarla-kadrosunu-guclendiriyor-1750312773",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "2d2d11a1e2ee0f8563ae2dee",
@@ -7774,7 +7907,7 @@
       "officialUrl": "https://www.mersin.bel.tr/haber/mersin-buyuksehirden-memurlarin-yuzunu-gulduren-imza-1704517050",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "183fc6edd0840956201354fe",
@@ -7792,7 +7925,7 @@
       "officialUrl": "https://www.mersin.bel.tr/haber/buyuksehirin-personeli-aldigi-hizmet-ici-egitimlerle-fark-yaratiyor-1693025917",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4f6e82c476a840f1ae59027c",
@@ -7810,7 +7943,7 @@
       "officialUrl": "https://www.mersin.bel.tr/haber/buyuksehir-personeli-cevre-ve-sosyal-konular-aksiyon-plani-farkindalik-egitimi-aldi-1686827357",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4314a457dfd64e66206ed8e5",
@@ -7828,7 +7961,7 @@
       "officialUrl": "https://www.mersin.bel.tr/haber/buyuksehirden-cevre-koruma-ve-kontrol-dairesi-personeline-is-guvenligi-egitimi-1685692765",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "423a75fcdede26cd634e949c",
@@ -7846,7 +7979,7 @@
       "officialUrl": "https://www.mersin.bel.tr/haber/buyuksehir-personeline-etkili-iletisim-ve-iletisim-becerileri-egitimi-1680848172",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "8b57a08cf4d1824dceca7904",
@@ -7864,7 +7997,7 @@
       "officialUrl": "https://www.mersin.bel.tr/haber/baskan-secer-etik-haftasi-etkinliginde-mersin-buyuksehir-personeliyle-bulustu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "36fba0dfeb50e3d3fabd67ab",
@@ -7912,7 +8045,7 @@
       "officialUrl": "https://www.kars.bel.tr/bitum-malzemesi-alimi-mal-alim-isi",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0a8af7a985bcaff389713614",
@@ -7957,7 +8090,7 @@
       "officialUrl": "https://www.kastamonu.bel.tr/tum-araclarimiz-ve-personelimizle-7-24-gorev-basindayiz/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "880252725996a9036912b574",
@@ -7980,7 +8113,7 @@
       "officialUrl": "https://www.kayseri.bel.tr/uploads/pdf/ik/memur_personel_naklen_gelen.pdf",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "797dff33a9076da780c82a8b",
@@ -8025,7 +8158,7 @@
       "officialUrl": "https://www.kirklareli.bel.tr/duyurular/tc-kirklareli-sulh-hukuk-mah-satis-memurlugu-202673-satis-tasinmazin-elektronik-satis-ortaminda-acik-artirma-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c3edea714492524561d51eeb",
@@ -8070,7 +8203,7 @@
       "officialUrl": "https://www.manisa.bel.tr/Duyurular/3380_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d53577b68f1e00dd23e2100f",
@@ -8118,7 +8251,7 @@
       "officialUrl": "https://www.kahramanmaras.bel.tr/duyuru/2026/12/09/kpss-tercih-danismanligi-on-basvuru-formu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f90eee73e0095d1995433291",
@@ -8163,7 +8296,7 @@
       "officialUrl": "https://www.rize.bel.tr/duyuru/sozlesmeli-personel-ziraat-muhendisi-alim-iptali-hakkinda",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "346f460926dc45e4599a3ff0",
@@ -8208,7 +8341,7 @@
       "officialUrl": "https://www.rize.bel.tr/duyuru/sozlesmeli-personel-jeoloji-muhendisi-alim-iptali-hakkinda",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fa3f80dc3e3cb82c1bd965ad",
@@ -8253,7 +8386,7 @@
       "officialUrl": "https://www.rize.bel.tr/duyuru/sozlesmeli-personel-insaat-teknikeri-alim-iptali-hakkinda",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c272b60b079662eedb81f276",
@@ -8298,7 +8431,7 @@
       "officialUrl": "https://www.rize.bel.tr/duyuru/sozlesmeli-personel-gida-muhendisi-alim-iptali-hakkinda",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "59ec0d07526f6fb4e315cde0",
@@ -8310,13 +8443,40 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "read",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "textLength": 1808,
+        "education": {
+          "status": "not_found",
+          "fields": [],
+          "evidence": []
+        },
+        "kpss": {
+          "status": "not_found",
+          "requirement": "",
+          "minScore": null,
+          "evidence": []
+        },
+        "driverLicense": {
+          "status": "not_found",
+          "classes": [],
+          "evidence": []
+        },
+        "certificates": {
+          "status": "not_found",
+          "items": [],
+          "evidence": []
+        },
+        "additionalRequirements": []
+      },
       "deadline": null,
       "sourceName": "Rize Belediyesi",
       "officialUrl": "https://www.rize.bel.tr/duyuru/rize-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-basvuru-formu-2",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1cc922c212d1b69347eff4e7",
@@ -8334,7 +8494,7 @@
       "officialUrl": "https://www.rize.bel.tr/duyuru/rize-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-8",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "4e6281bd6d5b09c95c034eca",
@@ -8352,7 +8512,7 @@
       "officialUrl": "https://www.rize.bel.tr/duyuru/rize-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-7",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "edabd8c867e88726785f2951",
@@ -8397,7 +8557,7 @@
       "officialUrl": "https://samsun.bel.tr/guncel/haberler/buyuksehir-548-personel-ve-210-aracla-karla-mucadele-calismalarini-surduruyor-2026-12-09",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f59531caf2c5d718c19814ac",
@@ -8442,7 +8602,7 @@
       "officialUrl": "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personeli-alimi-sozlu-sinav-ve-aday-degerlendirme-tarihleri-aciklandi-",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "be11674c25135cf1cba3a207",
@@ -8487,7 +8647,7 @@
       "officialUrl": "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personeli-alimi-basvuru-sonucu",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "65480c7b128633140ce4033b",
@@ -8532,7 +8692,7 @@
       "officialUrl": "https://www.trabzon.bel.tr/Web/Icerik/trabzon-ulasim-a-s-personel-alimi-basvuru-sorgulama",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "24a825d8310491362be708ec",
@@ -8577,7 +8737,7 @@
       "officialUrl": "https://www.trabzon.bel.tr/Web/Icerik/itfaiye-personel-alimi-basvurularimiz-basladi-",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "b5908c7fb65ef9fc1124a779",
@@ -8589,13 +8749,40 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "read",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "textLength": 425,
+        "education": {
+          "status": "not_found",
+          "fields": [],
+          "evidence": []
+        },
+        "kpss": {
+          "status": "not_found",
+          "requirement": "",
+          "minScore": null,
+          "evidence": []
+        },
+        "driverLicense": {
+          "status": "not_found",
+          "classes": [],
+          "evidence": []
+        },
+        "certificates": {
+          "status": "not_found",
+          "items": [],
+          "evidence": []
+        },
+        "additionalRequirements": []
+      },
       "deadline": null,
       "sourceName": "Trabzon Belediyesi",
       "officialUrl": "https://www.trabzon.bel.tr/Web/Icerik/trabzon-buyuksehir-belediyesi-trabzon-ulasim-a-s-personel-alim-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e5e91807166fc8900c7e0bd7",
@@ -8640,7 +8827,7 @@
       "officialUrl": "https://www.usak.bel.tr/haber/zafer-kalkinma-ajansi-personel-alim-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "e088f51cc7a09dd36be24f1c",
@@ -8685,7 +8872,7 @@
       "officialUrl": "https://www.usak.bel.tr/duyuru/zafer-kalkinma-ajansi-personel-alim-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "f403119719095eb6e9474e2d",
@@ -8732,7 +8919,7 @@
       "officialUrl": "https://www.bayburt.bel.tr/duyurular/kuzeydogu-anadolu-kalkinma-ajansi-personel-alim-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c65289f025ae8b056ce30d32",
@@ -8777,7 +8964,7 @@
       "officialUrl": "https://www.ardahan.bel.tr/duyurular/duyuru-178",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "050043745ef3dccc111eb605",
@@ -8822,7 +9009,7 @@
       "officialUrl": "https://www.ardahan.bel.tr/duyurular/duyuru-177",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "7b584f8f26bbcb662169640f",
@@ -8845,7 +9032,7 @@
       "officialUrl": "https://crm.yalova.bel.tr/Account/Login",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d9c946c019d1e6551c78db47",
@@ -8896,7 +9083,7 @@
       "officialUrl": "https://www.uab.gov.tr/duyurular/karayollari-genel-mudurlugu-sozlesmeli-personel-istihdam-edilmesine-iliskin-duyuru-1/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:36.867Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "5be8c5ef86d355aa17c4bd92",
@@ -8919,7 +9106,7 @@
       "officialUrl": "https://www.uab.gov.tr/duyurular/karayollari-genel-mueduerlueguene-bagli-isyerlerine-50-isci-personel-alimi/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:36.867Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "6e1c7a9c227c5a835e35e822",
@@ -8968,7 +9155,7 @@
       "officialUrl": "https://www.uab.gov.tr/duyurular/sivil-havacilik-genel-mueduerluegue-soezlesmeli-personel-alimi-1/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:36.867Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "0bec2cbf0597ad70892dd2c8",
@@ -9017,7 +9204,7 @@
       "officialUrl": "https://www.uab.gov.tr/duyurular/karayollari-genel-mueduerluegue-personel-dairesi-baskanligi-aciktan-personel-alim-ilani/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T01:18:36.867Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "c0bb75e19178e3f6b13cee7b",
@@ -9029,13 +9216,18 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "unavailable",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "message": "İlan metni alınamadı: fetch failed"
+      },
       "deadline": null,
       "sourceName": "Ulaştırma ve Altyapı Bakanlığı",
       "officialUrl": "https://www.uab.gov.tr/haberler/istanbul-da-karaya-oturan-gemideki-15-personelin-tamami-kurtarildi/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "d934343ad9cedf3295524006",
@@ -9053,7 +9245,7 @@
       "officialUrl": "https://www.uab.gov.tr/haberler/14-bin-personel-ile-karla-mucadele/",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T02:09:33.725Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "eb42574a5fa383e297caef79",
@@ -9071,7 +9263,7 @@
       "officialUrl": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-kazanan-adaylara-duyuru-7ilpR1",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "52f06c50398abebef61d87fc",
@@ -9116,7 +9308,7 @@
       "officialUrl": "https://pgm.gsb.gov.tr/HaberDetaylari/10003/1/304896/asli-devlet-memurluguna-atanan-personelimiz-icin-yemin-toreni-duzenlendi.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "317b2f7774d53dc6ac55fc10",
@@ -9161,7 +9353,7 @@
       "officialUrl": "https://pgm.gsb.gov.tr/HaberDetaylari/10003/1/293982/2025-yili-sozlesmeli-yurt-yonetim-personeli-alimi-duyurusu.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "852d5faf25494ccf9e47e9bc",
@@ -9173,13 +9365,40 @@
       "kpssMinScore": null,
       "certificatesRequired": null,
       "driverLicense": null,
-      "requirements": null,
+      "requirements": {
+        "version": 1,
+        "status": "read",
+        "analyzedAt": "2026-12-10T13:18:21.446Z",
+        "textLength": 1947,
+        "education": {
+          "status": "not_found",
+          "fields": [],
+          "evidence": []
+        },
+        "kpss": {
+          "status": "not_found",
+          "requirement": "",
+          "minScore": null,
+          "evidence": []
+        },
+        "driverLicense": {
+          "status": "not_found",
+          "classes": [],
+          "evidence": []
+        },
+        "certificates": {
+          "status": "not_found",
+          "items": [],
+          "evidence": []
+        },
+        "additionalRequirements": []
+      },
       "deadline": null,
       "sourceName": "Gençlik ve Spor Bakanlığı",
       "officialUrl": "https://pgm.gsb.gov.tr/HaberDetaylari/1/304896/asli-devlet-memurluguna-atanan-personelimiz-icin-yemin-toreni-duzenlendi.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "bccc4814b2dcf1ed6cee6ad0",
@@ -9197,7 +9416,7 @@
       "officialUrl": "https://pgm.gsb.gov.tr/HaberDetaylari/1/293980/2025-yili-sozlesmeli-yurt-yonetim-personeli-alimi-sozlu-sinav-duyurusu.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "bc6c2a6bc401f411fe27f3a6",
@@ -9215,7 +9434,7 @@
       "officialUrl": "https://pgm.gsb.gov.tr/HaberDetaylari/1/293982/2025-yili-sozlesmeli-yurt-yonetim-personeli-alimi-duyurusu.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "a28b45923fdceaec739d587e",
@@ -9233,7 +9452,7 @@
       "officialUrl": "https://pgm.gsb.gov.tr/Duyuru/305323/2026-yili-sozlesmeli-bilisim-personeli-alimi-sozlu-uygulamali-sinav-duyurusu.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "fb1bdfa03667a3b263d7c44e",
@@ -9251,7 +9470,7 @@
       "officialUrl": "https://pgm.gsb.gov.tr/Duyuru/302962/2026-yili-sozlesmeli-bilisim-personeli-alimi-duyurusu.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "3ad3d271d175b039b670b45b",
@@ -9296,7 +9515,7 @@
       "officialUrl": "https://bingol.bel.tr/tr/duyuru/imar-plani-tadilati-aski-ilani",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "1f240a38f9e9eae848bf99f5",
@@ -9319,7 +9538,7 @@
       "officialUrl": "https://bingol.bel.tr/tr/duyuru/hkt-ilan-brosuru",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "ad1063e83926783695134ad2",
@@ -9364,7 +9583,7 @@
       "officialUrl": "https://kutahya.bel.tr/m/duyuru.asp?id=460",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "527922d19d135705fc3b02a3",
@@ -9409,7 +9628,7 @@
       "officialUrl": "https://www.manisa.bel.tr/Duyurular/3396_zabita-dairesi-baskanligi-ilanen-tebligat.aspx",
       "recordType": "official-announcement",
       "createdAt": "2026-12-10T13:04:08.567Z",
-      "lastSeenAt": "2026-12-10T13:12:10.375Z"
+      "lastSeenAt": "2026-12-10T13:18:21.446Z"
     },
     {
       "id": "9cfab47205afd5254cfbc095",
