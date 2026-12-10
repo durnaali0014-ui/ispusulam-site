@@ -1346,7 +1346,7 @@ export default function App() {
               { id: 'jobs', label: 'İlan Takibi', icon: Briefcase, badge: activeJobs.length },
               { id: 'sources', label: 'Kaynaklar & 81 İl', icon: Globe, badge: 81 },
               { id: 'cities', label: 'Şehir Karşılaştırma', icon: BarChart3 },
-              { id: 'profile', label: 'Profil & Belge Kasası', icon: ShieldCheck },
+              { id: 'profile', label: 'Profil & Tercihler', icon: ShieldCheck },
               { id: 'scheduler', label: 'Zamanlayıcı & Mimari', icon: Server }
             ].map((item) => {
               const Icon = item.icon;
@@ -1436,7 +1436,7 @@ export default function App() {
               { id: 'jobs', label: `İlan Takibi (${activeJobs.length})`, icon: Briefcase },
               { id: 'sources', label: 'Kaynak Yönetimi & 81 İl Dizini', icon: Globe },
               { id: 'cities', label: 'Şehir Karşılaştırma', icon: BarChart3 },
-              { id: 'profile', label: 'Profil & Özel Belge Kasası', icon: ShieldCheck },
+              { id: 'profile', label: 'Profil & Tercihler', icon: ShieldCheck },
               { id: 'scheduler', label: 'Zamanlayıcı & Sunucu Kurulumu', icon: Server }
             ].map((item) => {
               const Icon = item.icon;
@@ -2226,9 +2226,9 @@ export default function App() {
         {/* SEKME 4: KULLANICI PROFİLİ & ÖZEL ERİŞİMLİ BELGE KASASI             */}
         {/* ================================================================== */}
         {activeTab === 'profile' && (
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 gap-6">
             {/* Sol 2 Kolon: Aday Profili */}
-            <div className="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
+            <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
               <div className="flex items-center justify-between pb-4 border-b border-slate-200">
                 <div>
                   <h2 className="text-lg font-bold text-slate-900">Aday Profili ve Eşleştirme Kriterleri</h2>
@@ -2351,7 +2351,10 @@ export default function App() {
 
                 {/* Takip Edilen İller */}
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1">Takip Edilen İller</label>
+                  <div className="flex items-center justify-between gap-2 mb-1">
+                    <label className="block text-xs font-semibold text-slate-700">Takip Edilen İller</label>
+                    <span className="text-[11px] text-slate-500">{(userProfile.followedCities || []).length}/81 il seçili</span>
+                  </div>
                   <div className="flex flex-wrap gap-2 mb-2">
                     {(userProfile.followedCities || []).map((c) => (
                       <span
@@ -2374,11 +2377,11 @@ export default function App() {
                       </span>
                     ))}
                   </div>
-                  <div className="flex items-center gap-2 max-w-sm">
+                  <div className="flex flex-wrap items-center gap-2 max-w-xl">
                     <select
                       value={followedCityInput}
                       onChange={(e) => setFollowedCityInput(e.target.value)}
-                      className="flex-1 px-3 py-1.5 text-sm rounded-lg border border-slate-300 bg-white"
+                      className="min-w-0 flex-1 px-3 py-1.5 text-sm rounded-lg border border-slate-300 bg-white"
                     >
                       {TURKEY_PROVINCES.map((p) => (
                         <option key={p.plate} value={p.name}>
@@ -2399,6 +2402,18 @@ export default function App() {
                       className="px-3 py-1.5 rounded-lg bg-slate-800 text-white text-xs font-semibold hover:bg-slate-700"
                     >
                       İl Ekle
+                    </button>
+                    <button
+                      type="button"
+                      disabled={(userProfile.followedCities || []).length === TURKEY_PROVINCES.length}
+                      onClick={() => {
+                        const selectedCities = new Set(userProfile.followedCities || []);
+                        TURKEY_PROVINCES.forEach((province) => selectedCities.add(province.name));
+                        setUserProfile({ ...userProfile, followedCities: [...selectedCities] });
+                      }}
+                      className="px-3 py-1.5 rounded-lg border border-emerald-300 bg-emerald-50 text-emerald-800 text-xs font-semibold hover:bg-emerald-100 disabled:opacity-50"
+                    >
+                      Tüm İlleri Ekle
                     </button>
                   </div>
                 </div>
@@ -2435,123 +2450,6 @@ export default function App() {
               </form>
             </div>
 
-            {/* Sağ Kolon: Özel Erişimli, Şifreli, Silinebilir Belge Kasası */}
-            <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm flex flex-col justify-between space-y-5">
-              <div className="space-y-4">
-                <div className="flex items-center gap-2.5 pb-3 border-b border-slate-200">
-                  <div className="w-9 h-9 rounded-xl bg-slate-900 text-emerald-400 flex items-center justify-center">
-                    <Lock className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-slate-900 text-base">Özel Belge Kasası</h3>
-                    <p className="text-[11px] text-slate-500">Diploma, KPSS Sonuç, Sertifika, Ehliyet</p>
-                  </div>
-                </div>
-
-                {/* Güvenli Depolama Durum Kontrolü */}
-                {storageInitError || !storage ? (
-                  <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-900 space-y-1">
-                    <p className="font-bold flex items-center gap-1.5">
-                      <XCircle className="w-4 h-4 text-rose-600" />
-                      <span>Dosya Yükleme Devre Dışı</span>
-                    </p>
-                    <p>
-                    Firebase Storage için Blaze faturalandırma hesabı gerektiğinden dosya yükleme kapalıdır. Ücretli plan açılmadı.
-                    </p>
-                    <p className="text-[11px] text-rose-700">{storageInitError}</p>
-                  </div>
-                ) : user?.isAnonymous ? (
-                  <div className="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 space-y-2">
-                    <p className="font-bold">Kalıcı Hesap Gerekli</p>
-                    <p>
-                      Belgelerinizin yalnızca sizin kullanıcı kimliğinize (UID) özel alanda saklanabilmesi için e-posta hesabınızla giriş yapmalısınız.
-                    </p>
-                    <button
-                      onClick={() => setAuthModalOpen(true)}
-                      className="px-3 py-1.5 rounded-lg bg-slate-900 text-white font-semibold"
-                    >
-                      Giriş Yap / Hesap Oluştur
-                    </button>
-                  </div>
-                ) : (
-                  <div className="space-y-3">
-                    <div className="p-3 rounded-xl bg-emerald-50/70 border border-emerald-200 text-[11px] text-emerald-900">
-                      TLS ile şifreli aktarım ve kullanıcıya özel <code className="font-mono">users/{user.uid}/documents</code> izolasyonu aktif. İstediğiniz an kalıcı silebilirsiniz.
-                    </div>
-
-                    <div>
-                      <label className="block text-xs font-semibold text-slate-700 mb-1">Belge Türü</label>
-                      <select
-                        value={docCategory}
-                        onChange={(e) => setDocCategory(e.target.value)}
-                        className="w-full px-3 py-2 text-xs rounded-lg border border-slate-300 bg-white"
-                      >
-                        <option value="KPSS Ortaöğretim Sonuç Belgesi">KPSS Ortaöğretim Sonuç Belgesi</option>
-                        <option value="Ortaöğretim / Lise Diploması">Ortaöğretim / Lise Diploması</option>
-                        <option value="Mesleki Sertifika / Kimlik Kartı">Mesleki Sertifika / Kimlik Kartı</option>
-                        <option value="Sürücü Belgesi (Ehliyet)">Sürücü Belgesi (Ehliyet)</option>
-                      </select>
-                    </div>
-
-                    <label className="block w-full cursor-pointer">
-                      <span className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800 transition-colors">
-                        <FileText className="w-4 h-4" />
-                        <span>{uploadingDoc ? 'Şifreli Yükleniyor...' : 'PDF / Görsel Belge Seç ve Yükle'}</span>
-                      </span>
-                      <input
-                        type="file"
-                        accept=".pdf,.png,.jpg,.jpeg"
-                        disabled={uploadingDoc}
-                        onChange={handleDocumentUpload}
-                        className="hidden"
-                      />
-                    </label>
-                  </div>
-                )}
-
-                {/* Yüklü Belgeler Listesi */}
-                <div className="space-y-2 pt-2">
-                  <h4 className="text-xs font-bold text-slate-700">Kayıtlı Belgeleriniz ({userDocuments.length})</h4>
-                  {userDocuments.length === 0 ? (
-                    <p className="text-xs text-slate-400 italic">Henüz yüklenmiş belge yok.</p>
-                  ) : (
-                    <div className="space-y-2">
-                      {userDocuments.map((d) => (
-                        <div
-                          key={d.id}
-                          className="p-2.5 rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-between gap-2"
-                        >
-                          <div className="min-w-0">
-                            <p className="text-xs font-bold text-slate-800 truncate">{d.category}</p>
-                            <p className="text-[11px] text-slate-500 truncate">{d.fileName}</p>
-                          </div>
-                          <div className="flex items-center gap-1 shrink-0">
-                            {d.downloadUrl && (
-                              <a
-                                href={d.downloadUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="p-1.5 rounded-lg text-emerald-700 hover:bg-emerald-100"
-                                title="Belgeyi Görüntüle"
-                              >
-                                <ExternalLink className="w-3.5 h-3.5" />
-                              </a>
-                            )}
-                            <button
-                              onClick={() => handleDeleteDocument(d)}
-                              className="p-1.5 rounded-lg text-rose-600 hover:bg-rose-100"
-                              title="Kalıcı Olarak Sil"
-                            >
-                              <Trash2 className="w-3.5 h-3.5" />
-                            </button>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </div>
-            </div>
           </div>
         )}
 
