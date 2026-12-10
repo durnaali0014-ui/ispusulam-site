@@ -9,6 +9,7 @@ import {
   signInAnonymously,
   GoogleAuthProvider,
   signInWithPopup,
+  signInWithCredential,
   linkWithPopup,
   EmailAuthProvider,
   linkWithCredential,
@@ -1072,24 +1073,47 @@ export default function App() {
     e.preventDefault();
     setAuthError('');
     setAuthLoading(true);
+    const email = authEmail.trim().toLowerCase();
+    let signedIntoExistingEmailAccount = false;
     try {
       if (authMode === 'login') {
-        await signInWithEmailAndPassword(auth, authEmail, authPassword);
+        await signInWithEmailAndPassword(auth, email, authPassword);
         showToast('Hesabınıza başarıyla giriş yapıldı.', 'success');
       } else {
         if (auth.currentUser?.isAnonymous) {
-          const credential = EmailAuthProvider.credential(authEmail, authPassword);
-          await linkWithCredential(auth.currentUser, credential);
+          const credential = EmailAuthProvider.credential(email, authPassword);
+          try {
+            await linkWithCredential(auth.currentUser, credential);
+          } catch (linkError) {
+            if (linkError?.code !== 'auth/credential-already-in-use') throw linkError;
+            await signInWithEmailAndPassword(auth, email, authPassword);
+            signedIntoExistingEmailAccount = true;
+          }
         } else {
-          await createUserWithEmailAndPassword(auth, authEmail, authPassword);
+          await createUserWithEmailAndPassword(auth, email, authPassword);
         }
-        showToast('Yeni hesabınız oluşturuldu.', 'success');
+        showToast(
+          signedIntoExistingEmailAccount
+            ? 'Bu e-posta ile hesabınız zaten var; mevcut hesabınıza giriş yapıldı.'
+            : 'Yeni hesabınız oluşturuldu.',
+          'success'
+        );
       }
       setAuthModalOpen(false);
       setAuthEmail('');
       setAuthPassword('');
     } catch (err) {
-      setAuthError(err?.message || 'Kimlik doğrulama sırasında bir hata oluştu.');
+      const messages = {
+        'auth/invalid-email': 'E-posta adresini kontrol edip yeniden deneyin.',
+        'auth/user-not-found': 'Bu e-posta ile kayıtlı hesap bulunamadı. Kayıt olduysanız aynı giriş yöntemini kullanın.',
+        'auth/wrong-password': 'Parola hatalı. Yeniden deneyin.',
+        'auth/invalid-credential': 'E-posta veya parola hatalı. Google ile kayıt olduysanız “Google ile giriş yap” seçeneğini kullanın.',
+        'auth/email-already-in-use': 'Bu e-posta ile bir hesap zaten var. Giriş moduna geçip mevcut hesabınızla oturum açın.',
+        'auth/weak-password': 'Daha güçlü ve en az 6 karakterli bir parola seçin.',
+        'auth/too-many-requests': 'Çok fazla deneme yapıldı. Bir süre sonra tekrar deneyin.',
+        'auth/network-request-failed': 'Bağlantı kurulamadı. İnternet bağlantınızı kontrol edip yeniden deneyin.'
+      };
+      setAuthError(messages[err?.code] || 'Giriş yapılamadı. Bilgileri ve seçtiğiniz giriş yöntemini kontrol edip tekrar deneyin.');
     } finally {
       setAuthLoading(false);
     }
@@ -1118,8 +1142,28 @@ export default function App() {
         setAuthError('Google ile giriş henüz etkin değil. Firebase Console → Authentication → Giriş yöntemi bölümünden Google sağlayıcısını etkinleştirin.');
       } else if (err?.code === 'auth/unauthorized-domain') {
         setAuthError('Bu site Google girişi için Firebase’de yetkili alan adları listesine eklenmeli.');
+      } else if (isAnonymousUser && (err?.code === 'auth/credential-already-in-use' || err?.code === 'auth/account-exists-with-different-credential')) {
+        const credential = GoogleAuthProvider.credentialFromError(err);
+        if (credential) {
+          try {
+            await signInWithCredential(auth, credential);
+            showToast('Bu Google hesabıyla kayıtlı hesabınız bulundu ve açıldı.', 'success');
+            setAuthModalOpen(false);
+            setAuthEmail('');
+            setAuthPassword('');
+            return;
+          } catch (signInError) {
+            setAuthError('Bu Google hesabı zaten kayıtlı. Giriş yöntemini yeniden deneyin.');
+          }
+        } else {
+          setAuthError('Bu Google hesabı zaten kayıtlı. Google ile giriş seçeneğini yeniden deneyin.');
+        }
       } else if (err?.code === 'auth/credential-already-in-use' || err?.code === 'auth/account-exists-with-different-credential') {
-        setAuthError('Bu Google hesabı başka bir İşPusulam hesabıyla bağlantılı. Profilinizi korumak için önce o hesaba kayıtlı giriş yöntemiyle giriş yapın.');
+        setAuthError('Bu Google hesabı zaten başka bir hesapla bağlantılı. Lütfen o hesapla giriş yapın.');
+      } else if (err?.code === 'auth/popup-blocked') {
+        setAuthError('Tarayıcı giriş penceresini engelledi. Açılır pencerelere izin verip yeniden deneyin.');
+      } else if (err?.code === 'auth/network-request-failed') {
+        setAuthError('Bağlantı kurulamadı. İnternet bağlantınızı kontrol edip yeniden deneyin.');
       } else if (err?.code !== 'auth/popup-closed-by-user' && err?.code !== 'auth/cancelled-popup-request') {
         setAuthError(err?.message || 'Google ile giriş sırasında bir hata oluştu.');
       }
@@ -1460,28 +1504,6 @@ export default function App() {
         </div>
       )}
 
-      {/* ÜST ŞEFFAF SİSTEM DURUMU ŞERİDİ */}
-      <div className="bg-slate-900 text-slate-200 text-xs border-b border-slate-800">
-        <div className="max-w-7xl mx-auto px-3 sm:px-4 py-2 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              Firestore Veritabanı & Auth Aktif
-            </span>
-            <span className="text-slate-500 hidden sm:inline">|</span>
-            <span className="inline-flex items-center gap-1.5 text-amber-300">
-              <Clock className="w-3.5 h-3.5" />
-              {jobFeedMeta?.updatedAt
-                ? `Otomatik tarama: ${new Date(jobFeedMeta.updatedAt).toLocaleString('tr-TR')} · ${jobFeedMeta.scannedSources}/${jobFeedMeta.sourceCount} kaynak`
-                : 'Otomatik tarama: GitHub Actions kurulumu bekleniyor'}
-            </span>
-          </div>
-          <div className="flex items-center gap-3">
-            <span className="text-slate-400">Sahte / Örnek Veri: 0 (Kapalı)</span>
-          </div>
-        </div>
-      </div>
-
       {/* ANA ÜST MENÜ (NAVBAR) */}
       <header className="bg-white border-b border-slate-200 sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-3 sm:px-4 h-16 flex items-center justify-between gap-2 sm:gap-4">
@@ -1500,10 +1522,8 @@ export default function App() {
           <nav className="hidden lg:flex items-center gap-1">
             {[
               { id: 'jobs', label: 'İlan Takibi', icon: Briefcase, badge: activeJobs.length },
-              { id: 'sources', label: 'Kaynaklar & 81 İl', icon: Globe, badge: 81 },
               { id: 'cities', label: 'Şehir Karşılaştırma', icon: BarChart3 },
-              { id: 'profile', label: 'Profil & Tercihler', icon: ShieldCheck },
-              { id: 'scheduler', label: 'Zamanlayıcı & Mimari', icon: Server }
+              { id: 'profile', label: 'Profil & Tercihler', icon: ShieldCheck }
             ].map((item) => {
               const Icon = item.icon;
               const isActive = activeTab === item.id;
@@ -1590,10 +1610,8 @@ export default function App() {
           <div className="lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1">
             {[
               { id: 'jobs', label: `İlan Takibi (${activeJobs.length})`, icon: Briefcase },
-              { id: 'sources', label: 'Kaynak Yönetimi & 81 İl Dizini', icon: Globe },
               { id: 'cities', label: 'Şehir Karşılaştırma', icon: BarChart3 },
-              { id: 'profile', label: 'Profil & Tercihler', icon: ShieldCheck },
-              { id: 'scheduler', label: 'Zamanlayıcı & Sunucu Kurulumu', icon: Server }
+              { id: 'profile', label: 'Profil & Tercihler', icon: ShieldCheck }
             ].map((item) => {
               const Icon = item.icon;
               return (
