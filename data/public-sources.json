@@ -3,18 +3,70 @@
     "id": "uab-duyurular",
     "name": "Ulaştırma ve Altyapı Bakanlığı",
     "url": "https://www.uab.gov.tr/duyurular/",
-    "city": "Türkiye Geneli"
+    "city": "Türkiye Geneli",
+    "kind": "html"
   },
   {
     "id": "ssb-duyurular",
     "name": "Savunma Sanayii Başkanlığı",
     "url": "https://www.ssb.gov.tr/duyurular",
-    "city": "Türkiye Geneli"
+    "city": "Türkiye Geneli",
+    "kind": "html"
   },
   {
     "id": "gsb-personel-duyurular",
     "name": "Gençlik ve Spor Bakanlığı",
     "url": "https://pgm.gsb.gov.tr/Duyuru/",
-    "city": "Türkiye Geneli"
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
+    "id": "kariyer-kapisi-aktif-ilanlar",
+    "name": "Cumhurbaşkanlığı Kariyer Kapısı Kamu İşe Alım",
+    "url": "https://kariyerkapisi.gov.tr/isealim",
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
+    "id": "iskur-acik-isler",
+    "name": "İŞKUR Açık İş İlanları",
+    "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
+    "id": "osym-kpss-duyurulari",
+    "name": "ÖSYM KPSS Duyuru ve Tercih İlanları",
+    "url": "https://www.osym.gov.tr/SinavGrubu/Menu/338",
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
+    "id": "resmi-gazete-ilanlar",
+    "name": "T.C. Resmî Gazete İlanları",
+    "url": "https://www.resmigazete.gov.tr/ilanlar",
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
+    "id": "tbb-duyurular",
+    "name": "Türkiye Belediyeler Birliği Duyuruları",
+    "url": "https://www.tbb.gov.tr/tr",
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
+    "id": "ilan-gov-tr",
+    "name": "Türkiye İlan Portalı",
+    "url": "https://www.ilan.gov.tr/",
+    "city": "Türkiye Geneli",
+    "kind": "html"
+  },
+  {
+    "id": "meb-personel-duyurulari",
+    "name": "Millî Eğitim Bakanlığı Personel Duyuruları",
+    "url": "https://personel.meb.gov.tr/",
+    "city": "Türkiye Geneli",
+    "kind": "html"
   }
 ]

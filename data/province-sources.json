@@ -1,0 +1,488 @@
+[
+  {
+    "plate": "01",
+    "name": "Adana",
+    "url": "https://www.adana.bel.tr",
+    "city": "Adana"
+  },
+  {
+    "plate": "02",
+    "name": "Adıyaman",
+    "url": "https://www.adiyaman.bel.tr",
+    "city": "Adıyaman"
+  },
+  {
+    "plate": "03",
+    "name": "Afyonkarahisar",
+    "url": "https://www.afyon.bel.tr",
+    "city": "Afyonkarahisar"
+  },
+  {
+    "plate": "04",
+    "name": "Ağrı",
+    "url": "https://www.agri.bel.tr",
+    "city": "Ağrı"
+  },
+  {
+    "plate": "05",
+    "name": "Amasya",
+    "url": "https://www.amasya.bel.tr",
+    "city": "Amasya"
+  },
+  {
+    "plate": "06",
+    "name": "Ankara",
+    "url": "https://www.ankara.bel.tr",
+    "city": "Ankara"
+  },
+  {
+    "plate": "07",
+    "name": "Antalya",
+    "url": "https://www.antalya.bel.tr",
+    "city": "Antalya"
+  },
+  {
+    "plate": "08",
+    "name": "Artvin",
+    "url": "https://www.artvin.bel.tr",
+    "city": "Artvin"
+  },
+  {
+    "plate": "09",
+    "name": "Aydın",
+    "url": "https://www.aydin.bel.tr",
+    "city": "Aydın"
+  },
+  {
+    "plate": "10",
+    "name": "Balıkesir",
+    "url": "https://www.balikesir.bel.tr",
+    "city": "Balıkesir"
+  },
+  {
+    "plate": "11",
+    "name": "Bilecik",
+    "url": "https://www.bilecik.bel.tr",
+    "city": "Bilecik"
+  },
+  {
+    "plate": "12",
+    "name": "Bingöl",
+    "url": "https://www.bingol.bel.tr",
+    "city": "Bingöl"
+  },
+  {
+    "plate": "13",
+    "name": "Bitlis",
+    "url": "https://www.bitlis.bel.tr",
+    "city": "Bitlis"
+  },
+  {
+    "plate": "14",
+    "name": "Bolu",
+    "url": "https://www.bolu.bel.tr",
+    "city": "Bolu"
+  },
+  {
+    "plate": "15",
+    "name": "Burdur",
+    "url": "https://www.burdur.bel.tr",
+    "city": "Burdur"
+  },
+  {
+    "plate": "16",
+    "name": "Bursa",
+    "url": "https://www.bursa.bel.tr",
+    "city": "Bursa"
+  },
+  {
+    "plate": "17",
+    "name": "Çanakkale",
+    "url": "https://www.canakkale.bel.tr",
+    "city": "Çanakkale"
+  },
+  {
+    "plate": "18",
+    "name": "Çankırı",
+    "url": "https://www.cankiri.bel.tr",
+    "city": "Çankırı"
+  },
+  {
+    "plate": "19",
+    "name": "Çorum",
+    "url": "https://www.corum.bel.tr",
+    "city": "Çorum"
+  },
+  {
+    "plate": "20",
+    "name": "Denizli",
+    "url": "https://www.denizli.bel.tr",
+    "city": "Denizli"
+  },
+  {
+    "plate": "21",
+    "name": "Diyarbakır",
+    "url": "https://www.diyarbakir.bel.tr",
+    "city": "Diyarbakır"
+  },
+  {
+    "plate": "22",
+    "name": "Edirne",
+    "url": "https://www.edirne.bel.tr",
+    "city": "Edirne"
+  },
+  {
+    "plate": "23",
+    "name": "Elazığ",
+    "url": "https://www.elazig.bel.tr",
+    "city": "Elazığ"
+  },
+  {
+    "plate": "24",
+    "name": "Erzincan",
+    "url": "https://www.erzincan.bel.tr",
+    "city": "Erzincan"
+  },
+  {
+    "plate": "25",
+    "name": "Erzurum",
+    "url": "https://www.erzurum.bel.tr",
+    "city": "Erzurum"
+  },
+  {
+    "plate": "26",
+    "name": "Eskişehir",
+    "url": "https://www.eskisehir.bel.tr",
+    "city": "Eskişehir"
+  },
+  {
+    "plate": "27",
+    "name": "Gaziantep",
+    "url": "https://www.gaziantep.bel.tr",
+    "city": "Gaziantep"
+  },
+  {
+    "plate": "28",
+    "name": "Giresun",
+    "url": "https://www.giresun.bel.tr",
+    "city": "Giresun"
+  },
+  {
+    "plate": "29",
+    "name": "Gümüşhane",
+    "url": "https://www.gumushane.bel.tr",
+    "city": "Gümüşhane"
+  },
+  {
+    "plate": "30",
+    "name": "Hakkari",
+    "url": "https://www.hakkari.bel.tr",
+    "city": "Hakkari"
+  },
+  {
+    "plate": "31",
+    "name": "Hatay",
+    "url": "https://www.hatay.bel.tr",
+    "city": "Hatay"
+  },
+  {
+    "plate": "32",
+    "name": "Isparta",
+    "url": "https://www.isparta.bel.tr",
+    "city": "Isparta"
+  },
+  {
+    "plate": "33",
+    "name": "Mersin",
+    "url": "https://www.mersin.bel.tr",
+    "city": "Mersin"
+  },
+  {
+    "plate": "34",
+    "name": "İstanbul",
+    "url": "https://www.ibb.istanbul",
+    "city": "İstanbul"
+  },
+  {
+    "plate": "35",
+    "name": "İzmir",
+    "url": "https://www.izmir.bel.tr",
+    "city": "İzmir"
+  },
+  {
+    "plate": "36",
+    "name": "Kars",
+    "url": "https://www.kars.bel.tr",
+    "city": "Kars"
+  },
+  {
+    "plate": "37",
+    "name": "Kastamonu",
+    "url": "https://www.kastamonu.bel.tr",
+    "city": "Kastamonu"
+  },
+  {
+    "plate": "38",
+    "name": "Kayseri",
+    "url": "https://www.kayseri.bel.tr",
+    "city": "Kayseri"
+  },
+  {
+    "plate": "39",
+    "name": "Kırklareli",
+    "url": "https://www.kirklareli.bel.tr",
+    "city": "Kırklareli"
+  },
+  {
+    "plate": "40",
+    "name": "Kırşehir",
+    "url": "https://www.kirsehir.bel.tr",
+    "city": "Kırşehir"
+  },
+  {
+    "plate": "41",
+    "name": "Kocaeli",
+    "url": "https://www.kocaeli.bel.tr",
+    "city": "Kocaeli"
+  },
+  {
+    "plate": "42",
+    "name": "Konya",
+    "url": "https://www.konya.bel.tr",
+    "city": "Konya"
+  },
+  {
+    "plate": "43",
+    "name": "Kütahya",
+    "url": "https://www.kutahya.bel.tr",
+    "city": "Kütahya"
+  },
+  {
+    "plate": "44",
+    "name": "Malatya",
+    "url": "https://www.malatya.bel.tr",
+    "city": "Malatya"
+  },
+  {
+    "plate": "45",
+    "name": "Manisa",
+    "url": "https://www.manisa.bel.tr",
+    "city": "Manisa"
+  },
+  {
+    "plate": "46",
+    "name": "Kahramanmaraş",
+    "url": "https://www.kahramanmaras.bel.tr",
+    "city": "Kahramanmaraş"
+  },
+  {
+    "plate": "47",
+    "name": "Mardin",
+    "url": "https://www.mardin.bel.tr",
+    "city": "Mardin"
+  },
+  {
+    "plate": "48",
+    "name": "Muğla",
+    "url": "https://www.mugla.bel.tr",
+    "city": "Muğla"
+  },
+  {
+    "plate": "49",
+    "name": "Muş",
+    "url": "https://www.mus.bel.tr",
+    "city": "Muş"
+  },
+  {
+    "plate": "50",
+    "name": "Nevşehir",
+    "url": "https://www.nevsehir.bel.tr",
+    "city": "Nevşehir"
+  },
+  {
+    "plate": "51",
+    "name": "Niğde",
+    "url": "https://www.nigde.bel.tr",
+    "city": "Niğde"
+  },
+  {
+    "plate": "52",
+    "name": "Ordu",
+    "url": "https://www.ordu.bel.tr",
+    "city": "Ordu"
+  },
+  {
+    "plate": "53",
+    "name": "Rize",
+    "url": "https://www.rize.bel.tr",
+    "city": "Rize"
+  },
+  {
+    "plate": "54",
+    "name": "Sakarya",
+    "url": "https://www.sakarya.bel.tr",
+    "city": "Sakarya"
+  },
+  {
+    "plate": "55",
+    "name": "Samsun",
+    "url": "https://www.samsun.bel.tr",
+    "city": "Samsun"
+  },
+  {
+    "plate": "56",
+    "name": "Siirt",
+    "url": "https://www.siirt.bel.tr",
+    "city": "Siirt"
+  },
+  {
+    "plate": "57",
+    "name": "Sinop",
+    "url": "https://www.sinop.bel.tr",
+    "city": "Sinop"
+  },
+  {
+    "plate": "58",
+    "name": "Sivas",
+    "url": "https://www.sivas.bel.tr",
+    "city": "Sivas"
+  },
+  {
+    "plate": "59",
+    "name": "Tekirdağ",
+    "url": "https://www.tekirdag.bel.tr",
+    "city": "Tekirdağ"
+  },
+  {
+    "plate": "60",
+    "name": "Tokat",
+    "url": "https://www.tokat.bel.tr",
+    "city": "Tokat"
+  },
+  {
+    "plate": "61",
+    "name": "Trabzon",
+    "url": "https://www.trabzon.bel.tr",
+    "city": "Trabzon"
+  },
+  {
+    "plate": "62",
+    "name": "Tunceli",
+    "url": "https://www.tunceli.bel.tr",
+    "city": "Tunceli"
+  },
+  {
+    "plate": "63",
+    "name": "Şanlıurfa",
+    "url": "https://www.sanliurfa.bel.tr",
+    "city": "Şanlıurfa"
+  },
+  {
+    "plate": "64",
+    "name": "Uşak",
+    "url": "https://www.usak.bel.tr",
+    "city": "Uşak"
+  },
+  {
+    "plate": "65",
+    "name": "Van",
+    "url": "https://www.van.bel.tr",
+    "city": "Van"
+  },
+  {
+    "plate": "66",
+    "name": "Yozgat",
+    "url": "https://www.yozgat.bel.tr",
+    "city": "Yozgat"
+  },
+  {
+    "plate": "67",
+    "name": "Zonguldak",
+    "url": "https://www.zonguldak.bel.tr",
+    "city": "Zonguldak"
+  },
+  {
+    "plate": "68",
+    "name": "Aksaray",
+    "url": "https://www.aksaray.bel.tr",
+    "city": "Aksaray"
+  },
+  {
+    "plate": "69",
+    "name": "Bayburt",
+    "url": "https://www.bayburt.bel.tr",
+    "city": "Bayburt"
+  },
+  {
+    "plate": "70",
+    "name": "Karaman",
+    "url": "https://www.karaman.bel.tr",
+    "city": "Karaman"
+  },
+  {
+    "plate": "71",
+    "name": "Kırıkkale",
+    "url": "https://www.kirikkale.bel.tr",
+    "city": "Kırıkkale"
+  },
+  {
+    "plate": "72",
+    "name": "Batman",
+    "url": "https://www.batman.bel.tr",
+    "city": "Batman"
+  },
+  {
+    "plate": "73",
+    "name": "Şırnak",
+    "url": "https://www.sirnak.bel.tr",
+    "city": "Şırnak"
+  },
+  {
+    "plate": "74",
+    "name": "Bartın",
+    "url": "https://www.bartin.bel.tr",
+    "city": "Bartın"
+  },
+  {
+    "plate": "75",
+    "name": "Ardahan",
+    "url": "https://www.ardahan.bel.tr",
+    "city": "Ardahan"
+  },
+  {
+    "plate": "76",
+    "name": "Iğdır",
+    "url": "https://www.igdir.bel.tr",
+    "city": "Iğdır"
+  },
+  {
+    "plate": "77",
+    "name": "Yalova",
+    "url": "https://www.yalova.bel.tr",
+    "city": "Yalova"
+  },
+  {
+    "plate": "78",
+    "name": "Karabük",
+    "url": "https://www.karabuk.bel.tr",
+    "city": "Karabük"
+  },
+  {
+    "plate": "79",
+    "name": "Kilis",
+    "url": "https://www.kilis.bel.tr",
+    "city": "Kilis"
+  },
+  {
+    "plate": "80",
+    "name": "Osmaniye",
+    "url": "https://www.osmaniye.bel.tr",
+    "city": "Osmaniye"
+  },
+  {
+    "plate": "81",
+    "name": "Düzce",
+    "url": "https://www.duzce.bel.tr",
+    "city": "Düzce"
+  }
+]

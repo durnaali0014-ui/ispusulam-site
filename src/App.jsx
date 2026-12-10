@@ -179,54 +179,104 @@ const TURKEY_PROVINCES = [
 // ============================================================================
 const CORE_OFFICIAL_SOURCES = [
   {
-    id: 'osym-kpss-ortaogretim',
-    name: 'ÖSYM KPSS Ortaöğretim Duyuru ve Tercih Alımları',
-    category: 'Merkezi Yerleştirme',
-    officialUrl: 'https://www.osym.gov.tr/TR,8797/kpss-ortaogretim.html',
-    connectionMethod: 'Resmî Duyuru Sayfası / Manuel İçe Aktarma',
-    accessStatus: 'Erişim Kısıtlı (CORS / Sunucu Tarafı Ayrıştırma Gerekir)',
-    statusType: 'restricted',
-    legalNote: 'ÖSYM kullanım koşullarına aykırı yoğun bot isteği yapılmaz; resmi duyuru bağlantısından tekil kayıt aktarılır.'
+    id: 'uab-duyurular',
+    name: 'Ulaştırma ve Altyapı Bakanlığı Duyuruları',
+    category: 'Kamu Personel Alımı',
+    officialUrl: 'https://www.uab.gov.tr/duyurular/',
+    connectionMethod: 'GitHub Actions üzerinden resmî duyuru taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi',
+    statusType: 'active',
+    legalNote: 'Açık duyuru bağlantıları aranır; ilan şartları resmî kaynaktan doğrulanmalıdır.'
   },
   {
-    id: 'kariyer-kapisi-kamu',
+    id: 'ssb-duyurular',
+    name: 'Savunma Sanayii Başkanlığı Duyuruları',
+    category: 'Kamu Personel Alımı',
+    officialUrl: 'https://www.ssb.gov.tr/duyurular',
+    connectionMethod: 'GitHub Actions üzerinden resmî duyuru taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi',
+    statusType: 'active',
+    legalNote: 'Açık duyuru bağlantıları aranır; ilan şartları resmî kaynaktan doğrulanmalıdır.'
+  },
+  {
+    id: 'gsb-personel-duyurular',
+    name: 'Gençlik ve Spor Bakanlığı Personel Duyuruları',
+    category: 'Kamu Personel Alımı',
+    officialUrl: 'https://pgm.gsb.gov.tr/Duyuru/',
+    connectionMethod: 'GitHub Actions üzerinden resmî duyuru taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi',
+    statusType: 'active',
+    legalNote: 'Açık duyuru bağlantıları aranır; ilan şartları resmî kaynaktan doğrulanmalıdır.'
+  },
+  {
+    id: 'osym-kpss-duyurulari',
+    name: 'ÖSYM KPSS Ortaöğretim Duyuru ve Tercih Alımları',
+    category: 'Merkezi Yerleştirme',
+    officialUrl: 'https://www.osym.gov.tr/SinavGrubu/Menu/338',
+    connectionMethod: 'GitHub Actions üzerinden düşük sıklıkta resmî duyuru taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi; başvuru işlemleri ÖSYM sisteminde yapılır',
+    statusType: 'active',
+    legalNote: 'Tarama duyuru bağlantılarını bulmaya çalışır; tercih tabloları ve aday işlemleri için ÖSYM sayfasını kontrol edin.'
+  },
+  {
+    id: 'kariyer-kapisi-aktif-ilanlar',
     name: 'Cumhurbaşkanlığı Kariyer Kapısı Kamu İşe Alım İlanları',
     category: 'Kamu Personel Alımı',
-    officialUrl: 'https://isealimkariyerkapisi.cbiko.gov.tr',
-    connectionMethod: 'Doğrudan Resmî Bağlantı / Manuel İçe Aktarma',
-    accessStatus: 'Erişim Kısıtlı (e-Devlet Oturumu & WAF Koruması)',
-    statusType: 'restricted',
-    legalNote: 'Başvuru ve detaylı sorgulama e-Devlet kimlik doğrulaması gerektirir; otomatik aşım yapılmaz.'
+    officialUrl: 'https://kariyerkapisi.gov.tr/isealim',
+    connectionMethod: 'Herkese açık aktif ilan listesi taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi; başvuru için e-Devlet gerekebilir',
+    statusType: 'active',
+    legalNote: 'Aktif ilan sayfası taranır; başvuru ve aday işlemleri Kariyer Kapısı/e-Devlet üzerinden yürütülür.'
   },
   {
     id: 'iskur-acik-isler',
     name: 'İŞKUR Açık İş İlanları & Kamu İşçi Alımları',
     category: 'Kamu & Özel Sektör',
     officialUrl: 'https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx',
-    connectionMethod: 'Doğrudan Resmî Bağlantı / Manuel İçe Aktarma',
-    accessStatus: 'Erişim Kısıtlı (Oturum / CAPTCHA Koruması - Otomatik Tarama Kapalı)',
-    statusType: 'blocked',
-    legalNote: 'İŞKUR CAPTCHA ve oturum doğrulaması kesinlikle aşılmaz; kullanıcı resmi ilanı açıp bağlantıyı kaydedebilir.'
+    connectionMethod: 'Herkese açık arama formu bağlantısı ve duyuru bağlantı taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi; oturum isteyen adımlar atlanır',
+    statusType: 'active',
+    legalNote: 'İŞKUR arama ve başvuru adımlarındaki oturum/CAPTCHA aşılmaz; bulunabilen açık bağlantılar gösterilir.'
   },
   {
-    id: 'resmi-gazete-cesitli',
+    id: 'resmi-gazete-ilanlar',
     name: 'T.C. Resmî Gazete Çeşitli İlanlar (Kamu Akademik & Memur)',
     category: 'Resmî Duyuru',
-    officialUrl: 'https://www.resmigazete.gov.tr',
-    connectionMethod: 'Resmî Bülten Bağlantısı (Sunucu Cron Uyumlu)',
-    accessStatus: 'Sunucu Zamanlayıcısı Bekleniyor (Tarayıcıda CORS Kısıtlı)',
-    statusType: 'pending',
-    legalNote: 'Günlük resmi bülten; bağımsız Node.js backend servisi kurulduğunda 07:00 görevinde kontrol edilebilir.'
+    officialUrl: 'https://www.resmigazete.gov.tr/ilanlar',
+    connectionMethod: 'GitHub Actions üzerinden resmî ilan sayfası taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi; PDF ekleri her zaman ayrıştırılamayabilir',
+    statusType: 'active',
+    legalNote: 'Duyuru bağlantıları aranır. PDF eklerinin içeriği ayrıştırılamazsa kaynak linkinden kontrol edin.'
   },
   {
-    id: 'belediye-81-il-agi',
-    name: '81 İl Büyükşehir ve İl Belediyeleri Resmî İlan Sayfaları',
+    id: 'tbb-duyurular',
+    name: 'Türkiye Belediyeler Birliği Duyuruları',
     category: 'Yerel Yönetimler (81 İl)',
-    officialUrl: 'https://www.tbb.gov.tr',
-    connectionMethod: '81 İl Kurum Dizini / Tekil Bağlantı',
-    accessStatus: 'Dizin Aktif (Her İl İçin Resmî URL Doğrulanmış)',
-    statusType: 'directory',
-    legalNote: '81 il belediyesi ve valilik duyuru adresleri dizinde tutulur; kurum bazlı ilanlar manuel veya sunucu işçisiyle eklenir.'
+    officialUrl: 'https://www.tbb.gov.tr/tr',
+    connectionMethod: 'GitHub Actions üzerinden resmî duyuru taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi',
+    statusType: 'active',
+    legalNote: 'TBB duyuruları taranır; 81 il belediyesinin ilanları için ayrıca her belediyenin açık sayfası kontrol edilir.'
+  },
+  {
+    id: 'ilan-gov-tr',
+    name: 'Türkiye İlan Portalı',
+    category: 'Resmî İlanlar',
+    officialUrl: 'https://www.ilan.gov.tr/',
+    connectionMethod: 'GitHub Actions üzerinden açık sayfa taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi',
+    statusType: 'active',
+    legalNote: 'Portalın erişilebilir duyuru bağlantıları aranır; tarama sonucu kaynak durumunda gösterilir.'
+  },
+  {
+    id: 'meb-personel-duyurulari',
+    name: 'Millî Eğitim Bakanlığı Personel Duyuruları',
+    category: 'Kamu Personel Alımı',
+    officialUrl: 'https://personel.meb.gov.tr/',
+    connectionMethod: 'GitHub Actions üzerinden resmî sayfa taraması',
+    accessStatus: 'Otomatik tarama listesine eklendi',
+    statusType: 'active',
+    legalNote: 'Açık duyuru bağlantıları taranır; son şart ve başvuru adımları kurum sayfasından doğrulanır.'
   }
 ];
 
@@ -568,7 +618,7 @@ export default function App() {
       .then((feed) => {
         if (alive && Array.isArray(feed?.jobs)) {
           setAutomatedJobs(feed.jobs);
-          setJobFeedMeta({ updatedAt: feed.updatedAt, scannedSources: feed.scannedSources, sourceCount: feed.sourceCount, sourceErrors: feed.sourceErrors || [] });
+          setJobFeedMeta({ updatedAt: feed.updatedAt, scannedSources: feed.scannedSources, sourceCount: feed.sourceCount, sourceErrors: feed.sourceErrors || [], sourceResults: feed.sourceResults || [] });
         }
       })
       .catch((error) => console.warn('Otomatik ilan akışı okunamadı:', error));
@@ -1475,6 +1525,38 @@ export default function App() {
         {/* ================================================================== */}
         {activeTab === 'jobs' && (
           <div className="space-y-6">
+            <section className="lg:hidden rounded-2xl bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-800 p-5 sm:p-6 text-white shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-wide text-emerald-200">İşPusulam · Tercih Asistanı</p>
+              <h2 className="mt-2 text-xl sm:text-2xl font-bold leading-tight">Başvurmadan önce sana uygun ilanları gör.</h2>
+              <p className="mt-2 text-sm text-emerald-50/90">Profilini oluştur, illeri ve ilanları seç, uygunluk açıklamalarını karşılaştır.</p>
+              <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <button
+                  onClick={() => setActiveTab('profile')}
+                  className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 p-3 text-left hover:bg-white/15"
+                >
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/15 text-xs font-bold">01</span>
+                  <span><strong className="block text-sm">Profilini gir</strong><span className="text-xs text-emerald-100">KPSS, eğitim, il</span></span>
+                </button>
+                <button
+                  onClick={() => document.getElementById('job-filters')?.scrollIntoView({ behavior: 'smooth', block: 'center' })}
+                  className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 p-3 text-left hover:bg-white/15"
+                >
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/15 text-xs font-bold">02</span>
+                  <span><strong className="block text-sm">İlanını seç</strong><span className="text-xs text-emerald-100">Şehir ve kaynak filtrele</span></span>
+                </button>
+                <button
+                  onClick={() => {
+                    setFilterOnlyMatching(true);
+                    document.getElementById('job-filters')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                  }}
+                  className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 p-3 text-left hover:bg-white/15"
+                >
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/15 text-xs font-bold">03</span>
+                  <span><strong className="block text-sm">Uygunluğu gör</strong><span className="text-xs text-emerald-100">Eşleşme ve uyarıları incele</span></span>
+                </button>
+              </div>
+            </section>
+
             {/* Üst Başlık ve İlan Ekleme */}
             <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div>
@@ -1493,7 +1575,7 @@ export default function App() {
             </div>
 
             {/* Filtre Çubuğu */}
-            <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
+            <div id="job-filters" className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3 scroll-mt-28">
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                 <div className="relative">
                   <Search className="w-4 h-4 text-slate-400 absolute left-3 top-3" />
@@ -1752,9 +1834,34 @@ export default function App() {
             <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
               <h2 className="text-xl font-bold text-slate-900">Resmî Kaynak Yönetimi ve 81 İl Kurum Dizini</h2>
               <p className="text-sm text-slate-600 mt-1">
-                Hiçbir CAPTCHA, e-Devlet girişi veya erişim kısıtı aşılmaz. Bağlanmayan veya tarayıcı CORS kısıtı bulunan kaynaklar dürüstçe işaretlenir.
+                Her gün merkezi resmî kaynaklar ve 81 il belediyesinin açık duyuru sayfaları kontrol edilir. Giriş, CAPTCHA veya erişim kısıtları aşılmaz; sonuçlar kaynak bazında burada görünür.
               </p>
             </div>
+
+            {jobFeedMeta && (
+              <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h3 className="font-bold text-slate-900">Son otomatik tarama</h3>
+                  <span className="text-xs text-slate-500">{jobFeedMeta.updatedAt ? new Date(jobFeedMeta.updatedAt).toLocaleString('tr-TR') : 'İlk otomatik tarama henüz yapılmadı'}</span>
+                </div>
+                <p className="text-sm text-slate-700">
+                  {jobFeedMeta.scannedSources}/{jobFeedMeta.sourceCount} kaynağa erişildi · {jobFeedMeta.sourceErrors.length} kaynak erişilemedi · {automatedJobs.length} duyuru bağlantısı listede
+                </p>
+                {jobFeedMeta.sourceErrors.length > 0 && (
+                  <details className="text-sm text-rose-800">
+                    <summary className="cursor-pointer font-semibold">Erişilemeyen kaynakları göster</summary>
+                    <ul className="mt-2 space-y-1 list-disc pl-5 text-xs">
+                      {jobFeedMeta.sourceErrors.map((error) => (
+                        <li key={`${error.source}-${error.url}`}>
+                          {error.source}: {error.message}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+                <p className="text-xs text-slate-500">Bir kaynağa erişilmiş olması, o sayfada açık ilan bulunduğu veya tüm ilan şartlarının çıkarıldığı anlamına gelmez.</p>
+              </div>
+            )}
 
             {/* Merkezi Kamu Kaynakları Tablosu */}
             <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
@@ -1764,6 +1871,7 @@ export default function App() {
               <div className="divide-y divide-slate-200">
                 {CORE_OFFICIAL_SOURCES.map((src) => {
                   const meta = sourcesMeta[src.id];
+                  const scanResult = jobFeedMeta?.sourceResults?.find((result) => result.id === src.id);
                   return (
                     <div key={src.id} className="p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
                       <div className="space-y-1.5 max-w-3xl">
@@ -1796,10 +1904,14 @@ export default function App() {
                           <span>
                             <strong>Bağlantı Yöntemi:</strong> {src.connectionMethod}
                           </span>
-                          <span>
-                            <strong>Son Başarılı Kontrol:</strong>{' '}
-                            {meta?.lastCheckedAt ? formatDateTimeTR(meta.lastCheckedAt) : 'Henüz başarılı otomatik çekim yok'}
-                          </span>
+                          {scanResult ? (
+                            <span className={scanResult.ok ? 'text-emerald-700' : 'text-rose-700'}>
+                              <strong>Son tarama:</strong> {scanResult.ok ? `${scanResult.pagesFetched} sayfa, ${scanResult.linksFound} bağlantı` : scanResult.error}
+                            </span>
+                          ) : (
+                            <span><strong>Son tarama:</strong> henüz çalışmadı</span>
+                          )}
+                          {meta?.lastCheckedAt && <span><strong>Site içi kontrol:</strong> {formatDateTimeTR(meta.lastCheckedAt)}</span>}
                         </div>
                         {meta?.lastProbeResult && (
                           <p className="text-xs text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md inline-block">
@@ -1840,7 +1952,7 @@ export default function App() {
                 <div>
                   <h3 className="font-bold text-slate-900 text-base">81 İl Belediyeleri & Valilik Resmî Kurum Dizini</h3>
                   <p className="text-xs text-slate-500 mt-0.5">
-                    Tüm 81 ilin doğrulanmış resmî yerel yönetim adresleri ve sistemdeki aktif ilan sayıları.
+                    81 il belediye adresi, son otomatik erişim sonucu ve sistemdeki ilan sayıları.
                   </p>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
@@ -1883,6 +1995,7 @@ export default function App() {
                   <tbody className="divide-y divide-slate-100 text-sm">
                     {filteredProvinces.map((prov) => {
                       const count = activeCityJobCounts[prov.name] || 0;
+                      const scanResult = jobFeedMeta?.sourceResults?.find((result) => result.id === `belediye-${prov.plate}`);
                       return (
                         <tr key={prov.plate} className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-semibold text-slate-900">
@@ -1901,8 +2014,8 @@ export default function App() {
                             </a>
                           </td>
                           <td className="py-3 px-4 text-xs">
-                            <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700">
-                              Doğrudan Resmî Bağlantı (Bot Taraması Kapalı)
+                            <span className={`px-2 py-0.5 rounded-md ${scanResult ? (scanResult.ok ? 'bg-emerald-50 text-emerald-800' : 'bg-rose-50 text-rose-800') : 'bg-slate-100 text-slate-700'}`}>
+                              {scanResult ? (scanResult.ok ? `Tarandı · ${scanResult.pagesFetched} sayfa · ${scanResult.linksFound} bağlantı` : `Erişilemedi · ${scanResult.error}`) : 'Tarama henüz çalışmadı'}
                             </span>
                           </td>
                           <td className="py-3 px-4 text-xs font-bold text-slate-800">{count} ilan</td>
