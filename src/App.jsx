@@ -7,6 +7,9 @@ import {
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   signInAnonymously,
+  GoogleAuthProvider,
+  signInWithPopup,
+  linkWithPopup,
   EmailAuthProvider,
   linkWithCredential,
   signOut
@@ -472,7 +475,15 @@ function daysUntilDeadline(deadlineStr) {
   return Math.ceil(diffMs / (1000 * 60 * 60 * 24));
 }
 
-// Profil - İlan Uygunluk Analizi (Açıklamalı, Garanti Vermeyen)
+function isUnknownCriterion(value) {
+  return !value || /kontrol edin|belirtilen şart|resm[iî] duyurudan|metinden çıkarılamadı/iu.test(String(value));
+}
+
+function normalizeCriterion(value) {
+  return String(value || '').toLocaleLowerCase('tr-TR').replaceAll('ı', 'i').normalize('NFD').replace(/\p{Diacritic}/gu, '');
+}
+
+// Compare profile information with conditions extracted from the official notice.
 function evaluateJobMatch(job, profile) {
   if (!profile) {
     return { matched: false, reasons: [], warnings: ['Profil bilgilerinizi doldurarak uygunluk analizi görebilirsiniz.'] };
@@ -480,86 +491,114 @@ function evaluateJobMatch(job, profile) {
 
   const reasons = [];
   const warnings = [];
+  const requirements = job.requirements?.status === 'read' ? job.requirements : null;
+  if (job.recordType === 'official-announcement' && !job.requirements) {
+    warnings.push('Duyuru koşulları analiz sırasına alındı; bu ilan için uygunluk sonucu henüz tamamlanmadı.');
+  }
 
-  // 1. Şehir Eşleşmesi
   const targetCities = [
     ...(profile.residenceCity ? [profile.residenceCity] : []),
     ...(Array.isArray(profile.followedCities) ? profile.followedCities : [])
   ];
   if (job.city && (job.city === 'Türkiye Geneli' || targetCities.includes(job.city))) {
-    reasons.push(
-      job.city === 'Türkiye Geneli'
-        ? 'Türkiye Geneli alım olduğu için konum şartı uygun.'
-        : `Takip ettiğiniz veya ikamet ettiğiniz il (${job.city}) ile eşleşiyor.`
-    );
+    reasons.push(job.city === 'Türkiye Geneli'
+      ? 'Türkiye Geneli alım olduğu için konum şartı uygun.'
+      : `Takip ettiğiniz veya ikamet ettiğiniz il (${job.city}) ile eşleşiyor.`);
   } else if (job.city && targetCities.length > 0) {
     warnings.push(`İlan ili (${job.city}), seçili illeriniz dışında.`);
   }
 
-  // 2. KPSS Puan Kontrolü
-  const reqScore = parseFloat(job.kpssMinScore);
   const userScore = parseFloat(profile.kpssScore);
-  if (!Number.isNaN(reqScore) && reqScore > 0) {
-    if (!Number.isNaN(userScore) && userScore >= reqScore) {
-      reasons.push(`KPSS Ortaöğretim puanınız (${userScore}) ilan taban şartını (${reqScore}) karşılıyor.`);
-    } else if (!Number.isNaN(userScore) && userScore < reqScore) {
-      warnings.push(`KPSS puanınız (${userScore}), ilan taban puanının (${reqScore}) altında.`);
+  const kpss = requirements?.kpss;
+  if (kpss?.status === 'not_required') {
+    reasons.push('Duyuruda KPSS şartı aranmadığı belirtilmiş.');
+  } else if (kpss?.status === 'required') {
+    const scoreType = kpss.requirement.match(/P\s*\d{2,3}/iu)?.[0]?.replace(/\s+/gu, '');
+    if (!scoreType) {
+      warnings.push('Duyuruda KPSS şartı var ancak puan türü metinden çıkarılamadı; P94 puanınızla karşılaştırılamıyor.');
+    } else if (scoreType !== 'P94') {
+      warnings.push(`İlan ${scoreType} puan türü istiyor; profilinizde P94 puanı kayıtlı.`);
+    } else if (kpss.minScore !== null && kpss.minScore !== undefined) {
+      if (!Number.isNaN(userScore) && userScore >= kpss.minScore) reasons.push(`KPSS P94 puanınız (${userScore}), duyurudaki taban puanı (${kpss.minScore}) karşılıyor.`);
+      else if (!Number.isNaN(userScore)) warnings.push(`KPSS P94 puanınız (${userScore}), duyurudaki taban puanın (${kpss.minScore}) altında.`);
+      else warnings.push(`Duyuru en az ${kpss.minScore} KPSS puanı istiyor; profilinizde puan kayıtlı değil.`);
     } else {
-      warnings.push(`İlan en az ${reqScore} KPSS puanı istiyor; profilinizde puan kayıtlı değil.`);
+      warnings.push(`Duyuruda ${kpss.requirement} şartı var; asgari puan metinden çıkarılamadı.`);
     }
-  } else if (job.kpssRequirement && job.kpssRequirement !== 'KPSS Şartı Yok') {
-    reasons.push(`İlan KPSS şartı (${job.kpssRequirement}) için başvuruya açık görünüyor.`);
+  } else if (requirements && kpss?.status === 'not_found') {
+    warnings.push('Duyuru metninde açık bir KPSS şartı bulunamadı; puan koşulu analiz edilemedi.');
+  } else if (Number(job.kpssMinScore) > 0 && !isUnknownCriterion(job.kpssRequirement)) {
+    const minScore = Number(job.kpssMinScore);
+    if (!Number.isNaN(userScore) && userScore >= minScore) reasons.push(`P94 puanınız (${userScore}) ilan taban puanını (${minScore}) karşılıyor.`);
+    else if (!Number.isNaN(userScore)) warnings.push(`P94 puanınız (${userScore}) ilan taban puanının (${minScore}) altında.`);
+    else warnings.push(`İlan en az ${minScore} P94 puanı istiyor; profilinizde puan kayıtlı değil.`);
+  } else if (!requirements && !isUnknownCriterion(job.kpssRequirement) && job.kpssRequirement !== 'KPSS Şartı Yok') {
+    warnings.push(`İlanda ${job.kpssRequirement} şartı var; profil puanıyla karşılaştırma için taban puan belirtilmemiş.`);
   }
 
-  // 3. Eğitim / Mezuniyet Alanı
-  if (job.educationField) {
-    if (
-      job.educationField === 'Genel Lise / Tüm Ortaöğretim Alanları' ||
-      job.educationField === profile.educationField
-    ) {
-      reasons.push(`Mezuniyet alanınız (${profile.educationField || 'Ortaöğretim'}) ilan şartıyla uyumlu.`);
+  const education = requirements?.education;
+  const educationFields = education?.fields || (!isUnknownCriterion(job.educationField) ? [job.educationField] : []);
+  if (education?.status === 'not_found') {
+    warnings.push('Duyuru metninde açık bir mezuniyet alanı bulunamadı.');
+  } else if (educationFields.length) {
+    if (educationFields.includes('Genel Lise / Tüm Ortaöğretim Alanları') || educationFields.includes(profile.educationField)) {
+      reasons.push(`Kayıtlı mezuniyet alanınız (${profile.educationField || 'belirtilmedi'}), duyuruda istenen ${educationFields.join(' veya ')} koşuluyla uyuşuyor.`);
     } else if (profile.educationField) {
-      warnings.push(`İlan "${job.educationField}" alanı istiyor; kayıtlı alanınız "${profile.educationField}".`);
-    }
-  }
-
-  // 4. Ehliyet Sınıfı
-  if (job.driverLicense && job.driverLicense !== 'Yok') {
-    if (profile.driverLicense && profile.driverLicense !== 'Yok') {
-      if (profile.driverLicense === job.driverLicense || ['C', 'CE', 'D', 'DE'].includes(profile.driverLicense)) {
-        reasons.push(`Ehliyet sınıfınız (${profile.driverLicense}) istenen (${job.driverLicense}) şartını destekliyor.`);
-      } else {
-        warnings.push(`İstenen ehliyet (${job.driverLicense}) ile kayıtlı ehliyetiniz (${profile.driverLicense}) farklı.`);
-      }
+      warnings.push(`Duyuru ${educationFields.join(' veya ')} mezuniyeti istiyor; profilinizde ${profile.educationField} kayıtlı.`);
     } else {
-      warnings.push(`İlan ${job.driverLicense} sınıfı ehliyet gerektiriyor.`);
+      warnings.push(`Duyuru ${educationFields.join(' veya ')} mezuniyeti istiyor; profilinizde mezuniyet alanı yok.`);
     }
   }
 
-  // 5. Sertifika Eşleşmesi
-  if (job.certificatesRequired && profile.certificates) {
-    const reqLower = job.certificatesRequired.toLowerCase();
-    const userCertList = profile.certificates
-      .split(',')
-      .map((s) => s.trim().toLowerCase())
-      .filter(Boolean);
-    const matchedCert = userCertList.find((c) => reqLower.includes(c) || c.includes(reqLower));
-    if (matchedCert) {
-      reasons.push(`Kayıtlı sertifikanız ("${matchedCert}") ilan nitelikleriyle örtüşüyor.`);
+  const license = requirements?.driverLicense;
+  const requiredClasses = license?.classes || (!isUnknownCriterion(job.driverLicense) && job.driverLicense !== 'Yok' ? [job.driverLicense] : []);
+  if (license?.status === 'not_found' && license.evidence?.length) {
+    warnings.push(`Duyuruda ehliyetten söz ediliyor ancak istenen sınıf çıkarılamadı: “${license.evidence[0]}”`);
+  } else if (license?.status === 'not_found') {
+    reasons.push('Okunabilen duyuru metninde ehliyet sınıfı şartı bulunamadı.');
+  } else if (requiredClasses.length) {
+    if (requiredClasses.includes(profile.driverLicense)) {
+      reasons.push(`Profilinizdeki ${profile.driverLicense} sınıfı ehliyet, duyuruda istenen ${requiredClasses.join('/')} sınıfıyla eşleşiyor.`);
+    } else if (license?.status === 'preferred') {
+      warnings.push(`Duyuruda ${requiredClasses.join('/')} sınıfı ehliyet tercih sebebi; profilinizde ${profile.driverLicense || 'ehliyet yok'} kayıtlı.`);
+    } else {
+      warnings.push(`Duyuru ${requiredClasses.join('/')} sınıfı ehliyet istiyor; profilinizde ${profile.driverLicense && profile.driverLicense !== 'Yok' ? `${profile.driverLicense} sınıfı` : 'ehliyet'} kayıtlı.`);
     }
   }
 
-  // 6. Meslek Tercihi
+  const certificates = requirements?.certificates;
+  if (certificates?.status === 'required') {
+    const userCertList = String(profile.certificates || '').split(',').map((item) => item.trim()).filter(Boolean);
+    const evidence = certificates.items || [];
+    const matchedCert = userCertList.find((userCert) => evidence.some((item) =>
+      normalizeCriterion(item).includes(normalizeCriterion(userCert))
+      || normalizeCriterion(userCert).includes(normalizeCriterion(item))));
+    if (matchedCert) reasons.push(`Kayıtlı belgeniz (${matchedCert}), duyurudaki özel şart metniyle eşleşiyor.`);
+    else warnings.push(`Duyuruda zorunlu belge/sertifika şartı var: ${evidence[0] || 'özel belge koşulu'}. Profilinizde bu belgeyle eşleşen kayıt yok.`);
+  } else if (certificates?.status === 'mentioned') {
+    warnings.push(`Duyuruda belge/sertifikadan söz ediliyor; zorunlu olup olmadığı net değil: ${certificates.items[0]}`);
+  } else if (certificates?.status === 'not_found') {
+    reasons.push('Okunabilen duyuru metninde zorunlu bir sertifika veya belge koşulu bulunamadı.');
+  } else if (!requirements && !isUnknownCriterion(job.certificatesRequired)) {
+    const userCertList = String(profile.certificates || '').split(',').map((item) => item.trim()).filter(Boolean);
+    const hasMatch = userCertList.some((item) => normalizeCriterion(job.certificatesRequired).includes(normalizeCriterion(item)));
+    if (hasMatch) reasons.push('Kayıtlı sertifikanız ilan şartıyla eşleşiyor.');
+    else warnings.push(`İlan şu belgeyi istiyor: ${job.certificatesRequired}. Profilinizde bu belge kayıtlı değil.`);
+  }
+
+  for (const condition of requirements?.additionalRequirements || []) {
+    warnings.push(`Ek duyuru koşulu profilinizdeki bilgilerle karşılaştırılamıyor: “${condition}”`);
+  }
+
   if (profile.preferredRoles && job.title) {
-    const roles = profile.preferredRoles
-      .split(',')
-      .map((r) => r.trim().toLowerCase())
-      .filter(Boolean);
-    const titleLower = job.title.toLowerCase();
-    const matchedRole = roles.find((r) => titleLower.includes(r));
-    if (matchedRole) {
-      reasons.push(`İlan unvanı meslek tercihiniz ("${matchedRole}") ile eşleşiyor.`);
-    }
+    const roles = profile.preferredRoles.split(',').map((role) => role.trim().toLocaleLowerCase('tr-TR')).filter(Boolean);
+    const title = job.title.toLocaleLowerCase('tr-TR');
+    const matchedRole = roles.find((role) => title.includes(role));
+    if (matchedRole) reasons.push(`İlan unvanı meslek tercihiniz ("${matchedRole}") ile eşleşiyor.`);
+  }
+
+  if (job.requirements?.status === 'unavailable') {
+    warnings.push(job.requirements.message || 'İlan sayfasındaki koşul metni okunamadı.');
   }
 
   return {
@@ -967,6 +1006,39 @@ export default function App() {
       setAuthPassword('');
     } catch (err) {
       setAuthError(err?.message || 'Kimlik doğrulama sırasında bir hata oluştu.');
+    } finally {
+      setAuthLoading(false);
+    }
+  };
+
+  const handleGoogleAuth = async () => {
+    setAuthError('');
+    setAuthLoading(true);
+    const isAnonymousUser = auth.currentUser?.isAnonymous;
+    const provider = new GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: 'select_account' });
+
+    try {
+      if (isAnonymousUser) {
+        await linkWithPopup(auth.currentUser, provider);
+        showToast('Google hesabınız mevcut profilinize bağlandı.', 'success');
+      } else {
+        await signInWithPopup(auth, provider);
+        showToast('Google hesabınızla giriş yaptınız.', 'success');
+      }
+      setAuthModalOpen(false);
+      setAuthEmail('');
+      setAuthPassword('');
+    } catch (err) {
+      if (err?.code === 'auth/operation-not-allowed') {
+        setAuthError('Google ile giriş henüz etkin değil. Firebase Console → Authentication → Giriş yöntemi bölümünden Google sağlayıcısını etkinleştirin.');
+      } else if (err?.code === 'auth/unauthorized-domain') {
+        setAuthError('Bu site Google girişi için Firebase’de yetkili alan adları listesine eklenmeli.');
+      } else if (err?.code === 'auth/credential-already-in-use' || err?.code === 'auth/account-exists-with-different-credential') {
+        setAuthError('Bu Google hesabı başka bir İşPusulam hesabıyla bağlantılı. Profilinizi korumak için önce o hesaba kayıtlı giriş yöntemiyle giriş yapın.');
+      } else if (err?.code !== 'auth/popup-closed-by-user' && err?.code !== 'auth/cancelled-popup-request') {
+        setAuthError(err?.message || 'Google ile giriş sırasında bir hata oluştu.');
+      }
     } finally {
       setAuthLoading(false);
     }
@@ -1706,6 +1778,35 @@ export default function App() {
               <div className="grid grid-cols-1 gap-4">
                 {displayedJobs.map((job) => {
                   const daysLeft = daysUntilDeadline(job.deadline);
+                  const requirementAnalysis = job.requirements;
+                  const requirementValue = (key) => {
+                    if (requirementAnalysis?.status === 'unavailable') return 'Duyuru metni okunamadı';
+                    if (requirementAnalysis?.status === 'read') {
+                      if (key === 'education') return requirementAnalysis.education.status === 'required'
+                        ? requirementAnalysis.education.fields.join(' veya ')
+                        : 'Duyuru metninde mezuniyet alanı belirtilmemiş';
+                      if (key === 'kpss') return requirementAnalysis.kpss.status === 'required'
+                        ? `${requirementAnalysis.kpss.requirement}${requirementAnalysis.kpss.minScore ? ` · Taban ${requirementAnalysis.kpss.minScore}` : ''}`
+                        : requirementAnalysis.kpss.status === 'not_required' ? 'KPSS şartı aranmadığı belirtilmiş' : 'Duyuruda açık KPSS şartı bulunamadı';
+                      if (key === 'certificates') return requirementAnalysis.certificates.status === 'required'
+                        ? requirementAnalysis.certificates.items[0]
+                        : requirementAnalysis.certificates.status === 'mentioned' ? `Belge/sertifika belirtilmiş: ${requirementAnalysis.certificates.items[0]}` : 'Duyuruda zorunlu belge şartı bulunamadı';
+                      if (key === 'license') return requirementAnalysis.driverLicense.status === 'required' || requirementAnalysis.driverLicense.status === 'preferred'
+                        ? `${requirementAnalysis.driverLicense.classes.join(' / ')} sınıfı${requirementAnalysis.driverLicense.status === 'preferred' ? ' (tercih)' : ''}`
+                        : requirementAnalysis.driverLicense.evidence?.length ? 'Ehliyet geçiyor; sınıfı çıkarılamadı' : 'Duyuruda ehliyet sınıfı şartı bulunamadı';
+                    }
+                    const value = key === 'education' ? job.educationField
+                      : key === 'kpss' ? job.kpssRequirement
+                        : key === 'certificates' ? job.certificatesRequired : job.driverLicense;
+                    return isUnknownCriterion(value) ? 'İlan metni analiz sırasını bekliyor' : value;
+                  };
+                  const requirementEvidence = (key) => {
+                    if (requirementAnalysis?.status !== 'read') return '';
+                    if (key === 'education') return requirementAnalysis.education.evidence?.[0] || '';
+                    if (key === 'kpss') return requirementAnalysis.kpss.evidence?.[0] || '';
+                    if (key === 'certificates') return requirementAnalysis.certificates.evidence?.[0] || '';
+                    return requirementAnalysis.driverLicense.evidence?.[0] || '';
+                  };
                   return (
                     <div
                       key={job.id}
@@ -1752,24 +1853,23 @@ export default function App() {
                           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 pt-1 text-xs">
                             <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
                               <span className="text-slate-500 block">Eğitim / Alan</span>
-                              <span className="font-semibold text-slate-800">{job.educationField}</span>
+                              <span className="font-semibold text-slate-800">{requirementValue('education')}</span>
+                              {requirementEvidence('education') && <span className="block mt-1 text-[11px] text-slate-500">“{requirementEvidence('education')}”</span>}
                             </div>
                             <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
                               <span className="text-slate-500 block">KPSS Şartı</span>
-                              <span className="font-semibold text-slate-800">
-                                {job.kpssRequirement}
-                                {job.kpssMinScore ? ` (Taban: ${job.kpssMinScore})` : ''}
-                              </span>
+                              <span className="font-semibold text-slate-800">{requirementValue('kpss')}</span>
+                              {requirementEvidence('kpss') && <span className="block mt-1 text-[11px] text-slate-500">“{requirementEvidence('kpss')}”</span>}
                             </div>
                             <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
                               <span className="text-slate-500 block">Sertifika / Özel Şart</span>
-                              <span className="font-semibold text-slate-800">
-                                {job.certificatesRequired || 'Belirtilmedi'}
-                              </span>
+                              <span className="font-semibold text-slate-800">{requirementValue('certificates')}</span>
+                              {requirementEvidence('certificates') && <span className="block mt-1 text-[11px] text-slate-500">“{requirementEvidence('certificates')}”</span>}
                             </div>
                             <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
                               <span className="text-slate-500 block">Ehliyet Sınıfı</span>
-                              <span className="font-semibold text-slate-800">{job.driverLicense || 'Yok'}</span>
+                              <span className="font-semibold text-slate-800">{requirementValue('license')}</span>
+                              {requirementEvidence('license') && <span className="block mt-1 text-[11px] text-slate-500">“{requirementEvidence('license')}”</span>}
                             </div>
                           </div>
 
@@ -1778,7 +1878,10 @@ export default function App() {
                             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                               <p className="text-xs font-bold text-slate-800 flex items-center gap-1.5">
                                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                                <span>Profil Uygunluk Değerlendirmesi (Bilgilendirme Amaçlıdır, Yerleştirme Garantisi Vermez):</span>
+                                <span>
+                                  {job.matchInfo.matched ? 'Profilinizle uyumlu görünüyor' : job.matchInfo.partial ? 'Bazı koşullar uyuyor; uyarılar var' : 'Profil karşılaştırması'}
+                                  {' · '}Duyuru metnine dayalı bilgilendirme, resmî başvuru değerlendirmesi değildir.
+                                </span>
                               </p>
                               <ul className="space-y-1 text-xs text-slate-700 pl-5 list-disc">
                                 {job.matchInfo.reasons.map((r, idx) => (
@@ -2969,7 +3072,7 @@ export default function App() {
             </div>
 
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600">
-              Profilinizi kaydetmek için Gmail girişi gerekmez; site otomatik anonim oturum açar. Bu bölüm, mevcut bir hesaba giriş yapmak veya profilinizi e-posta ve parola ile kalıcı hesaba bağlamak içindir. <strong>e-Devlet ya da İŞKUR parolanızı istemeyiz.</strong>
+              Profiliniz başlangıçta anonim olarak kaydedilir. Google veya e-posta ile hesabınıza bağlayarak farklı cihazlardan da erişebilirsiniz. Google girişi, Google hesabınızdaki e-posta adresini kullanır. <strong>e-Devlet ya da İŞKUR parolanızı istemeyiz.</strong>
             </div>
 
             {authError && (
@@ -3009,6 +3112,21 @@ export default function App() {
                 {authLoading ? 'İşleniyor...' : authMode === 'login' ? 'Giriş Yap' : 'Kayıt Ol'}
               </button>
             </form>
+
+            <div className="flex items-center gap-3 text-xs text-slate-400" aria-hidden="true">
+              <span className="h-px flex-1 bg-slate-200" />
+              <span>veya</span>
+              <span className="h-px flex-1 bg-slate-200" />
+            </div>
+
+            <button
+              type="button"
+              onClick={handleGoogleAuth}
+              disabled={authLoading}
+              className="w-full py-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 text-sm font-semibold hover:bg-slate-50 disabled:opacity-50"
+            >
+              {authLoading ? 'İşleniyor...' : auth.currentUser?.isAnonymous ? 'Google hesabımla profili bağla' : 'Google ile giriş yap'}
+            </button>
 
             <div className="text-center pt-1">
               <button

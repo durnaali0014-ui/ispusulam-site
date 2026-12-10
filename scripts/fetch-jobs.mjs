@@ -116,9 +116,133 @@ async function fetchDocument(url) {
     redirect: 'follow'
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  if (!officialHost(new URL(response.url || url).hostname)) throw new Error('İlan sayfası resmî alan dışına yönlendi; analiz atlandı.');
   const contentType = response.headers.get('content-type') || '';
   if (!/(?:html|xml|rss|atom)/iu.test(contentType)) throw new Error(`Atlanan içerik türü: ${contentType || 'bilinmiyor'}`);
   return { url: response.url || url, body: (await response.text()).slice(0, 3_000_000) };
+}
+
+const generalEducation = 'Genel Lise / Tüm Ortaöğretim Alanları';
+const educationAliases = [
+  [generalEducation, ['herhangi bir lise', 'lise ve dengi', 'ortaöğretim mezunu', 'tüm ortaöğretim alanları', 'herhangi bir ortaöğretim']],
+  ['Bilişim Teknolojileri', ['bilişim teknolojileri', 'bilgisayar alanı', 'bilgisayar programcılığı']],
+  ['Elektrik-Elektronik Teknolojisi', ['elektrik-elektronik', 'elektrik elektronik', 'elektrik teknolojisi']],
+  ['Metal Teknolojisi', ['metal teknolojisi', 'metal işleri']],
+  ['Makine ve Tasarım Teknolojisi', ['makine teknolojisi', 'makine ve tasarım', 'makine bölümü']],
+  ['Motorlu Araçlar Teknolojisi', ['motorlu araçlar teknolojisi', 'motor bölümü', 'otomotiv teknolojisi']],
+  ['İnşaat Teknolojisi', ['inşaat teknolojisi', 'yapı bölümü']],
+  ['Muhasebe ve Finansman', ['muhasebe ve finansman', 'muhasebe bölümü']],
+  ['Büro Yönetimi ve Yönetici Asistanlığı', ['büro yönetimi', 'yönetici asistanlığı']],
+  ['Sağlık Hizmetleri / Hemşirelik Yardımcılığı', ['sağlık hizmetleri', 'hemşire yardımcılığı', 'hemşirelik yardımcılığı']],
+  ['Adalet', ['adalet alanı', 'adalet bölümü']],
+  ['İtfaiyecilik ve Yangın Güvenliği', ['itfaiyecilik', 'yangın güvenliği']],
+  ['Gıda Teknolojisi', ['gıda teknolojisi', 'gıda bölümü']],
+  ['Konaklama ve Seyahat Hizmetleri', ['konaklama ve seyahat', 'konaklama hizmetleri']],
+  ['Diğer Mesleki ve Teknik Alanlar', ['mesleki ve teknik alan']]
+];
+const licenseClasses = ['CE', 'DE', 'BE', 'C1', 'D1', 'A1', 'A2', 'B1', 'M', 'A', 'B', 'C', 'D', 'F', 'G'];
+const foldTR = (value) => value.toLocaleLowerCase('tr-TR').replaceAll('ı', 'i').normalize('NFD').replace(/\p{Diacritic}/gu, '');
+
+function noticeLines(html) {
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/iu)?.[1]
+    || html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/iu)?.[1]
+    || html;
+  const visible = main
+    .replace(/<!--[\s\S]*?-->/gu, ' ')
+    .replace(/<(script|style|noscript|svg|iframe|nav|footer)\b[^>]*>[\s\S]*?<\/\1>/giu, ' ')
+    .replace(/<br\b[^>]*>|<\/(?:p|li|tr|td|th|h[1-6]|section|article|div|blockquote)>/giu, '\n')
+    .replace(/<[^>]+>/gu, ' ');
+  return decode(visible).split(/\n|(?<=[.!?])\s+/u)
+    .map((line) => line.replace(/\s+/gu, ' ').trim())
+    .filter((line) => line.length >= 8 && line.length <= 600)
+    .slice(0, 3000);
+}
+
+function uniqueEvidence(lines, pattern, limit = 2) {
+  return [...new Set(lines.filter((line) => pattern.test(line)).map((line) => line.slice(0, 280)))].slice(0, limit);
+}
+
+function contextEvidence(lines, pattern, limit = 8) {
+  const contexts = [];
+  for (let index = 0; index < lines.length; index += 1) {
+    if (!pattern.test(lines[index])) continue;
+    contexts.push([lines[index - 1], lines[index], lines[index + 1]].filter(Boolean).join(' ').slice(0, 280));
+  }
+  return [...new Set(contexts)].slice(0, limit);
+}
+
+function isPlaceholder(value) {
+  return !value || /kontrol edin|belirtilen şart|resm[iî] duyurudan|metinden çıkarılamadı/iu.test(String(value));
+}
+
+function parseNoticeRequirements(html, analyzedAt) {
+  const lines = noticeLines(html);
+  const textLength = lines.join(' ').length;
+  const educationContext = /mezun|öğrenim|eğitim|diploma|bölüm|programından/iu;
+  const educationLines = contextEvidence(lines, educationContext, 16);
+  const educationText = foldTR(educationLines.join(' '));
+  const educationFields = educationAliases
+    .filter(([, aliases]) => aliases.some((alias) => educationText.includes(foldTR(alias))))
+    .map(([label]) => label);
+  if (!educationFields.length && /(?:lise|ortaöğretim).{0,50}(?:mezun|mezuniyet)|(?:mezun|mezuniyet).{0,50}(?:lise|ortaöğretim)/iu.test(educationText)
+    && !/meslek lisesi|teknik lise/iu.test(educationText)) {
+    educationFields.push(generalEducation);
+  }
+  const education = educationFields.length
+    ? {
+      status: 'required',
+      fields: educationFields,
+      evidence: educationLines.filter((line) => educationAliases.some(([label, aliases]) => educationFields.includes(label) && aliases.some((alias) => foldTR(line).includes(foldTR(alias))))).slice(0, 2)
+        .concat(educationLines.filter((line) => /(?:lise|ortaogretim).{0,50}(?:mezun|mezuniyet)|(?:mezun|mezuniyet).{0,50}(?:lise|ortaogretim)/iu.test(foldTR(line))).slice(0, 2)).slice(0, 2)
+    }
+    : { status: 'not_found', fields: [], evidence: educationLines.slice(0, 2) };
+
+  const licenseLines = contextEvidence(lines, /ehliyet|sürücü belgesi|sürücü sertifikası/iu, 10);
+  const foundLicenses = new Set();
+  for (const line of licenseLines) {
+    for (const match of line.matchAll(/(?:^|[^\p{L}\p{N}])(CE|DE|BE|C1|D1|A1|A2|B1|M|A|B|C|D|F|G)(?=$|[^\p{L}\p{N}])/giu)) {
+      foundLicenses.add(match[1].toUpperCase());
+    }
+  }
+  const licensePreferred = licenseLines.some((line) => /tercih(?:en| sebebi| edilir)/iu.test(line));
+  const driverLicense = foundLicenses.size
+    ? { status: licensePreferred ? 'preferred' : 'required', classes: licenseClasses.filter((item) => foundLicenses.has(item)), evidence: licenseLines.slice(0, 2) }
+    : { status: 'not_found', classes: [], evidence: licenseLines.slice(0, 2) };
+
+  const kpssLines = contextEvidence(lines, /kpss/iu, 10);
+  const kpssText = kpssLines.join(' ');
+  const noKpss = /kpss.{0,60}(?:aranmaz|aranmayacak|istenmez|şartı yok|şartı bulunmamakta|talep edilmez)|(?:aranmaz|aranmayacak|istenmez|şartı yok).{0,60}kpss/iu.test(kpssText);
+  const scoreContext = kpssText.match(/.{0,100}kpss.{0,180}/iu)?.[0] || kpssText;
+  const scoreMatch = scoreContext.match(/(?:en\s+az|taban\s+puan(?:ı)?\s*[:\-]?)\s*(\d{2,3}(?:[.,]\d+)?)/iu)
+    || scoreContext.match(/(\d{2,3}(?:[.,]\d+)?)\s*(?:puan\s*)?(?:ve\s+(?:üzeri|üstü)|şartı|puanı\s+istenir)/iu);
+  const scoreType = kpssText.match(/\bP\s*\d{2,3}\b/iu)?.[0]?.replace(/\s+/gu, '') || '';
+  const kpss = noKpss
+    ? { status: 'not_required', requirement: 'KPSS şartı aranmadığı belirtilmiş', minScore: null, evidence: kpssLines.slice(0, 2) }
+    : kpssLines.length
+      ? { status: 'required', requirement: `KPSS${scoreType ? ` ${scoreType}` : ''}`, minScore: scoreMatch ? Number(scoreMatch[1].replace(',', '.')) : null, evidence: kpssLines.slice(0, 2) }
+      : { status: 'not_found', requirement: '', minScore: null, evidence: [] };
+
+  const certificatePattern = /sertifika|belge|mesleki yeterlilik|operatörlük|ustalık|src\s*\d|özel güvenlik kimlik/iu;
+  const certificateLines = contextEvidence(lines, certificatePattern, 10);
+  const certificateRequiredLines = certificateLines.filter((line) => /zorunlu|gerekli|sahip ol|aranır|aranmaktadır|belgelendiril|ibraz/iu.test(line));
+  const certificates = certificateRequiredLines.length
+    ? { status: 'required', items: certificateRequiredLines.slice(0, 4), evidence: certificateRequiredLines.slice(0, 2) }
+    : certificateLines.length
+      ? { status: 'mentioned', items: certificateLines.slice(0, 4), evidence: certificateLines.slice(0, 2) }
+      : { status: 'not_found', items: [], evidence: [] };
+
+  const additionalRequirements = uniqueEvidence(lines, /(?:\b\d{2,3}\s*yaş|yaşından|yaşını|tecrübe|deneyim|askerlik|adli sicil|sağlık raporu|vardiyalı|gece çalış)/iu, 8);
+  return {
+    version: 1,
+    status: 'read',
+    analyzedAt,
+    textLength,
+    education,
+    kpss,
+    driverLicense,
+    certificates,
+    additionalRequirements
+  };
 }
 
 async function scanSource(source) {
@@ -192,11 +316,12 @@ for (const result of results) {
       title: link.title,
       institution: source.name,
       city: source.city || 'Türkiye Geneli',
-      educationField: existing?.educationField || 'İlanda belirtilen şartları kontrol edin',
-      kpssRequirement: existing?.kpssRequirement || 'Resmî duyurudan kontrol edin',
+      educationField: isPlaceholder(existing?.educationField) ? null : existing.educationField,
+      kpssRequirement: isPlaceholder(existing?.kpssRequirement) ? null : existing?.kpssRequirement,
       kpssMinScore: existing?.kpssMinScore ?? null,
-      certificatesRequired: existing?.certificatesRequired || 'Resmî duyurudan kontrol edin',
-      driverLicense: existing?.driverLicense || 'Resmî duyurudan kontrol edin',
+      certificatesRequired: isPlaceholder(existing?.certificatesRequired) ? null : existing?.certificatesRequired,
+      driverLicense: isPlaceholder(existing?.driverLicense) ? null : existing?.driverLicense,
+      requirements: existing?.requirements || null,
       deadline: existing?.deadline || null,
       sourceName: source.name,
       officialUrl: link.url,
@@ -214,6 +339,73 @@ const jobs = [...retained.values()]
   .filter((job) => Date.parse(job.lastSeenAt || job.createdAt || '') >= retentionLimit)
   .sort((a, b) => (b.lastSeenAt || b.createdAt || '').localeCompare(a.lastSeenAt || a.createdAt || ''))
   .slice(0, 1000);
+for (const job of jobs) {
+  if (isPlaceholder(job.educationField)) job.educationField = null;
+  if (isPlaceholder(job.kpssRequirement)) job.kpssRequirement = null;
+  if (isPlaceholder(job.certificatesRequired)) job.certificatesRequired = null;
+  if (isPlaceholder(job.driverLicense)) job.driverLicense = null;
+}
+
+// Read a bounded number of newly discovered/stale official notices each run.
+// The host cap keeps daily traffic low while the queue progresses over time.
+const analysisRefreshMs = 30 * 24 * 60 * 60 * 1000;
+const failedRetryMs = 24 * 60 * 60 * 1000;
+const maxNoticeAnalyses = 100;
+const analysisCandidates = jobs
+  .filter((job) => {
+    try {
+      if (!officialHost(new URL(job.officialUrl).hostname)) return false;
+    } catch {
+      return false;
+    }
+    const analysis = job.requirements;
+    const age = now.getTime() - Date.parse(analysis?.analyzedAt || 0);
+    return !analysis || analysis.version !== 1
+      || (analysis.status === 'unavailable' ? age >= failedRetryMs : age >= analysisRefreshMs);
+  })
+  .sort((a, b) => (b.lastSeenAt || b.createdAt || '').localeCompare(a.lastSeenAt || a.createdAt || ''));
+const selectedAnalyses = [];
+const analyzedHosts = new Set();
+for (const job of analysisCandidates) {
+  const hostname = new URL(job.officialUrl).hostname;
+  if (analyzedHosts.has(hostname)) continue;
+  analyzedHosts.add(hostname);
+  selectedAnalyses.push(job);
+  if (selectedAnalyses.length >= maxNoticeAnalyses) break;
+}
+
+const noticeAnalyses = await mapLimit(selectedAnalyses, 6, async (job) => {
+  try {
+    const page = await fetchDocument(job.officialUrl);
+    const requirements = parseNoticeRequirements(page.body, now.toISOString());
+    if (requirements.textLength < 160) {
+      return {
+        job,
+        requirements: {
+          version: 1,
+          status: 'unavailable',
+          analyzedAt: now.toISOString(),
+          message: 'İlan sayfasında okunabilir koşul metni bulunamadı.'
+        }
+      };
+    }
+    return { job, requirements };
+  } catch (error) {
+    return {
+      job,
+      requirements: {
+        version: 1,
+        status: 'unavailable',
+        analyzedAt: now.toISOString(),
+        message: `İlan metni alınamadı: ${String(error?.message || error).slice(0, 120)}`
+      }
+    };
+  }
+});
+for (const { job, requirements } of noticeAnalyses) {
+  job.requirements = requirements;
+}
+
 const sourceResults = results.map((result) => ({
   id: result.source.id,
   name: result.source.name,
@@ -237,4 +429,5 @@ const feed = {
 };
 await writeFile(outPath, `${JSON.stringify(feed, null, 2)}\n`);
 console.log(`Resmî kaynak kontrolü: ${scannedSources}/${sources.length}; duyuru bağlantısı: ${jobs.length}; erişilemeyen kaynak: ${sourceErrors.length}`);
+console.log(`İlan şartı analizi: ${noticeAnalyses.filter((item) => item.requirements.status === 'read').length}/${noticeAnalyses.length} metin okundu; kuyruğa alınan: ${selectedAnalyses.length}`);
 for (const error of sourceErrors) console.log(`Kaynak erişilemedi: ${error.source} (${error.message})`);
