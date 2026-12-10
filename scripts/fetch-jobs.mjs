@@ -258,13 +258,29 @@ function parseNoticeRequirements(html, analyzedAt) {
   };
 }
 
+function recentGazetteNoticeUrls(now = new Date()) {
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Istanbul', year: 'numeric', month: '2-digit', day: '2-digit'
+  }).formatToParts(now).map(({ type, value }) => [type, value]));
+  const firstDay = new Date(Date.UTC(Number(parts.year), Number(parts.month) - 1, Number(parts.day)));
+  return Array.from({ length: 7 }, (_, offset) => {
+    const day = new Date(firstDay);
+    day.setUTCDate(day.getUTCDate() - offset);
+    const year = day.getUTCFullYear();
+    const month = String(day.getUTCMonth() + 1).padStart(2, '0');
+    const date = `${year}${month}${String(day.getUTCDate()).padStart(2, '0')}`;
+    return `https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/${year}/${month}/${date}-4.htm`;
+  });
+}
+
 async function scanSource(source) {
   const startedAt = new Date().toISOString();
   const pageErrors = [];
   const discovered = new Map();
   let pagesFetched = 0;
   try {
-    const sourceUrls = [...new Set([source.url, ...(source.fallbackUrls || [])])];
+    const gazetteArchiveUrls = source.id === 'resmi-gazete-ilanlar' ? recentGazetteNoticeUrls() : [];
+    const sourceUrls = [...new Set([source.url, ...gazetteArchiveUrls, ...(source.fallbackUrls || [])])];
     let firstPage;
     let checkedUrl = source.url;
     const accessFailures = [];
