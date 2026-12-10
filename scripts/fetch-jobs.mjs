@@ -12,6 +12,7 @@ const sources = [
     id: `belediye-${province.plate}`,
     name: `${province.name} Belediyesi`,
     url: province.url,
+    fallbackUrls: province.fallbackUrls || [],
     city: province.city,
     kind: 'municipality'
   }))
@@ -94,32 +95,44 @@ function discoveredPages(document, baseUrl, source) {
     const label = text(match[5]);
     const url = canonical(href, baseUrl);
     if (!url || new URL(url).hostname !== base.hostname) continue;
+    if (/\.(?:pdf|jpe?g|png|gif|webp|svg|docx?|xlsx?|xls|zip)(?:$|[?#])/iu.test(new URL(url).pathname)) continue;
     if (pageHints.test(`${label} ${new URL(url).pathname}`)) candidates.add(url);
     if (candidates.size >= 6) break;
   }
 
-  if (source.kind === 'municipality') {
-    for (const pathname of ['/duyurular', '/duyuru', '/personel']) {
-      candidates.add(new URL(pathname, base.origin).toString());
-    }
-  }
   return [...candidates].filter((url) => url !== baseUrl).slice(0, source.kind === 'municipality' ? 5 : 4);
 }
 
 async function fetchDocument(url) {
-  const response = await fetch(url, {
-    headers: {
-      'user-agent': 'IsPusulamPublicNoticeMonitor/2.0 (public official notice links; low-frequency)',
-      accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.5'
-    },
-    signal: AbortSignal.timeout(12000),
-    redirect: 'follow'
-  });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  if (!officialHost(new URL(response.url || url).hostname)) throw new Error('İlan sayfası resmî alan dışına yönlendi; analiz atlandı.');
-  const contentType = response.headers.get('content-type') || '';
-  if (!/(?:html|xml|rss|atom)/iu.test(contentType)) throw new Error(`Atlanan içerik türü: ${contentType || 'bilinmiyor'}`);
-  return { url: response.url || url, body: (await response.text()).slice(0, 3_000_000) };
+  let lastError;
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: {
+          'user-agent': 'IsPusulamPublicNoticeMonitor/2.0 (public official notice links; low-frequency)',
+          accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.5'
+        },
+        signal: AbortSignal.timeout(20000),
+        redirect: 'follow'
+      });
+      if (!response.ok) {
+        const error = new Error(`HTTP ${response.status}`);
+        error.status = response.status;
+        throw error;
+      }
+      if (!officialHost(new URL(response.url || url).hostname)) throw new Error('İlan sayfası resmî alan dışına yönlendi; analiz atlandı.');
+      const contentType = response.headers.get('content-type') || '';
+      if (!/(?:html|xml|rss|atom)/iu.test(contentType)) throw new Error(`Atlanan içerik türü: ${contentType || 'bilinmiyor'}`);
+      return { url: response.url || url, body: (await response.text()).slice(0, 3_000_000) };
+    } catch (error) {
+      lastError = error;
+      const status = error?.status;
+      const retryable = !status || [408, 425, 429].includes(status) || status >= 500;
+      if (attempt === 0 && retryable) await new Promise((resolve) => setTimeout(resolve, 800));
+      else throw error;
+    }
+  }
+  throw lastError;
 }
 
 const generalEducation = 'Genel Lise / Tüm Ortaöğretim Alanları';
@@ -251,7 +264,20 @@ async function scanSource(source) {
   const discovered = new Map();
   let pagesFetched = 0;
   try {
-    const firstPage = await fetchDocument(source.url);
+    const sourceUrls = [...new Set([source.url, ...(source.fallbackUrls || [])])];
+    let firstPage;
+    let checkedUrl = source.url;
+    const accessFailures = [];
+    for (const candidateUrl of sourceUrls) {
+      try {
+        firstPage = await fetchDocument(candidateUrl);
+        checkedUrl = candidateUrl;
+        break;
+      } catch (error) {
+        accessFailures.push(`${candidateUrl}: ${String(error?.message || error).slice(0, 100)}`);
+      }
+    }
+    if (!firstPage) throw new Error(`Resmî adresler açılamadı: ${accessFailures.join(' | ')}`);
     pagesFetched++;
     for (const item of sourceLinks(firstPage.body, firstPage.url)) discovered.set(item.url, item);
 
@@ -269,6 +295,8 @@ async function scanSource(source) {
     return {
       ok: true,
       source,
+      checkedUrl,
+      fallbackUsed: checkedUrl !== source.url,
       startedAt,
       pagesFetched,
       linksFound: [...discovered.values()],
@@ -278,6 +306,7 @@ async function scanSource(source) {
     return {
       ok: false,
       source,
+      checkedUrl: source.url,
       startedAt,
       pagesFetched,
       linksFound: [...discovered.values()],
@@ -409,7 +438,8 @@ for (const { job, requirements } of noticeAnalyses) {
 const sourceResults = results.map((result) => ({
   id: result.source.id,
   name: result.source.name,
-  url: result.source.url,
+  url: result.checkedUrl || result.source.url,
+  fallbackUsed: Boolean(result.fallbackUsed),
   city: result.source.city || 'Türkiye Geneli',
   ok: result.ok,
   pagesFetched: result.pagesFetched,

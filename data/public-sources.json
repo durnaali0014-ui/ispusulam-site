@@ -16,14 +16,15 @@
   {
     "id": "gsb-personel-duyurular",
     "name": "Gençlik ve Spor Bakanlığı",
-    "url": "https://pgm.gsb.gov.tr/Duyuru/",
+    "url": "https://pgm.gsb.gov.tr/",
     "city": "Türkiye Geneli",
     "kind": "html"
   },
   {
     "id": "kariyer-kapisi-aktif-ilanlar",
     "name": "Cumhurbaşkanlığı Kariyer Kapısı Kamu İşe Alım",
-    "url": "https://kariyerkapisi.gov.tr/isealim",
+    "url": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+    "fallbackUrls": ["https://kariyerkapisi.gov.tr/isealim"],
     "city": "Türkiye Geneli",
     "kind": "html"
   },
@@ -44,7 +45,8 @@
   {
     "id": "resmi-gazete-ilanlar",
     "name": "T.C. Resmî Gazete İlanları",
-    "url": "https://www.resmigazete.gov.tr/ilanlar",
+    "url": "https://www.resmigazete.gov.tr/",
+    "fallbackUrls": ["https://www.resmigazete.gov.tr/ilanlar"],
     "city": "Türkiye Geneli",
     "kind": "html"
   },

@@ -26,7 +26,8 @@
   {
     "plate": "05",
     "name": "Amasya",
-    "url": "https://www.amasya.bel.tr",
+    "url": "https://amasya.bel.tr/duyurular",
+    "fallbackUrls": ["https://www.amasya.bel.tr"],
     "city": "Amasya"
   },
   {
@@ -50,7 +51,8 @@
   {
     "plate": "09",
     "name": "Aydın",
-    "url": "https://www.aydin.bel.tr",
+    "url": "https://aydin.bel.tr/",
+    "fallbackUrls": ["https://www.aydin.bel.tr", "http://aydin.bel.tr/"],
     "city": "Aydın"
   },
   {
@@ -68,13 +70,15 @@
   {
     "plate": "12",
     "name": "Bingöl",
-    "url": "https://www.bingol.bel.tr",
+    "url": "https://bingol.bel.tr/tr",
+    "fallbackUrls": ["https://www.bingol.bel.tr"],
     "city": "Bingöl"
   },
   {
     "plate": "13",
     "name": "Bitlis",
-    "url": "https://www.bitlis.bel.tr",
+    "url": "https://bitlis.bel.tr/",
+    "fallbackUrls": ["https://www.bitlis.bel.tr"],
     "city": "Bitlis"
   },
   {
@@ -110,7 +114,8 @@
   {
     "plate": "19",
     "name": "Çorum",
-    "url": "https://www.corum.bel.tr",
+    "url": "https://www.corum.bel.tr/",
+    "fallbackUrls": ["https://corum.bel.tr/"],
     "city": "Çorum"
   },
   {
@@ -134,7 +139,8 @@
   {
     "plate": "23",
     "name": "Elazığ",
-    "url": "https://www.elazig.bel.tr",
+    "url": "https://www.elazig.bel.tr/duyurular/",
+    "fallbackUrls": ["https://elazig.bel.tr/duyurular/", "https://www.elazig.bel.tr"],
     "city": "Elazığ"
   },
   {
@@ -152,7 +158,8 @@
   {
     "plate": "26",
     "name": "Eskişehir",
-    "url": "https://www.eskisehir.bel.tr",
+    "url": "https://www.eskisehir.bel.tr/tum-duyurular",
+    "fallbackUrls": ["https://eskisehir.bel.tr/2026/duyurular.html", "https://www.eskisehir.bel.tr"],
     "city": "Eskişehir"
   },
   {
@@ -236,13 +243,15 @@
   {
     "plate": "40",
     "name": "Kırşehir",
-    "url": "https://www.kirsehir.bel.tr",
+    "url": "https://www.kirsehir.bel.tr/",
+    "fallbackUrls": ["https://kirsehir.bel.tr/"],
     "city": "Kırşehir"
   },
   {
     "plate": "41",
     "name": "Kocaeli",
-    "url": "https://www.kocaeli.bel.tr",
+    "url": "https://www.kocaeli.bel.tr/index.html",
+    "fallbackUrls": ["https://kocaeli.bel.tr/index.html", "https://www.kocaeli.bel.tr"],
     "city": "Kocaeli"
   },
   {
@@ -254,13 +263,15 @@
   {
     "plate": "43",
     "name": "Kütahya",
-    "url": "https://www.kutahya.bel.tr",
+    "url": "https://kutahya.bel.tr/m/duyurular.asp",
+    "fallbackUrls": ["https://www.kutahya.bel.tr"],
     "city": "Kütahya"
   },
   {
     "plate": "44",
     "name": "Malatya",
-    "url": "https://www.malatya.bel.tr",
+    "url": "https://malatya.bel.tr/",
+    "fallbackUrls": ["https://www.malatya.bel.tr"],
     "city": "Malatya"
   },
   {
@@ -284,13 +295,15 @@
   {
     "plate": "48",
     "name": "Muğla",
-    "url": "https://www.mugla.bel.tr",
+    "url": "https://mugla.bel.tr/",
+    "fallbackUrls": ["https://www.mugla.bel.tr", "https://ebelediye.mugla.bel.tr/"],
     "city": "Muğla"
   },
   {
     "plate": "49",
     "name": "Muş",
-    "url": "https://www.mus.bel.tr",
+    "url": "https://mus.bel.tr/",
+    "fallbackUrls": ["https://www.mus.bel.tr"],
     "city": "Muş"
   },
   {
@@ -344,7 +357,8 @@
   {
     "plate": "58",
     "name": "Sivas",
-    "url": "https://www.sivas.bel.tr",
+    "url": "https://sivas.bel.tr/duyurular",
+    "fallbackUrls": ["https://www.sivas.bel.tr"],
     "city": "Sivas"
   },
   {
@@ -356,7 +370,8 @@
   {
     "plate": "60",
     "name": "Tokat",
-    "url": "https://www.tokat.bel.tr",
+    "url": "https://tokat.bel.tr/duyurular",
+    "fallbackUrls": ["https://www.tokat.bel.tr"],
     "city": "Tokat"
   },
   {
@@ -368,7 +383,8 @@
   {
     "plate": "62",
     "name": "Tunceli",
-    "url": "https://www.tunceli.bel.tr",
+    "url": "https://tunceli.bel.tr/tr",
+    "fallbackUrls": ["https://www.tunceli.bel.tr"],
     "city": "Tunceli"
   },
   {
@@ -386,7 +402,8 @@
   {
     "plate": "65",
     "name": "Van",
-    "url": "https://www.van.bel.tr",
+    "url": "https://van.bel.tr/",
+    "fallbackUrls": ["https://www.van.bel.tr"],
     "city": "Van"
   },
   {
@@ -434,7 +451,8 @@
   {
     "plate": "73",
     "name": "Şırnak",
-    "url": "https://www.sirnak.bel.tr",
+    "url": "https://www.sirnak.bel.tr/",
+    "fallbackUrls": ["https://sirnak.bel.tr/"],
     "city": "Şırnak"
   },
   {
