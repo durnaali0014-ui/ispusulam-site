@@ -195,7 +195,7 @@ function isPlaceholder(value) {
 function parseNoticeRequirements(html, analyzedAt) {
   const lines = noticeLines(html);
   const textLength = lines.join(' ').length;
-  const educationContext = /mezun|öğrenim|eğitim|diploma|bölüm|programından/iu;
+  const educationContext = /mezun|öğrenim|eğitim|diploma|bölüm|programı?/iu;
   const educationLines = contextEvidence(lines, educationContext, 16);
   const educationText = foldTR(educationLines.join(' '));
   const educationFields = educationAliases
@@ -232,11 +232,14 @@ function parseNoticeRequirements(html, analyzedAt) {
   const scoreContext = kpssText.match(/.{0,100}kpss.{0,180}/iu)?.[0] || kpssText;
   const scoreMatch = scoreContext.match(/(?:P\s*\d{2,3}\s*[≥>=]\s*|(?:en\s+az|taban\s+puan(?:ı)?\s*[:\-]?)\s*)(\d{2,3}(?:[.,]\d+)?)/iu)
     || scoreContext.match(/(\d{2,3}(?:[.,]\d+)?)\s*(?:puan\s*)?(?:ve\s+(?:üzeri|üstü)|şartı|puanı\s+istenir)/iu);
-  const scoreType = kpssText.match(/\bP\s*\d{2,3}\b/iu)?.[0]?.replace(/\s+/gu, '') || '';
+  const scoreTypes = [...new Set([...kpssText.matchAll(/\bP\s*\d{2,3}\b/giu)].map(([type]) => type.replace(/\s+/gu, '').toUpperCase()))];
+  const scoreType = scoreTypes.join(' / ');
+  const minScoresByType = Object.fromEntries([...kpssText.matchAll(/\b(P\s*\d{2,3})\s*[≥>=]\s*(\d{2,3}(?:[.,]\d+)?)/giu)]
+    .map(([, type, score]) => [type.replace(/\s+/gu, '').toUpperCase(), Number(score.replace(',', '.'))]));
   const kpss = noKpss
     ? { status: 'not_required', requirement: 'KPSS şartı aranmadığı belirtilmiş', minScore: null, evidence: kpssLines.slice(0, 2) }
     : kpssLines.length
-      ? { status: 'required', requirement: `KPSS${scoreType ? ` ${scoreType}` : ''}`, minScore: scoreMatch ? Number(scoreMatch[1].replace(',', '.')) : null, evidence: kpssLines.slice(0, 2) }
+      ? { status: 'required', requirement: `KPSS${scoreType ? ` ${scoreType}` : ''}`, minScore: scoreTypes.length <= 1 && scoreMatch ? Number(scoreMatch[1].replace(',', '.')) : null, minScoresByType, evidence: kpssLines.slice(0, 2) }
       : { status: 'not_found', requirement: '', minScore: null, evidence: [] };
 
   const certificatePattern = /sertifika|belge|mesleki yeterlilik|operatörlük|ustalık|src\s*\d|özel güvenlik kimlik/iu;
@@ -250,7 +253,7 @@ function parseNoticeRequirements(html, analyzedAt) {
 
   const additionalRequirements = uniqueEvidence(lines, /(?:\b\d{2,3}\s*yaş|yaşından|yaşını|tecrübe|deneyim|askerlik|adli sicil|sağlık raporu|vardiyalı|gece çalış)/iu, 8);
   return {
-    version: 1,
+    version: 2,
     status: 'read',
     analyzedAt,
     textLength,
@@ -368,7 +371,15 @@ function officialApplicationUrl(document, baseUrl) {
 }
 const secondaryLinks = [...new Map(results
   .filter((result) => result.source.kind === 'aggregator' && result.ok)
-  .flatMap((result) => result.linksFound.slice(0, 36).map((link) => [link.url, { ...link, source: result.source }]))).values()];
+  .flatMap((result) => result.linksFound
+    .filter((link) => {
+      const pathname = new URL(link.url).pathname;
+      if (result.source.id === 'memurjet-is-ilanlari') return pathname.startsWith('/is-ilanlari/');
+      if (result.source.id === 'kadroatlasi-belediye-ilanlari') return pathname.startsWith('/ilan/') && pathname !== '/ilan/kategori/belediye';
+      return true;
+    })
+    .slice(0, 36)
+    .map((link) => [link.url, { ...link, source: result.source }]))).values()];
 const secondaryDetails = await mapLimit(secondaryLinks, 4, async (link) => {
   try {
     const page = await fetchDocument(link.url, link.source);
@@ -426,7 +437,7 @@ function matchingOfficialJob(title) {
   for (const job of retained.values()) {
     if (job.recordType === 'third-party-listing') continue;
     try { if (!officialHost(new URL(job.officialUrl).hostname)) continue; } catch { continue; }
-    const candidate = normalizedTitle(job.title);
+    const candidate = normalizedTitle(`${job.institution || ''} ${job.title}`);
     if (!candidate) continue;
     if (candidate === wanted || candidate.includes(wanted) || wanted.includes(candidate)) return job;
     const candidateTokens = new Set(candidate.split(' ').filter((token) => token.length > 2));
@@ -499,7 +510,7 @@ const analysisCandidates = jobs
     }
     const analysis = job.requirements;
     const age = now.getTime() - Date.parse(analysis?.analyzedAt || 0);
-    return !analysis || analysis.version !== 1
+    return !analysis || analysis.version !== 2
       || (analysis.status === 'unavailable' ? age >= failedRetryMs : age >= analysisRefreshMs);
   })
   .sort((a, b) => (b.lastSeenAt || b.createdAt || '').localeCompare(a.lastSeenAt || a.createdAt || ''));
@@ -522,7 +533,7 @@ const noticeAnalyses = await mapLimit(selectedAnalyses, 6, async (job) => {
       return {
         job,
         requirements: {
-          version: 1,
+          version: 2,
           status: 'unavailable',
           analyzedAt: now.toISOString(),
           message: 'İlan sayfasında okunabilir koşul metni bulunamadı.'
@@ -534,7 +545,7 @@ const noticeAnalyses = await mapLimit(selectedAnalyses, 6, async (job) => {
     return {
       job,
       requirements: {
-        version: 1,
+        version: 2,
         status: 'unavailable',
         analyzedAt: now.toISOString(),
         message: `İlan metni alınamadı: ${String(error?.message || error).slice(0, 120)}`
@@ -560,6 +571,7 @@ for (const job of retained.values()) {
       ...primary.kpss,
       requirement: primary.kpss.requirement.match(/P\s*\d{2,3}/iu) ? primary.kpss.requirement : secondary.kpss.requirement,
       minScore: primary.kpss.minScore ?? secondary.kpss.minScore,
+      minScoresByType: { ...(secondary.kpss.minScoresByType || {}), ...(primary.kpss.minScoresByType || {}) },
       evidence: [...new Set([...(primary.kpss.evidence || []), ...(secondary.kpss.evidence || [])])].slice(0, 2)
     };
   }

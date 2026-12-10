@@ -585,17 +585,18 @@ function evaluateJobMatch(job, profile) {
   if (kpss?.status === 'not_required') {
     reasons.push('Duyuruda KPSS şartı aranmadığı belirtilmiş.');
   } else if (kpss?.status === 'required') {
-    const scoreType = kpss.requirement.match(/P\s*\d{2,3}/iu)?.[0]?.replace(/\s+/gu, '');
-    if (!scoreType) {
+    const scoreTypes = [...new Set([...kpss.requirement.matchAll(/P\s*\d{2,3}/giu)].map(([type]) => type.replace(/\s+/gu, '').toUpperCase()))];
+    const p94Minimum = kpss.minScoresByType?.P94 ?? (scoreTypes.length <= 1 ? kpss.minScore : null);
+    if (!scoreTypes.length) {
       warnings.push('Duyuruda KPSS şartı var ancak puan türü metinden çıkarılamadı; P94 puanınızla karşılaştırılamıyor.');
-    } else if (scoreType !== 'P94') {
-      warnings.push(`İlan ${scoreType} puan türü istiyor; profilinizde P94 puanı kayıtlı.`);
-    } else if (kpss.minScore !== null && kpss.minScore !== undefined) {
-      if (!Number.isNaN(userScore) && userScore >= kpss.minScore) reasons.push(`KPSS P94 puanınız (${userScore}), duyurudaki taban puanı (${kpss.minScore}) karşılıyor.`);
-      else if (!Number.isNaN(userScore)) warnings.push(`KPSS P94 puanınız (${userScore}), duyurudaki taban puanın (${kpss.minScore}) altında.`);
-      else warnings.push(`Duyuru en az ${kpss.minScore} KPSS puanı istiyor; profilinizde puan kayıtlı değil.`);
+    } else if (!scoreTypes.includes('P94')) {
+      warnings.push(`İlan ${scoreTypes.join(' / ')} puan türlerini istiyor; profilinizde P94 puanı kayıtlı.`);
+    } else if (p94Minimum !== null && p94Minimum !== undefined) {
+      if (!Number.isNaN(userScore) && userScore >= p94Minimum) reasons.push(`KPSS P94 puanınız (${userScore}), duyurudaki taban puanı (${p94Minimum}) karşılıyor.`);
+      else if (!Number.isNaN(userScore)) warnings.push(`KPSS P94 puanınız (${userScore}), duyurudaki taban puanın (${p94Minimum}) altında.`);
+      else warnings.push(`Duyuru en az ${p94Minimum} KPSS puanı istiyor; profilinizde puan kayıtlı değil.`);
     } else {
-      warnings.push(`Duyuruda ${kpss.requirement} şartı var; asgari puan metinden çıkarılamadı.`);
+      warnings.push(`Duyuruda ${kpss.requirement} şartı var; P94 için asgari puan ayrı belirtilmediği için puan koşulu doğrulanamıyor.`);
     }
   } else if (requirements && kpss?.status === 'not_found') {
     warnings.push('Duyuru metninde açık bir KPSS şartı bulunamadı; puan koşulu analiz edilemedi.');
