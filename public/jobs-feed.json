@@ -1,8 +1,12 @@
 {
-  "updatedAt": "2026-12-10T01:19:03.627Z",
-  "scannedSources": 2,
+  "updatedAt": "2026-12-10T01:22:27.865Z",
+  "scannedSources": 1,
   "sourceCount": 3,
   "sourceErrors": [
+    {
+      "source": "Ulaştırma ve Altyapı Bakanlığı",
+      "message": "fetch failed"
+    },
     {
       "source": "Gençlik ve Spor Bakanlığı",
       "message": "The operation was aborted due to timeout"
