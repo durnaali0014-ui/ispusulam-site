@@ -243,12 +243,12 @@ function parseNoticeRequirements(html, analyzedAt) {
       : { status: 'not_found', requirement: '', minScore: null, evidence: [] };
 
   const certificatePattern = /sertifika|belge|mesleki yeterlilik|operatörlük|ustalık|src\s*\d|özel güvenlik kimlik/iu;
-  const certificateLines = contextEvidence(lines, certificatePattern, 10);
+  const certificateLines = contextEvidence(lines, certificatePattern, 32);
   const certificateRequiredLines = certificateLines.filter((line) => /zorunlu|gerekli|sahip ol|aranır|aranmaktadır|belgelendiril|ibraz|geçerlili|en az \d+ ay/iu.test(line));
   const certificates = certificateRequiredLines.length
-    ? { status: 'required', items: certificateRequiredLines.slice(0, 4), evidence: certificateRequiredLines.slice(0, 2) }
+    ? { status: 'required', items: certificateRequiredLines.slice(0, 8), evidence: certificateRequiredLines.slice(0, 2) }
     : certificateLines.length
-      ? { status: 'mentioned', items: certificateLines.slice(0, 4), evidence: certificateLines.slice(0, 2) }
+      ? { status: 'mentioned', items: certificateLines.slice(0, 8), evidence: certificateLines.slice(0, 2) }
       : { status: 'not_found', items: [], evidence: [] };
 
   const additionalRequirements = uniqueEvidence(lines, /(?:\b\d{2,3}\s*yaş|yaşından|yaşını|tecrübe|deneyim|askerlik|adli sicil|sağlık raporu|vardiyalı|gece çalış)/iu, 8);
@@ -354,7 +354,18 @@ async function mapLimit(items, limit, worker) {
 }
 
 const now = new Date();
-const retained = new Map((previous.jobs || []).map((job) => [job.sourceUrl || job.officialUrl, job]));
+function validSecondaryListing(job) {
+  if (job.recordType !== 'third-party-listing') return true;
+  try {
+    const url = new URL(job.sourceUrl || job.officialUrl);
+    if (/memurjet\.com$/iu.test(url.hostname)) return /^\/is-ilanlari\/(?!$)/iu.test(url.pathname) && !/(?:detayli-arama|arama|filtre|kategori)/iu.test(url.pathname);
+    if (/kadroatlasi\.com\.tr$/iu.test(url.hostname)) return /^\/ilan\//iu.test(url.pathname) && url.pathname !== '/ilan/kategori/belediye';
+    return true;
+  } catch {
+    return false;
+  }
+}
+const retained = new Map((previous.jobs || []).filter(validSecondaryListing).map((job) => [job.sourceUrl || job.officialUrl, job]));
 const results = await mapLimit(sources, 6, scanSource);
 function sourcePageTitle(document, fallback) {
   const heading = document.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/iu)?.[1];
@@ -374,7 +385,7 @@ const secondaryLinks = [...new Map(results
   .flatMap((result) => result.linksFound
     .filter((link) => {
       const pathname = new URL(link.url).pathname;
-      if (result.source.id === 'memurjet-is-ilanlari') return pathname.startsWith('/is-ilanlari/');
+      if (result.source.id === 'memurjet-is-ilanlari') return pathname.startsWith('/is-ilanlari/') && !/(?:detayli-arama|arama|filtre|kategori)/iu.test(pathname);
       if (result.source.id === 'kadroatlasi-belediye-ilanlari') return pathname.startsWith('/ilan/') && pathname !== '/ilan/kategori/belediye';
       return true;
     })
