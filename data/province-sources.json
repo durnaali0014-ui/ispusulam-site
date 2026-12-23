@@ -90,7 +90,8 @@
   {
     "plate": "15",
     "name": "Burdur",
-    "url": "https://www.burdur.bel.tr",
+    "url": "https://burdur.bel.tr",
+    "fallbackUrls": ["https://www.burdur.bel.tr"],
     "city": "Burdur"
   },
   {
@@ -295,8 +296,8 @@
   {
     "plate": "48",
     "name": "Muğla",
-    "url": "https://mugla.bel.tr/",
-    "fallbackUrls": ["https://www.mugla.bel.tr", "https://ebelediye.mugla.bel.tr/"],
+    "url": "https://www.mugla.bel.tr/",
+    "fallbackUrls": ["https://mugla.bel.tr/", "https://ebelediye.mugla.bel.tr/"],
     "city": "Muğla"
   },
   {
@@ -494,7 +495,8 @@
   {
     "plate": "80",
     "name": "Osmaniye",
-    "url": "https://www.osmaniye.bel.tr",
+    "url": "https://www.osmaniye-bld.gov.tr",
+    "fallbackUrls": ["https://osmaniye-bld.gov.tr/"],
     "city": "Osmaniye"
   },
   {
