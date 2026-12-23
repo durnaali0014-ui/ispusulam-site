@@ -109,7 +109,7 @@ const TURKEY_PROVINCES = [
   { plate: '12', name: 'Bingöl', region: 'Doğu Anadolu', muniUrl: 'https://bingol.bel.tr/tr', govUrl: 'http://www.bingol.gov.tr', tuikCode: 'TRB13' },
   { plate: '13', name: 'Bitlis', region: 'Doğu Anadolu', muniUrl: 'https://bitlis.bel.tr/', govUrl: 'http://www.bitlis.gov.tr', tuikCode: 'TRB23' },
   { plate: '14', name: 'Bolu', region: 'Karadeniz', muniUrl: 'https://www.bolu.bel.tr', govUrl: 'http://www.bolu.gov.tr', tuikCode: 'TR424' },
-  { plate: '15', name: 'Burdur', region: 'Akdeniz', muniUrl: 'https://www.burdur.bel.tr', govUrl: 'http://www.burdur.gov.tr', tuikCode: 'TR613' },
+  { plate: '15', name: 'Burdur', region: 'Akdeniz', muniUrl: 'https://burdur.bel.tr', govUrl: 'http://www.burdur.gov.tr', tuikCode: 'TR613' },
   { plate: '16', name: 'Bursa', region: 'Marmara', muniUrl: 'https://www.bursa.bel.tr', govUrl: 'http://www.bursa.gov.tr', tuikCode: 'TR411' },
   { plate: '17', name: 'Çanakkale', region: 'Marmara', muniUrl: 'https://www.canakkale.bel.tr', govUrl: 'http://www.canakkale.gov.tr', tuikCode: 'TR222' },
   { plate: '18', name: 'Çankırı', region: 'İç Anadolu', muniUrl: 'https://www.cankiri.bel.tr', govUrl: 'http://www.cankiri.gov.tr', tuikCode: 'TR822' },
@@ -142,7 +142,7 @@ const TURKEY_PROVINCES = [
   { plate: '45', name: 'Manisa', region: 'Ege', muniUrl: 'https://www.manisa.bel.tr', govUrl: 'http://www.manisa.gov.tr', tuikCode: 'TR331' },
   { plate: '46', name: 'Kahramanmaraş', region: 'Akdeniz', muniUrl: 'https://www.kahramanmaras.bel.tr', govUrl: 'http://www.kahramanmaras.gov.tr', tuikCode: 'TR632' },
   { plate: '47', name: 'Mardin', region: 'Güneydoğu Anadolu', muniUrl: 'https://www.mardin.bel.tr', govUrl: 'http://www.mardin.gov.tr', tuikCode: 'TRC31' },
-  { plate: '48', name: 'Muğla', region: 'Ege', muniUrl: 'https://mugla.bel.tr/', govUrl: 'http://www.mugla.gov.tr', tuikCode: 'TR323' },
+  { plate: '48', name: 'Muğla', region: 'Ege', muniUrl: 'https://www.mugla.bel.tr/', govUrl: 'http://www.mugla.gov.tr', tuikCode: 'TR323' },
   { plate: '49', name: 'Muş', region: 'Doğu Anadolu', muniUrl: 'https://mus.bel.tr/', govUrl: 'http://www.mus.gov.tr', tuikCode: 'TRB22' },
   { plate: '50', name: 'Nevşehir', region: 'İç Anadolu', muniUrl: 'https://www.nevsehir.bel.tr', govUrl: 'http://www.nevsehir.gov.tr', tuikCode: 'TR714' },
   { plate: '51', name: 'Niğde', region: 'İç Anadolu', muniUrl: 'https://www.nigde.bel.tr', govUrl: 'http://www.nigde.gov.tr', tuikCode: 'TR713' },
@@ -174,7 +174,7 @@ const TURKEY_PROVINCES = [
   { plate: '77', name: 'Yalova', region: 'Marmara', muniUrl: 'https://www.yalova.bel.tr', govUrl: 'http://www.yalova.gov.tr', tuikCode: 'TR425' },
   { plate: '78', name: 'Karabük', region: 'Karadeniz', muniUrl: 'https://www.karabuk.bel.tr', govUrl: 'http://www.karabuk.gov.tr', tuikCode: 'TR812' },
   { plate: '79', name: 'Kilis', region: 'Güneydoğu Anadolu', muniUrl: 'https://www.kilis.bel.tr', govUrl: 'http://www.kilis.gov.tr', tuikCode: 'TRC13' },
-  { plate: '80', name: 'Osmaniye', region: 'Akdeniz', muniUrl: 'https://www.osmaniye.bel.tr', govUrl: 'http://www.osmaniye.gov.tr', tuikCode: 'TR633' },
+  { plate: '80', name: 'Osmaniye', region: 'Akdeniz', muniUrl: 'https://www.osmaniye-bld.gov.tr', govUrl: 'http://www.osmaniye.gov.tr', tuikCode: 'TR633' },
   { plate: '81', name: 'Düzce', region: 'Karadeniz', muniUrl: 'https://www.duzce.bel.tr', govUrl: 'http://www.duzce.gov.tr', tuikCode: 'TR423' }
 ];
 
